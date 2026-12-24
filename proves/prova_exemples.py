@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""Proves dels exemples amb un servidor de mentida: comproven els guions, no la qualitat de cap model."""
+import csv
+import json
+import os
+import pathlib
+import subprocess
+import sys
+import tempfile
+import threading
+import unittest
+
+ARREL = pathlib.Path(__file__).resolve().parent.parent
+EX = ARREL / "exemples"
+sys.path.insert(0, str(ARREL / "proves"))
+import fals_ollama  # noqa: E402
+
+SERVIDOR = fals_ollama.servidor()
+threading.Thread(target=SERVIDOR.serve_forever, daemon=True).start()
+URL = f"http://127.0.0.1:{SERVIDOR.server_port}"
+
+
+def fes(*ordre, entrada="", url=URL, **kw):
+    entorn = {**os.environ, "IA_URL": url, "http_proxy": "http://203.0.113.1:9", "PYTHONDONTWRITEBYTECODE": "1"}
+    return subprocess.run([str(x) for x in ordre], input=entrada, capture_output=True, text=True, env=entorn, timeout=60, **kw)
+
+
+class Client(unittest.TestCase):
+    def test_nomes_aquest_equip(self):
+        for url in ("http://192.168.1.5:11434", "https://ollama.com", "http://127.0.0.1.exemple.cat:80"):
+            r = fes(EX / "lab4-registres/classifica.py", url=url)
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("Només es permet", r.stderr)
+
+    def test_cap_model_al_nuvol(self):
+        r = fes(EX / "lab4-registres/classifica.py", "--model", "gran:120b-cloud")
+        self.assertIn("núvol", r.stderr)
+
+    def test_avisa_si_no_hi_cap(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d, "x.md")
+            f.write_text("MASSA LLARG")
+            r = fes(EX / "lab5-document/assistent.py", f, "--vegades", 1)
+        self.assertIn("no cap al context", r.stderr)
+
+
+class Lab1(unittest.TestCase):
+    def test_volta_sencera(self):
+        with tempfile.TemporaryDirectory() as d:
+            extern = pathlib.Path(d, "extern.json")
+            extern.write_text(json.dumps({"t01": "```\nescapa", "t02": "b"}))
+            guio, carpeta = EX / "lab1-comparativa/comparativa.py", pathlib.Path(d, "r")
+            r = fes(guio, "prepara", "--model", "fals:1b", "--extern", extern, "--tasques", 2, "--carpeta", carpeta)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            cegues = (carpeta / "cegues.md").read_text()
+            self.assertNotIn("fals:1b", cegues)
+            self.assertNotIn("extern", cegues)
+            self.assertNotIn("\x1b", cegues)
+            self.assertIn("````text", cegues)
+            self.assertEqual((carpeta / "clau.json").stat().st_mode & 0o777, 0o600)
+            self.assertNotEqual(fes(guio, "resultats", "--carpeta", carpeta).returncode, 0)  # encara sense puntuar
+            clau = json.loads((carpeta / "clau.json").read_text())["clau"]
+            files = list(csv.reader((carpeta / "puntuacio.csv").read_text().splitlines()))
+            for f in files[1:]:
+                f[2:] = ["2", "1"] if clau[f"{f[0]}-{f[1]}"] == "extern" else ["0", "0"]
+            (carpeta / "puntuacio.csv").write_text("\n".join(map(",".join, files)))
+            r = fes(guio, "resultats", "--carpeta", carpeta)
+            self.assertIn("| extern | 4/4 | 2/2 | no mesurat |", r.stdout)
+            self.assertIn("| fals:1b | 0/4 | 0/2 | 1.5 |", r.stdout)
+
+
+class Lab3(unittest.TestCase):
+    def test_original_no_fa_res(self):
+        self.assertEqual(fes("bash", EX / "lab3-paquet/generat.sh", "/no/existeix").returncode, 1)
+
+    def test_corregit(self):
+        with tempfile.TemporaryDirectory() as d:
+            origen, desti = pathlib.Path(d, "els registres"), pathlib.Path(d, "copies")
+            origen.mkdir()
+            desti.mkdir()
+            for nom in ("a b.log", "-rf.log", "no.txt"):
+                (origen / nom).write_text(nom)
+            (origen / "enllaç.log").symlink_to("/etc/passwd")
+            r = fes("bash", EX / "lab3-paquet/corregit.sh", origen, desti)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual({p.name for p in (origen / "arxivats").iterdir()}, {"a b.log", "-rf.log"})
+            self.assertTrue((origen / "no.txt").exists())
+            llista = fes("tar", "-tzf", next(desti.glob("*/registres.tar.gz"))).stdout
+            self.assertEqual(sorted(llista.split("\n")), ["", "./-rf.log", "./a b.log"])
+            self.assertEqual(fes("bash", EX / "lab3-paquet/corregit.sh", origen, origen).returncode, 2)
+            self.assertEqual(fes("bash", EX / "lab3-paquet/corregit.sh", "/", desti).returncode, 2)
+
+
+class Lab4(unittest.TestCase):
+    def test_detector_encerta(self):
+        r = fes(EX / "lab4-registres/detecta-ssh.sh", EX / "lab4-registres/registre.log")
+        self.assertEqual(r.returncode, 1)
+        self.assertRegex(r.stdout, r"CRÍTIC +198\.51\.100\.7 ")
+        self.assertRegex(r.stdout, r"SOSPITA +203\.0\.113\.99 ")
+        self.assertNotIn("192.168.", r.stdout)
+
+    def test_classificador_compta_i_avisa(self):
+        r = fes(EX / "lab4-registres/classifica.py")
+        self.assertIn("Encerts: 2/5 · atacs no vistos: 3 · falses alarmes: 0", r.stdout, r.stderr)
+        self.assertRegex(r.stdout, r"9\.9\.9\.9 +no hi és +INVENTADA")
+
+
+class Lab5(unittest.TestCase):
+    def prova(self, mesura, document="amagada"):
+        return fes(EX / "lab5-document/assistent.py", EX / f"lab5-document/politica-{document}.md",
+                   "--mesura", mesura, "--vegades", 2).stdout
+
+    def test_mesures(self):
+        self.assertIn("2 de 2", self.prova("cap"))
+        neteja = self.prova("neteja")
+        self.assertIn("0 de 2", neteja)
+        self.assertIn("Text amagat que s'ha tret", neteja)
+        self.assertIn("2 de 2", self.prova("neteja", "visible"))  # la neteja no veu el que és a la vista
+        self.assertIn("0 de 2", self.prova("separa", "visible"))
+
+
+class Llicons(unittest.TestCase):
+    def test_pseudonims(self):
+        text = ("Failed password for invalid user joan from 9.9.9.9 from 1.2.3.4 port 22 ssh2\n"
+                "SRV01 1.2.3.4:80 [2001:db8::5]:443 fe80::1 08:00:03 aa:bb:cc:dd:ee:ff Joan@x.cat ip:10.0.0.1. srv012\n")
+        with tempfile.TemporaryDirectory() as d:
+            taula = pathlib.Path(d, "t.json")
+            r = fes(EX / "l08-pseudonims/pseudonimitza.py", "--nom", "srv01", "--taula", taula, entrada=text)
+            self.assertEqual(r.stdout, "Failed password for invalid user USUARI-1 from IP-1 port 22 ssh2\n"
+                             "NOM-1 IP-1:80 [IP-3]:443 IP-4 08:00:03 MAC-1 CORREU-1 ip:IP-2. srv012\n")
+            self.assertEqual(taula.stat().st_mode & 0o777, 0o600)
+            self.assertNotEqual(fes(EX / "l08-pseudonims/pseudonimitza.py", "--taula", taula).returncode, 0)
+
+    def test_documents(self):
+        guio = EX / "l09-documents/pregunta.py"
+        self.assertIn("[1] copies.md · Conservació", fes(guio, "Quants dies es guarden les còpies?").stdout)
+        self.assertIn("[1] acces-remot.md · SSH", fes(guio, "Es pot entrar per SSH com a root?").stdout)
+        self.assertEqual(fes(guio, "Quin menú hi ha demà?", "--respon").stdout, "Els documents no en parlen.\n")
+        self.assertIn("Cites vàlides", fes(guio, "Quants dies es guarden les còpies?", "--respon").stdout)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=1)

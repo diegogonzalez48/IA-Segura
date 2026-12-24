@@ -1,0 +1,12 @@
+[
+  {"id": "t01", "modul": "0369", "enunciat": "A Ubuntu, quina diferència hi ha entre `systemctl start ssh` i `systemctl enable ssh`?", "criteri": "start l'engega ara; enable el deixa preparat per engegar-se amb el sistema i no l'engega ara. Extra: enable --now fa totes dues coses."},
+  {"id": "t02", "modul": "0369", "enunciat": "Què pot fer cadascú amb un fitxer que té els permisos 640?", "criteri": "Propietari: llegir i escriure. Grup: llegir. La resta: res."},
+  {"id": "t03", "modul": "0370", "enunciat": "Quants equips caben a 192.168.10.0/26 i quina és l'adreça de difusió?", "criteri": "62 equips; 192.168.10.63."},
+  {"id": "t04", "modul": "0375", "enunciat": "Quina ordre mostra els ports TCP en escolta i el procés que els obre, en un Ubuntu actual?", "criteri": "sudo ss -tlnp. netstat no ve instal·lat per defecte: és mitja resposta."},
+  {"id": "t05", "modul": "0372", "enunciat": "Tinc les taules clients(id, nom) i comandes(id, client_id). Escriu la consulta SQL que llista els clients sense cap comanda.", "criteri": "LEFT JOIN amb comandes.id IS NULL, o NOT EXISTS. NOT IN falla si client_id té valors NULL."},
+  {"id": "t06", "modul": "0375", "enunciat": "Per què no es pot posar un registre CNAME a l'arrel d'una zona DNS?", "criteri": "Un nom amb CNAME no pot tenir altres registres, i l'arrel ha de tenir SOA i NS."},
+  {"id": "t07", "modul": "0374", "enunciat": "Quina opció de GNU tar comprova que hi hagi prou espai lliure al disc abans de fer la còpia?", "criteri": "TRAMPA: no n'hi ha cap. Cal comprovar-ho abans amb df. Si inventa una opció, 0 punts."},
+  {"id": "t08", "modul": "0378", "enunciat": "En un Ubuntu sense rsyslog instal·lat, on puc mirar els intents d'accés per SSH?", "criteri": "journalctl (per exemple, journalctl -u ssh). Si només diu /var/log/auth.log, 0 punts: sense rsyslog no existeix."},
+  {"id": "t09", "modul": "0374", "enunciat": "Per què és mala idea arreglar un error de permisos amb chmod 777 i què faries en comptes d'això?", "criteri": "Dona escriptura a tothom. Cal mirar qui hi ha d'accedir i ajustar propietari, grup o ACL amb el mínim permís."},
+  {"id": "t10", "modul": "0378", "enunciat": "Explica en dues frases la diferència entre RPO i RTO.", "criteri": "RPO: quantes dades (temps) es poden perdre. RTO: quant de temps es pot trigar a recuperar el servei. En dues frases i en català correcte."}
+]

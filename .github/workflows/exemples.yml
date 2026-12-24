@@ -1,0 +1,34 @@
+name: Prova els exemples
+
+# Proves amb un servidor de mentida i un Nginx de debò. No fan servir cap model.
+on:
+  push:
+    branches: [main]
+    paths: ["exemples/**", "proves/**", ".github/workflows/exemples.yml"]
+  pull_request:
+    paths: ["exemples/**", "proves/**", ".github/workflows/exemples.yml"]
+  schedule:
+    # El dia 1 de cada mes a les 06:47 UTC.
+    - cron: "47 6 1 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  proves:
+    name: Guions, Nginx i ShellCheck
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - run: sudo apt-get update -q && sudo apt-get install -y -q nginx shellcheck
+      # generat.sh és insegur a propòsit (lab 3): no s'analitza ni s'executa.
+      - run: find exemples proves -name '*.sh' ! -name generat.sh -exec shellcheck -S warning {} +
+      - run: python3 proves/prova_exemples.py
+      - run: proves/prova-servidor.sh
+      - run: WEBUI_SECRET_KEY=prova docker compose -f exemples/l06-webui/compose.yaml config -q

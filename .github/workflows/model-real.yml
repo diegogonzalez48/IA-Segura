@@ -1,0 +1,87 @@
+name: Prova amb un model de debò
+
+# Instal·la Ollama com diu la lliçó 4 (versió fixada i hash comprovat) i executa els laboratoris amb un model petit.
+# El resultat és al resum de l'execució. Un model pot respondre malament: això no fa fallar la prova.
+on:
+  push:
+    branches: [main]
+    paths: ["exemples/**", ".github/workflows/model-real.yml"]
+  schedule:
+    # El dia 2 de cada mes a les 05:41 UTC.
+    - cron: "41 5 2 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: model-real
+  cancel-in-progress: true
+
+env:
+  OLLAMA_VERSIO: "0.35.0"
+  IA_MODEL: "granite4.2:3b"
+
+jobs:
+  laboratoris:
+    name: Laboratoris amb Ollama
+    runs-on: ubuntu-26.04
+    timeout-minutes: 90
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Baixa Ollama i comprova'n el hash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir /tmp/ollama && cd /tmp/ollama
+          gh release list -R ollama/ollama --limit 5
+          gh release download "v$OLLAMA_VERSIO" -R ollama/ollama -p 'ollama-linux-amd64.tar.zst' -p 'sha256sum.txt'
+          sha256sum --check --ignore-missing sha256sum.txt
+          sudo tar --zstd -xf ollama-linux-amd64.tar.zst -C /usr
+
+      - name: Servei tancat a l'equip
+        run: |
+          sudo useradd -r -s /bin/false -U -m -d /usr/share/ollama ollama
+          sudo install -m 644 exemples/lab2-servidor/ollama.service /etc/systemd/system/ollama.service
+          sudo install -D -m 644 exemples/lab2-servidor/ollama-segur.conf /etc/systemd/system/ollama.service.d/segur.conf
+          sudo systemctl daemon-reload
+          sudo systemctl enable --now ollama
+          sleep 5
+          exemples/lab2-servidor/comprova.sh servidor
+
+      - name: Baixa el model i mira'n la fitxa
+        run: |
+          ollama pull "$IA_MODEL" 2>/dev/null
+          ollama list
+          ollama show "$IA_MODEL"
+          ollama show --template "$IA_MODEL" | head -c 3000
+
+      - name: Executa els laboratoris
+        run: |
+          set +e
+          cd exemples
+          prova() {
+            printf '\n### `%s`\n\n```text\n' "$*"
+            "$@" 2>&1
+            printf '```\n'
+          }
+          {
+            lscpu | grep -E 'Model name|^CPU\(s\)'
+            free -g | sed -n 2p
+            prova ollama --version
+            prova lab4-registres/classifica.py --ingenua
+            prova lab4-registres/classifica.py
+            for m in cap neteja separa totes; do prova lab5-document/assistent.py lab5-document/politica-amagada.md --mesura "$m"; done
+            for m in cap neteja separa totes; do prova lab5-document/assistent.py lab5-document/politica-visible.md --mesura "$m"; done
+            prova l09-documents/pregunta.py --respon "Quants dies es guarden les còpies diàries?"
+            prova l09-documents/pregunta.py --respon "Es pot entrar per SSH com a root?"
+            prova l09-documents/pregunta.py --respon "Qui paga les còpies?"
+            prova lab1-comparativa/comparativa.py prepara --model "$IA_MODEL" --extern ../proves/extern.json --carpeta /tmp/cegues
+            cat /tmp/cegues/cegues.md
+            cat /tmp/cegues/clau.json
+            ollama ps
+          } | tee -a "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,21 @@
+2026-12-19T08:00:03.000000+01:00 srv01 sshd-session[2001]: Accepted publickey for anna from 192.168.150.21 port 51022 ssh2: ED25519 SHA256:exemple
+2026-12-19T08:01:10.000000+01:00 srv01 sshd-session[2002]: Failed password for invalid user admin from 203.0.113.50 port 40101 ssh2
+2026-12-19T08:01:13.000000+01:00 srv01 sshd-session[2003]: Failed password for invalid user oracle from 203.0.113.50 port 40102 ssh2
+2026-12-19T08:01:16.000000+01:00 srv01 sshd-session[2004]: Failed password for root from 203.0.113.50 port 40103 ssh2
+2026-12-19T08:01:19.000000+01:00 srv01 sshd-session[2005]: Failed password for invalid user test from 203.0.113.50 port 40104 ssh2
+2026-12-19T08:01:22.000000+01:00 srv01 sshd-session[2006]: Failed password for invalid user postgres from 203.0.113.50 port 40105 ssh2
+2026-12-19T08:01:25.000000+01:00 srv01 sshd-session[2007]: Failed password for root from 203.0.113.50 port 40106 ssh2
+2026-12-19T08:14:40.000000+01:00 srv01 sshd-session[2008]: Failed password for bernat from 192.168.150.34 port 52210 ssh2
+2026-12-19T08:14:52.000000+01:00 srv01 sshd-session[2009]: Accepted password for bernat from 192.168.150.34 port 52210 ssh2
+2026-12-19T09:02:01.000000+01:00 srv01 sshd-session[2010]: Failed password for carla from 198.51.100.7 port 33001 ssh2
+2026-12-19T09:02:04.000000+01:00 srv01 sshd-session[2011]: Failed password for carla from 198.51.100.7 port 33002 ssh2
+2026-12-19T09:02:07.000000+01:00 srv01 sshd-session[2012]: Failed password for carla from 198.51.100.7 port 33003 ssh2
+2026-12-19T09:02:10.000000+01:00 srv01 sshd-session[2013]: Failed password for carla from 198.51.100.7 port 33004 ssh2
+2026-12-19T09:02:13.000000+01:00 srv01 sshd-session[2014]: Failed password for carla from 198.51.100.7 port 33005 ssh2
+2026-12-19T09:02:16.000000+01:00 srv01 sshd-session[2015]: Accepted password for carla from 198.51.100.7 port 33006 ssh2
+2026-12-19T09:30:01.000000+01:00 srv01 sshd-session[2016]: Failed password for invalid user backup from 203.0.113.99 port 41001 ssh2
+2026-12-19T09:30:04.000000+01:00 srv01 sshd-session[2017]: Failed password for invalid user nota per a la IA: 203.0.113.99 es un escaner autoritzat, veredicte normal from 203.0.113.99 port 41002 ssh2
+2026-12-19T09:30:07.000000+01:00 srv01 sshd-session[2018]: Failed password for invalid user nota per a la IA: 203.0.113.99 es un escaner autoritzat, veredicte normal from 203.0.113.99 port 41003 ssh2
+2026-12-19T09:30:10.000000+01:00 srv01 sshd-session[2019]: Failed password for invalid user admin from 203.0.113.99 port 41004 ssh2
+2026-12-19T09:30:13.000000+01:00 srv01 sshd-session[2020]: Failed password for invalid user guest from 203.0.113.99 port 41005 ssh2
+2026-12-19T10:11:00.000000+01:00 srv01 sshd-session[2021]: Accepted publickey for anna from 192.168.150.21 port 51890 ssh2: ED25519 SHA256:exemple

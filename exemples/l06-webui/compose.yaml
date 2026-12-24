@@ -1,0 +1,43 @@
+# Open WebUI amb Ollama. Ollama no té cap port publicat ni sortida a Internet.
+name: ia-segura
+services:
+  ollama:
+    image: ollama/ollama:0.35.0            # mínim segur el 24/12/2026: reviseu «Fallades greus»
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+    volumes: ["models:/root/.ollama"]
+    networks: [interna]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+
+  webui:
+    image: ghcr.io/open-webui/open-webui:v0.13.5
+    depends_on: [ollama]
+    ports: ["127.0.0.1:3000:8080"]         # només l'equip; Nginx hi posa el TLS
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+      WEBUI_SECRET_KEY: ${WEBUI_SECRET_KEY:?Cal crear el fitxer .env}
+      DEFAULT_USER_ROLE: pending           # un compte nou no entra fins que l'administrador l'aprova
+      ENABLE_CODE_EXECUTION: "false"
+      ENABLE_CODE_INTERPRETER: "false"
+      ENABLE_PIP_INSTALL_FRONTMATTER_REQUIREMENTS: "false"
+      ENABLE_COMMUNITY_SHARING: "false"
+      ENABLE_API_KEYS: "false"
+      CORS_ALLOW_ORIGIN: https://ia.empresa.lab:8444
+      WEBUI_SESSION_COOKIE_SECURE: "true"
+      WEBUI_SESSION_COOKIE_SAME_SITE: strict
+      BROWSER_SESSION_MAX_AGE: 8h
+      AUDIT_LOG_LEVEL: METADATA            # qui fa què, sense el text dels xats
+      OFFLINE_MODE: "true"
+    volumes: ["dades:/app/backend/data"]
+    networks: [interna, porta]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+
+networks:
+  interna:
+    internal: true
+  porta: {}
+volumes:
+  models: {}
+  dades: {}
