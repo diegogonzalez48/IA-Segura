@@ -15,7 +15,7 @@
 | 4 | Qwen3.5 (Alibaba) | [`qwen3.5:4b`](https://ollama.com/library/qwen3.5), des de 3,3 GB; `qwen3.5:9b`, des de 6,6 GB | `Qwen` | En local no envia dades al fabricant. No fer servir el seu servei web sense autorització. |
 | 5 | Salamandra 7B (BSC) | No és a la biblioteca oficial, que sàpiguem | [`BSC-LT`](https://huggingface.co/BSC-LT/salamandra-7b-instruct-2606) | Model públic amb català. La fitxa no enllaça cap GGUF oficial d'aquesta versió: la conversió l'ha de fer el docent. |
 
-Qui és cada fabricant i el seu web, a [Qui hi ha al darrere](fabricants.md).
+Qui és cada fabricant i el seu web, a [Empreses i webs oficials](fabricants.md).
 
 L'ordre valora la procedència, no la qualitat de les respostes. Aquesta la mesura el laboratori 1.
 

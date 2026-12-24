@@ -15,7 +15,7 @@
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) (ggml, de Hugging Face) | MIT | Configurable | Entendre el motor i mesurar | Cal posar-hi autenticació al davant si s'obre a la xarxa. |
 | GPT4All (Nomic) | MIT | 4891 | — | Descartat: sense versions noves des del febrer de 2025. |
 
-Empresa, país i web oficial de cada programa, a [Qui hi ha al darrere](fabricants.md).
+Empresa, país i web oficial de cada programa, a [Empreses i webs oficials](fabricants.md).
 
 Fonts: [aplicacions locals](https://vdf.ai/blog/best-local-llm-apps/) i [documentació d'Ollama](https://docs.ollama.com/faq).
 

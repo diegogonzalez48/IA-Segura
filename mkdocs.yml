@@ -40,11 +40,11 @@ theme:
         name: Mode clar
 nav:
   - Inici: index.md
+  - Empreses i webs oficials: fabricants.md
   - "1 · Abans de començar":
       - Semàfor de dades: semafor.md
       - Problemes i com evitar-los: problemes.md
   - "2 · Comparatives":
-      - Qui hi ha al darrere i webs oficials: fabricants.md
       - Eines al núvol: nuvol.md
       - Eines en local: local.md
       - Models oficials: models.md

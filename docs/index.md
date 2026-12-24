@@ -3,6 +3,8 @@
 Triar, muntar i **qüestionar** eines d'intel·ligència artificial amb criteri d'administrador de sistemes: al núvol i en
 local, de pagament i gratuïtes. CFGS ASIX, perfil professional en ciberseguretat. Curs 2026-27.
 
+[Empreses i webs oficials de cada IA](fabricants.md){ .md-button .md-button--primary }
+
 !!! danger "Ús sota la vostra responsabilitat"
     Material educatiu, ofert **tal com és i sense cap garantia**. Qui instal·la una eina, executa una ordre o hi posa
     dades decideix i respon de l'ús que en fa. L'autor no es fa responsable, en la mesura que ho permet la llei, dels
@@ -28,7 +30,7 @@ local, de pagament i gratuïtes. CFGS ASIX, perfil professional en cibersegureta
 | Si vols… | Vés a |
 | --- | --- |
 | Saber què pots escriure en una IA i què no | [Semàfor de dades](semafor.md) |
-| Saber quina empresa hi ha darrere de cada eina i el seu web oficial | [Qui hi ha al darrere](fabricants.md) |
+| Saber quina empresa hi ha darrere de cada eina i el seu web oficial | [Empreses i webs oficials](fabricants.md) |
 | Comparar ChatGPT, Claude, Gemini, Copilot i d'altres | [Eines al núvol](nuvol.md) |
 | Fer servir IA al teu PC, sense pagar | [Eines en local](local.md) |
 | Baixar un model de confiança | [Models oficials](models.md) |

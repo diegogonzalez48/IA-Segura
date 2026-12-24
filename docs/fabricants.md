@@ -1,4 +1,4 @@
-# Qui hi ha al darrere i quin és el web oficial
+# Empreses i webs oficials
 
 <p class="revisio" data-revisio="2026-12-24" data-dies="90">Última revisió: <strong>24/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 

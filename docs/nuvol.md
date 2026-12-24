@@ -15,7 +15,7 @@
 | [GitHub Copilot](https://github.com/features/copilot) (Microsoft) | Sí; pla Student gratuït | Pro 10 | Free i Pro: sí des del 24/4/2026, es pot desactivar. | Student: 200 crèdits al mes i model automàtic. Confirmeu a GitHub si l'entrenament afecta el pla Student. |
 | DeepSeek (servei web) | Sí | Sense dades | La política inclou l'entrenament entre els usos; hi ha dret d'oposició. | Descartat per a classe: XTEC veu molt improbable que superi una avaluació d'impacte. |
 
-Empresa, país i dominis de cada eina, i com reconèixer-ne les còpies falses, a [Qui hi ha al darrere](fabricants.md).
+Empresa, país i dominis de cada eina, i com reconèixer-ne les còpies falses, a [Empreses i webs oficials](fabricants.md).
 
 Preus dels Estats Units, sense impostos, consultats el desembre de 2026. Fonts: [preus](https://aiplancomparison.com/compare/), [ús de les dades](https://aipolicylog.com/), [Google for Education](https://services.google.com/fh/files/misc/quickstart_guide_gemini_notebook_edu_admins.pdf) i [Copilot Student](https://felloai.com/how-to-get-microsoft-and-github-copilot-pro-free/). Les de preus, dades i Copilot són de tercers: confirmeu-les al web del proveïdor abans de decidir res.
 
