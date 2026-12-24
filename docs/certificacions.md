@@ -50,16 +50,18 @@ oficial**: a Europa poden ser diferents.
 | Certificació | Preu | Què demana | Encaix amb ASIX |
 | --- | --- | --- | --- |
 | [CompTIA SecAI+, CY0-001](https://www.comptia.org/en-us/certifications/secai/) | 298–404 $, segons la font | Cap requisit obligatori. Recomana 3 o 4 anys en TI i 2 en seguretat | La més propera al curs, però **no** és d'entrada: abans, Security+ i experiència |
-| [Microsoft SC-500](https://learn.microsoft.com/en-us/credentials/certifications/cloud-ai-security-engineer-associate/) | 165 $ | Nivell associat, Azure | Per a qui ja administra Azure. Es renova cada any, gratis |
+| [Microsoft SC-500](https://learn.microsoft.com/es-es/credentials/certifications/cloud-and-ai-security-engineer-associate/) | 165 $ | Nivell associat, Azure | Per a qui ja administra Azure. Es renova cada any, gratis |
 | [OffSec OSAI, curs AI-300](https://www.offsec.com/courses/ai-300/) | Des d'uns 1.750 $ | Examen pràctic de 24 h. Recomana nivell OSCP | Més endavant, per a atac |
 | [ISACA AAISM](https://www.isaca.org/credentialing/aaism) | 459–599 $ | Tenir ja CISM o CISSP | Direcció de seguretat. No és per a ara |
 
 ISC2 ha anunciat que en prepara una de pròpia per al 2027. En un any i mig n'han sortit moltes: espereu a veure quines demanen
 les empreses.
 
-!!! danger "Ja no existeixen, encara que molts webs en parlin"
+!!! danger "Retirades o a punt, encara que molts webs en parlin"
     - **AI-900**: retirada el 30/6/2026. La substitueix l'AI-901, amb temari diferent.
     - **AZ-500**: retirada el 31/8/2026. La substitueix la SC-500.
+    - **Security+ V7**: encara es pot fer, però l'examen en anglès es retira l'11/6/2027 i els traduïts, el 13/8/2027. Si
+      comences ara, mira la [V8](https://www.comptia.org/en-us/certifications/security/).
 
     Abans de comprar un llibre o un curs, comprova el **codi** de l'examen al web oficial.
 
