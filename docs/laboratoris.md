@@ -37,5 +37,5 @@ Cada mes, i a cada canvi, el repositori executa els exemples amb Ollama i models
 | Servei d'Ollama tancat i comprovació del servidor (lab 2) | Provats a Ubuntu 26.04 |
 | Nginx del lab 2 | Provat amb un Ollama de mentida |
 | Tallafoc i dues màquines (lab 2) | **Sense provar** |
-| Open WebUI ([L6](l06-servidor.md)) | Només validada la sintaxi |
+| Open WebUI ([L6](l06-servidor.md)) | Engegat i comprovat que és tancat. La cadena sencera amb Nginx i navegador, **sense provar** |
 | Sessions amb alumnat i temps de cada fase | **Sense provar** |

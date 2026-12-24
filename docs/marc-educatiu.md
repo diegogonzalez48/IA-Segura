@@ -44,7 +44,7 @@ Aquesta pàgina surt dels documents originals: els dos d'Educació, llegits senc
 | OIA-37 (p. 39) | La IA no avalua ni qualifica. Cap treball creatiu de l'alumnat a la IA; la resta, pseudonimitzada. | El docent corregeix. La IA pot ajudar a fer la rúbrica. |
 | OIA-38 (p. 40) | Desaconsella els detectors d'IA | No se'n fan servir. En cas de dubte, es pregunta a l'alumne. |
 
-El document també recomana la guia [La intel·ligència artificial al vostre ordinador personal](https://www.softcatala.org/ia-local/), de Softcatalà (p. 48), i un [informe de l'IIIA-CSIC sobre la IA a la formació professional](https://www.iiia.csic.es/media/filer_public/51/01/51014b6c-5804-4ec6-9d18-44e536d5b3cb/aea_informe-inteligencia-artificial-fp_esp_final_compressed.pdf) (p. 58). No els hem revisat.
+El document també recomana la guia [La intel·ligència artificial al vostre ordinador personal](https://www.softcatala.org/ia-local/), de Softcatalà (p. 48), i un [informe de l'IIIA-CSIC sobre la IA a la formació professional](https://www.iiia.csic.es/media/filer_public/51/01/51014b6c-5804-4ec6-9d18-44e536d5b3cb/aea_informe-inteligencia-artificial-fp_esp_final_compressed.pdf) (p. 58). El segon és a [la secció de més avall](#informe-del-csic-sobre-la-ia-a-la-formacio-professional). La guia de Softcatalà no l'hem revisada.
 
 ## Treball de Recerca, traslladat a 0379
 
@@ -85,6 +85,38 @@ La guia sí que parla d'IA, tant en el capítol de 16 a 18 anys com en el de mé
 | Entorn laboral: preservar el criteri professional en les decisions complexes | 324 | Regla 1: no executar res que no es sàpiga explicar |
 | Centres postobligatoris: combinar canals digitals i presencials, i fixar franges d'interacció digital | 337–339 | Defensa oral i cap lliurament de nit |
 | Reservar moments sense assistents d'IA | 352 | Una sessió pràctica sense IA a cada bloc |
+
+## Informe del CSIC sobre la IA a la formació professional
+
+«La inteligencia artificial en la formación profesional. Oportunidades y riesgos», de Núria Vallès Peris i Víctor Bermejo
+(IIIA-CSIC, amb Ayuda en Acción), 126 pàgines
+([PDF](https://www.iiia.csic.es/media/filer_public/51/01/51014b6c-5804-4ec6-9d18-44e536d5b3cb/aea_informe-inteligencia-artificial-fp_esp_final_compressed.pdf)).
+És la font més propera a ASIX: enquesta 549 alumnes de grau superior i 355 docents d'FP.
+
+| Què han trobat | Pàgina | Què en fem al curs |
+| --- | --- | --- |
+| El 90 % de l'alumnat de grau superior ha fet servir IA generativa, i el 43 % ho fa sovint | 74 i 118 | No té sentit fer veure que no hi és: nivells 0, 1 i 2 a cada activitat |
+| Gairebé el 40 % diu que ningú no els n'ha parlat a classe | 83 | L0 i L1, abans de tocar cap eina |
+| Només el 6 % ha treballat biaixos i al·lucinacions, i el 14,5 % la protecció de dades | 83 | «Caça la mentida» (L3), semàfor (L1) i lab 1 |
+| Qui consulta més llibres i manuals fa servir menys la IA | 81 i 119 | La verificació sempre passa per `man` i la documentació |
+| El professorat veu poc vigents els deures i els treballs individuals, i vigents l'exposició oral i la pràctica | 49 i 52 | Defensa oral i evidències fetes a classe |
+| Alumnes que ho han fet tot amb la IA es troben que a l'examen no saben programar | 64 | Primer intent sense IA (L7) |
+
+De les cinc maneres d'adaptar l'avaluació que descriu (p. 119), el curs en combina tres: avaluar el **procés a classe**,
+**preguntar oralment** sobre el que s'ha lliurat i ensenyar un **ús crític**. No es basa en endevinar qui ha fet servir IA.
+
+| Recomanació de l'informe | Pàgina | Al curs |
+| --- | --- | --- |
+| Que la IA s'ajusti a les prioritats de l'FP, i no al revés | 121 | Cada activitat parteix d'un mòdul i no d'una eina |
+| Competència crítica, i no només saber fer anar eines | 122 | És l'objectiu de les 13 lliçons |
+| Criteris comuns de centre | 122 | La [plantilla de política](plantilles.md#politica-dus-dia-per-a-una-empresa) pot servir per començar la conversa al claustre |
+| No automatitzar la tutoria ni l'orientació | 122 | Cap activitat ho fa |
+| Repensar l'avaluació i la relació entre teoria i pràctica | 123 | Es puntua la verificació, no el text |
+
+!!! note "Com llegir aquestes dades"
+    Són enquestes en línia, i els autors demanen cautela: és un estudi acotat, que no separa les famílies professionals ni els
+    territoris (p. 115). El PDF és de juliol de 2025, i en aquest camp un any i mig és molt. Se n'han llegit les enquestes, les
+    conclusions i les recomanacions; no, sencers, els capítols de bibliografia i d'entrevistes.
 
 ## Formació prèvia del docent
 

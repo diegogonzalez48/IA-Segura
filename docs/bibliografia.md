@@ -16,10 +16,11 @@ Primer, les fonts oficials. Les de tercers que fan servir les comparatives s'enl
 - OWASP: [full de seguretat per a MCP](https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet)
 - NVIDIA: [garak](https://github.com/NVIDIA/garak)
 
-## Administracions públiques
+## Administracions públiques i recerca
 
 - [Orientacions per a l'ús de la IA als centres educatius](https://repositori.educacio.gencat.cat/handle/20.500.12694/8382) (Departament, 2026)
 - [El Treball de Recerca en temps d'IA](https://repositori.educacio.gencat.cat/handle/20.500.12694/8043) (Departament, 2026)
+- [La inteligencia artificial en la formación profesional](https://www.iiia.csic.es/media/filer_public/51/01/51014b6c-5804-4ec6-9d18-44e536d5b3cb/aea_informe-inteligencia-artificial-fp_esp_final_compressed.pdf) (IIIA-CSIC i Ayuda en Acción, 2025)
 - [Pàgina d'IA d'XTEC](https://projectes.xtec.cat/ia/)
 - [INCIBE: frau amb veu clonada](https://www.incibe.es/linea-de-ayuda-en-ciberseguridad/casos-reales/nuevo-metodo-de-fraude-usando-la-voz-de-un-familiar-creada-con-inteligencia-artificial)
 

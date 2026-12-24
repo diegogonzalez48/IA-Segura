@@ -28,8 +28,8 @@ python3 proves/prova_exemples.py      # els guions, amb un Ollama de mentida
 proves/prova-servidor.sh              # el Nginx del lab 2 (cal tenir Nginx i el port 11434 lliure)
 ```
 
-**Provat el 24/12/2026** a Ubuntu 26.04 amb Ollama 0.40.25, `granite4.2:3b` i `qwen3.5:4b`. **No provat:** Open WebUI
-engegat, el lab 2 amb dues màquines i tallafoc, i les sessions amb alumnat. Detall a
+**Provat el 24/12/2026** a Ubuntu 26.04 amb Ollama 0.40.25, `granite4.2:3b` i `qwen3.5:4b`. **No provat:** la cadena
+sencera d'Open WebUI amb Nginx, el lab 2 amb dues màquines i tallafoc, i les sessions amb alumnat. Detall a
 [Laboratoris](docs/laboratoris.md#que-sha-provat-i-que-no).
 
 `exemples/lab3-paquet/generat.sh` és **insegur a propòsit**: és per llegir-lo.

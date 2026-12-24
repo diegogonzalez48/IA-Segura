@@ -26,7 +26,7 @@ Cada peça fa una sola cosa, i Ollama no és accessible des de cap altra banda.
 | Ollama en una xarxa `internal` sense `ports` | Ningú no hi arriba, ni ell surt a Internet |
 | `127.0.0.1:3000` | Docker se salta `ufw`: si no es posa l'adreça, el port queda obert a tothom |
 | Execució de codi, instal·lació de paquets i comunitat, apagades | Són les funcions que han donat més problemes |
-| `DEFAULT_USER_ROLE: pending` | Un compte nou no entra fins que algú l'aprova |
+| Registre tancat i `DEFAULT_USER_ROLE: pending` | Després del primer compte ningú més no s'hi pot registrar: els crea l'administrador. Si algú torna a obrir el registre, els comptes nous queden pendents |
 | Galetes `secure` i `strict`, i un sol origen | Una altra web no pot actuar en nom de l'usuari |
 | Versions escrites | `latest` canvia sense avisar. Aquestes són les del 24/12/2026: [reviseu-les](fallades.md) |
 
@@ -68,15 +68,17 @@ sudo nginx -t && sudo systemctl reload nginx
     --8<-- "exemples/l06-webui/webui.conf"
     ```
 
-**Estat de les proves:** s'han validat la sintaxi de Compose i la de Nginx. Els contenidors **no s'han engegat**:
-assageu-ho abans de classe.
+**Estat de les proves (24/12/2026):** els contenidors s'han engegat de debò a Ubuntu 26.04, i s'ha comprovat que Ollama no té
+cap port ni sortida a Internet, que la web només escolta a `127.0.0.1`, que el primer compte és l'administrador i que el
+segon ja no es pot registrar. De Nginx se n'ha provat la configuració, però **no** la cadena sencera des d'un navegador:
+assageu-la abans de classe.
 
 ## Comprovació
 
 | Prova | Ha de passar |
 | --- | --- |
 | Des d'una altra màquina, `http://IP:3000` i `http://IP:11434` | No connecta |
-| `https://ia.empresa.lab:8444` amb un compte nou | «Pendent d'activació» |
+| `https://ia.empresa.lab:8444`, intentar registrar un compte nou | No es pot: només els crea l'administrador |
 | `docker compose exec webui env` | No surt cap clau que no hi hagi de ser |
 | Un usuari normal busca on executar codi | No hi és |
 
