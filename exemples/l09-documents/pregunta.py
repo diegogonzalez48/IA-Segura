@@ -77,7 +77,7 @@ except ia.ErrorIA as error:
 resposta = ia.net(r["text"]).strip()
 print(f"\n{resposta}\n")
 cites = {int(c) for c in re.findall(r"\[(\d+)\]", resposta)}
-if "No surt als documents" in resposta:
+if resposta.startswith("No surt als documents"):
     print("El model diu que no hi és. Comprova-ho tu també.")
 elif not cites or cites - set(range(1, len(trobats) + 1)):
     print("COMPTE: no cita cap fragment, o en cita un que no existeix. No te'n fiïs.")

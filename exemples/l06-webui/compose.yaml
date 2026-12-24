@@ -2,7 +2,7 @@
 name: ia-segura
 services:
   ollama:
-    image: ollama/ollama:0.35.0            # mínim segur el 24/12/2026: reviseu «Fallades greus»
+    image: ollama/ollama:0.40.25           # estable el 24/12/2026; mínim, 0.35.0. Reviseu «Fallades greus»
     environment:
       OLLAMA_NO_CLOUD: "1"
     volumes: ["models:/root/.ollama"]

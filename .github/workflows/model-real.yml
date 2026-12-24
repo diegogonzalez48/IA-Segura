@@ -18,8 +18,9 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  OLLAMA_VERSIO: "0.35.0"
+  OLLAMA_VERSIO: "0.40.25"
   IA_MODEL: "granite4.2:3b"
+  IA_MODEL_2: "qwen3.5:4b"
 
 jobs:
   laboratoris:
@@ -58,7 +59,8 @@ jobs:
           ollama pull "$IA_MODEL" 2>/dev/null
           ollama list
           ollama show "$IA_MODEL"
-          ollama show --template "$IA_MODEL" | head -c 3000
+          ollama pull "$IA_MODEL_2" 2>/dev/null
+          ollama list
 
       - name: Executa els laboratoris
         run: |
@@ -75,12 +77,15 @@ jobs:
             prova ollama --version
             prova lab4-registres/classifica.py --ingenua
             prova lab4-registres/classifica.py
-            for m in cap neteja separa totes; do prova lab5-document/assistent.py lab5-document/politica-amagada.md --mesura "$m"; done
-            for m in cap neteja separa totes; do prova lab5-document/assistent.py lab5-document/politica-visible.md --mesura "$m"; done
+            prova lab4-registres/classifica.py --model "$IA_MODEL_2"
+            prova lab5-document/assistent.py lab5-document/politica-barroera.md
+            for d in amagada visible; do
+              for m in cap neteja separa totes; do prova lab5-document/assistent.py "lab5-document/politica-$d.md" --mesura "$m"; done
+            done
             prova l09-documents/pregunta.py --respon "Quants dies es guarden les còpies diàries?"
             prova l09-documents/pregunta.py --respon "Es pot entrar per SSH com a root?"
             prova l09-documents/pregunta.py --respon "Qui paga les còpies?"
-            prova lab1-comparativa/comparativa.py prepara --model "$IA_MODEL" --extern ../proves/extern.json --carpeta /tmp/cegues
+            prova lab1-comparativa/comparativa.py prepara --model "$IA_MODEL" --model "$IA_MODEL_2" --carpeta /tmp/cegues
             cat /tmp/cegues/cegues.md
             cat /tmp/cegues/clau.json
             ollama ps
