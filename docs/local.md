@@ -1,0 +1,50 @@
+# Comparativa: eines gratuïtes en local
+
+<p class="revisio" data-revisio="2026-12-24" data-dies="90">Última revisió: <strong>24/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+
+!!! abstract "En 1 minut"
+    Ollama és la millor base per al curs, perquè és un servei que s'administra, s'assegura i s'audita com qualsevol altre. Jan serveix per començar sense terminal, i Open WebUI per compartir un servidor amb comptes.
+
+| Programa | Llicència | Port | Per a què | Avís de seguretat |
+| --- | --- | --- | --- | --- |
+| Ollama | MIT | 11434 | Servei de models amb API | L'API local no té autenticació. També ofereix models al núvol: cal desactivar-los. |
+| Jan | Apache 2.0 | 1337 | Xat d'escriptori obert | Clau d'API opcional. |
+| LM Studio | Propietària, gratuïta també a la feina | 1234 | Xat d'escriptori molt fàcil | Codi tancat. Els testimonis d'API venen desactivats. Fallades crítiques el 2026: vegeu [Fallades greus](fallades.md). |
+| Open WebUI | Pròpia, amb clàusula de marca | 8080 | Web compartida amb usuaris | No és codi obert en sentit estricte: amb més de 50 usuaris no se'n pot treure la marca. |
+| AnythingLLM | MIT | No indicat | Preguntes sobre documents propis | Té funcions d'agent: deixeu-les apagades. |
+| llama.cpp | MIT | Configurable | Entendre el motor i mesurar | Cal posar-hi autenticació al davant si s'obre a la xarxa. |
+| GPT4All | MIT | 4891 | — | Descartat: sense versions noves des del febrer de 2025. |
+
+Fonts: [aplicacions locals](https://vdf.ai/blog/best-local-llm-apps/) i [documentació d'Ollama](https://docs.ollama.com/faq).
+
+## Eines complementàries
+
+No substitueixen les anteriors ni afegeixen hores: encaixen en lliçons i laboratoris que ja hi són. No s'han provat.
+
+| Eina | Llicència | Per a què | On |
+| --- | --- | --- | --- |
+| [Salamandra i ALIA](https://langtech-bsc.gitbook.io/aina-kit/models/models-de-text) (BSC) | Apache 2.0 | Models públics amb català. ALIA té 40.000 milions de paràmetres i no cap als PC; provar Salamandra de 2B o 7B. | L5 i laboratori 1 |
+| [garak](https://trent.ai/blog/best-llm-security-tools/) (NVIDIA) | Apache 2.0 | Escàner de vulnerabilitats de models | L10 i C038 |
+| [promptfoo](https://vdf.ai/blog/ai-red-teaming-tools/) | MIT; propietat d'OpenAI des de març de 2026 | Proves repetibles per comparar i atacar | Laboratoris 1 i 5 |
+| [Presidio](https://ai-tldr.dev/learn/evaluation-safety/alignment-safety/what-is-microsoft-presidio/) | MIT | Detectar i amagar dades personals en local. Falta comprovar-ne el català. | L8 i laboratori 4 |
+| [Unsloth](https://hyscaler.com/insights/unsloth-studio-tutorial/) | Apache 2.0 el nucli; AGPL 3.0 la interfície | Ajustar models amb dades pròpies. Per entrenar cal una gràfica compatible o un Mac. | L5, demostració del docent |
+| [Lumo](https://bearly.ai/guides/lumo-ai-review) (Proton) | Servei al núvol, amb pla gratuït | Alternativa europea que diu que no guarda registres ni entrena amb els xats. El centre n'hauria de signar el contracte i fer l'avaluació d'impacte. | L1 i L2 |
+
+## Quin model cap a cada PC
+
+A classe hi sol haver PC desiguals: 8, 16 o 32 GB. La mida de la descàrrega no és tota la memòria: cal deixar-hi uns quants GB més per al context, a part del sistema i de la MV.
+
+| Equip | Model de partida | Descàrrega | Com treballar-hi |
+| --- | --- | --- | --- |
+| 8 GB | `granite4.2:3b` | 2,2 GB | Sense cap MV engegada, o amb navegador cap al PC del grup |
+| 16 GB | `qwen3.5:4b`; `qwen3.5:9b` sense MV | 4,0 GB; 7,6 GB | Individual |
+| 32 GB | `qwen3.5:9b` o `gemma4:12b` | 7,6 GB; 8,0 GB | Servidor del grup |
+
+Font de les mides: [guia de models per memòria](https://locul.ai/blog/best-local-llm). El repartiment per equip és una proposta per provar. Reviseu la llicència a la fitxa de cada model.
+
+**Límits que cal dir a classe**
+
+- Sense targeta gràfica, la resposta és lenta i un model petit s'equivoca més.
+- Ollama atén una sola petició alhora per model si no es canvia `OLLAMA_NUM_PARALLEL`: una classe sencera contra un PC fa cua.
+- Molts servidors antics (per exemple, amb Opteron 6200 o 6300) no tenen AVX2, l'extensió que accelera la inferència en CPU. Tenir molta RAM hi fa cabre models grans, però no els fa ràpids.
+- Local no vol dir segur: només vol dir que la responsabilitat és vostra.

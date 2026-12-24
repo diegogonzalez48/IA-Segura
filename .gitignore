@@ -1,0 +1,10 @@
+site/
+.venv/
+__pycache__/
+.cache/
+
+# Mai al repositori: claus, models ni dades reals
+.env
+*.key
+*.gguf
+*.safetensors

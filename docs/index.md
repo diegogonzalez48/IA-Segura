@@ -1,0 +1,48 @@
+# IA segura
+
+Triar, muntar i **qüestionar** eines d'intel·ligència artificial amb criteri d'administrador de sistemes: al núvol i en
+local, de pagament i gratuïtes. CFGS ASIX, perfil professional en ciberseguretat. Curs 2026-27.
+
+!!! danger "Ús sota la vostra responsabilitat"
+    Material educatiu, ofert **tal com és i sense cap garantia**. Qui instal·la una eina, executa una ordre o hi posa
+    dades decideix i respon de l'ús que en fa. L'autor no es fa responsable, en la mesura que ho permet la llei, dels
+    danys, pèrdues de dades, costos o sancions que se'n puguin derivar. Esmentar una eina no és recomanar-la ni
+    autoritzar-la. [Llegiu l'avís complet](responsabilitat.md).
+
+!!! warning "Aquest contingut caduca"
+    La IA canvia cada setmana. Les eines, els preus, les versions, les fallades i les normes són les consultades el
+    **24/12/2026** i poden haver quedat antigues. Abans d'instal·lar, pagar o autoritzar res, comproveu-ho a la font
+    oficial. Si no coincideixen, val la font oficial.
+
+## La pregunta del curs
+
+**Quines dades surten, cap a on, i com comprovo la resposta?**
+
+1. No s'executa cap ordre que no es sàpiga explicar.
+2. Tota ordre es prova primer en una màquina virtual amb instantània.
+3. Tota afirmació important es comprova a la documentació oficial.
+4. Tot ús es declara: eina, finalitat, prompts i com s'ha verificat.
+
+## Per on començar
+
+| Si vols… | Vés a |
+| --- | --- |
+| Saber què pots escriure en una IA i què no | [Semàfor de dades](semafor.md) |
+| Comparar ChatGPT, Claude, Gemini, Copilot i d'altres | [Eines al núvol](nuvol.md) |
+| Fer servir IA al teu PC, sense pagar | [Eines en local](local.md) |
+| Baixar un model de confiança | [Models oficials](models.md) |
+| Saber quines fallades ha tingut cada eina i la versió mínima | [Fallades greus](fallades.md) |
+| Muntar el curs a classe | [Temari](temari.md), [laboratoris](laboratoris.md) i [idees per mòdul](moduls.md) |
+| Relacionar-ho amb les orientacions del Departament | [Normativa](normativa.md) i [marc educatiu](marc-educatiu.md) |
+
+## Estat del material
+
+| Part | Estat |
+| --- | --- |
+| Comparatives, models, fallades i normativa | Consultades el 24/12/2026, amb les fonts enllaçades. Algunes fonts són de tercers. |
+| Lliçons L0–L12 | Només el programa: encara no estan desenvolupades |
+| Laboratoris 1–5 | Proposta **sense provar** |
+
+!!! note "Llicència i autoria"
+    Material docent de Diego González (curs 2026-27), redactat amb l'ajuda de Claude (Anthropic), amb llicència
+    [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).

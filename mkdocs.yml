@@ -1,0 +1,84 @@
+site_name: IA segura
+site_description: Comparar, muntar i qüestionar eines d'IA, al núvol i en local, amb criteri de seguretat
+site_author: Diego González
+site_url: https://diegogonzalez48.github.io/IA-Segura/
+repo_url: https://github.com/diegogonzalez48/IA-Segura
+repo_name: IA-Segura
+# Surt al peu de totes les pàgines.
+copyright: >-
+  Material educatiu sense garanties. Ús sota la vostra responsabilitat.
+  <a href="https://diegogonzalez48.github.io/IA-Segura/responsabilitat/">Avís complet</a> · CC BY-NC-SA 4.0
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: material
+  language: ca
+  # Fonts del sistema: el navegador no contacta amb Google Fonts.
+  font: false
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Mode fosc
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clar
+nav:
+  - Inici: index.md
+  - "1 · Abans de començar":
+      - Semàfor de dades: semafor.md
+      - Problemes i com evitar-los: problemes.md
+  - "2 · Comparatives":
+      - Eines al núvol: nuvol.md
+      - Eines en local: local.md
+      - Models oficials: models.md
+      - Fallades greus: fallades.md
+  - "3 · El curs":
+      - Temari: temari.md
+      - Laboratoris: laboratoris.md
+      - Idees per mòdul: moduls.md
+  - "4 · Normativa":
+      - Normativa i avaluació: normativa.md
+      - Marc educatiu català: marc-educatiu.md
+  - Vigència i manteniment: vigencia.md
+  - Historial de canvis: canvis.md
+  - Avís de responsabilitat: responsabilitat.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+# Avís de pàgines antigues, allotjat al mateix web: cap petició a tercers.
+extra_css:
+  - assets/revisio.css
+extra_javascript:
+  - assets/revisio.js

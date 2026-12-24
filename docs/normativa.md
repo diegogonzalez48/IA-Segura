@@ -1,0 +1,32 @@
+# Normativa i avaluació
+
+<p class="revisio" data-revisio="2026-12-24" data-dies="90">Última revisió: <strong>24/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+
+!!! abstract "En 1 minut"
+    El centre ha d'autoritzar les eines abans de començar; tenir un compte gratuït no n'hi ha prou. Això no és assessorament jurídic: els dubtes són per al delegat de protecció de dades del Departament.
+
+| Norma | Què implica al curs |
+| --- | --- |
+| [DOIGC, protecció de dades, apartat 19](https://documents.espai.educacio.gencat.cat/IPCNormativa/DOIGC/GEST_Proteccio_dades.pdf) | Formació prèvia del personal, només eines autoritzades, cap dada personal o interna en eines no validades, ús registrat i declarat. |
+| [Orientacions d'IA del Departament, setembre de 2026](https://repositori.educacio.gencat.cat/handle/20.500.12694/8382) | De 14 a 18 anys, autorització de la família recomanada, i necessària si ho exigeix l'eina. Entrenament i memòria persistent desactivats. Cal evitar els sistemes amb agents. |
+| [Reglament d'IA, calendari després del Reglament UE 2026/1744](https://kdscybersecurity.com/guides/eu-digital-omnibus-ai) | Alfabetització en IA des del 2/2/2025; transparència des del 2/8/2026; alt risc de l'annex III, que inclou educació, des del 2/12/2027. |
+| RGPD i LOPDGDD | Base legal, contracte d'encarregat del tractament i minimització. |
+
+El [marc educatiu](marc-educatiu.md) relaciona cada orientació del Departament amb el curs, amb codi i pàgina. Les dates del Reglament d'IA surten d'una guia de tercers: cal comprovar-les a EUR-Lex.
+
+## Nivells d'ús a les activitats
+
+Cada enunciat indica un nivell. Si el centre aprova una escala pròpia (OIA-15), es fa servir aquella.
+
+| Nivell | Què es permet | Exemple |
+| --- | --- | --- |
+| 0 Sense IA | Res | Proves pràctiques i qüestionaris |
+| 1 Consulta | Preguntar i entendre | Teoria i repàs |
+| 2 Amb declaració | Generar esborranys i codi, declarats i verificats | Pràctiques i projecte |
+
+## Com s'avalua
+
+- Es puntua la verificació, no la qualitat del text generat.
+- La defensa oral comprova que l'alumne entén el que lliura.
+- No es fan servir detectors d'IA: donen falsos positius i les orientacions els desaconsellen.
+- La IA no avalua ni qualifica l'alumnat (OIA-37). Pot ajudar a redactar una rúbrica, que revisa el docent.

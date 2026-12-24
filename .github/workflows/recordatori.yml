@@ -1,0 +1,40 @@
+name: Recordatori de revisió
+
+on:
+  schedule:
+    # El dia 1 de cada mes a les 05:23 UTC.
+    - cron: "23 5 1 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  recordatori:
+    name: Obre una incidència mensual
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write # obrir la incidència
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # La revisió l'ha de fer una persona: aquí només es prepara la llista.
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          titol="Revisió mensual $(date -u +%Y-%m)"
+          if gh issue list --state all --limit 200 --json title --jq '.[].title' | grep -Fxq "$titol"; then
+            echo "Ja existeix: $titol"
+            exit 0
+          fi
+          {
+            echo "Comproveu cada pàgina a les fonts oficials i actualitzeu-ne la data (\`data-revisio\` i el text visible)."
+            echo "Prioritat: versions mínimes i fallades (\`fallades.md\`)."
+            echo
+            python3 proves/revisions.py
+          } > cos.md
+          gh issue create --title "$titol" --body-file cos.md
