@@ -16,10 +16,23 @@ de seguretat. CFGS ASIX, perfil professional en ciberseguretat.
 | --- | --- |
 | Abans de començar | [Semàfor de dades](docs/semafor.md), [problemes](docs/problemes.md) |
 | Comparatives | [Núvol](docs/nuvol.md), [local](docs/local.md), [models oficials](docs/models.md), [fallades greus](docs/fallades.md) |
-| El curs | [Temari](docs/temari.md), [laboratoris](docs/laboratoris.md), [idees per mòdul](docs/moduls.md) |
+| [L0–L12](docs/temari.md) | Què és un model, dades, comparar, verificar, IA local, codi, registres, documents, atacs, agents i marc legal |
+| [Labs 1–5](docs/laboratoris.md) | Comparativa a cegues, servidor bastionat, paquet fantasma, regles contra IA, injecció indirecta |
+| Per al docent | [Idees per mòdul](docs/moduls.md), [plantilles](docs/plantilles.md) |
 | Normativa | [Normativa i avaluació](docs/normativa.md), [marc educatiu català](docs/marc-educatiu.md) |
 
-**Estat:** les lliçons són un programa sense desenvolupar i els laboratoris **no s'han provat**.
+## Proves
+
+```bash
+python3 proves/prova_exemples.py      # els guions, amb un Ollama de mentida
+proves/prova-servidor.sh              # el Nginx del lab 2 (cal tenir Nginx i el port 11434 lliure)
+```
+
+**Provat el 24/12/2026** a Ubuntu 26.04 amb Ollama 0.40.25, `granite4.2:3b` i `qwen3.5:4b`. **No provat:** Open WebUI
+engegat, el lab 2 amb dues màquines i tallafoc, i les sessions amb alumnat. Detall a
+[Laboratoris](docs/laboratoris.md#que-sha-provat-i-que-no).
+
+`exemples/lab3-paquet/generat.sh` és **insegur a propòsit**: és per llegir-lo.
 
 ## Web
 
@@ -39,10 +52,10 @@ Quan reviseu una pàgina, canvieu-ne **les dues dates** (`data-revisio` i el tex
 
 | Contingut | Termini |
 | --- | --- |
-| Fallades i versions mínimes | 30 dies, i abans de cada laboratori |
-| Núvol, local, models, laboratoris i normativa | 90 dies |
-| Problemes | 180 dies |
-| Semàfor, temari i idees per mòdul | 365 dies |
+| Fallades, L4, L6 i lab 2 (versions) | 30 dies, i abans de cada laboratori |
+| Núvol, local, models, laboratoris, normativa i la majoria de lliçons | 90 dies |
+| Problemes, L2, L3, L7, L9, lab 3 i bibliografia | 180 dies |
+| Semàfor, temari, L0, plantilles i idees per mòdul | 365 dies |
 
 | Component | Versió fixada | Fi de suport |
 | --- | --- | --- |
@@ -53,6 +66,9 @@ Quan reviseu una pàgina, canvieu-ne **les dues dates** (`data-revisio` i el tex
 
 - `recordatori.yml`: obre una incidència l'1 de cada mes amb les pàgines per revisar. GitHub atura les tasques programades
   dels repositoris públics amb 60 dies sense activitat; l'avís vermell del web funciona igualment.
+- `exemples.yml`: guions, Nginx i ShellCheck, a cada canvi i cada mes.
+- `model-real.yml`: executa els laboratoris amb Ollama i dos models petits. Quan actualitzeu Ollama, canvieu-hi la versió, i
+  també a la L4, a la L6 i a `compose.yaml`.
 - `auditoria.yml`: `pip-audit`, dates de revisió i enllaços (lychee).
 - Dependabot, cada dilluns. Cal activar les alertes i el *secret scanning* a *Settings → Advanced Security*.
 

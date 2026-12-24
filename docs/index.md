@@ -32,7 +32,8 @@ local, de pagament i gratuïtes. CFGS ASIX, perfil professional en cibersegureta
 | Fer servir IA al teu PC, sense pagar | [Eines en local](local.md) |
 | Baixar un model de confiança | [Models oficials](models.md) |
 | Saber quines fallades ha tingut cada eina i la versió mínima | [Fallades greus](fallades.md) |
-| Muntar el curs a classe | [Temari](temari.md), [laboratoris](laboratoris.md) i [idees per mòdul](moduls.md) |
+| Començar el curs | [L0 · Què és un model de llenguatge](l00-que-es.md) |
+| Muntar-lo a classe | [Temari](temari.md), [laboratoris](laboratoris.md), [plantilles](plantilles.md) i [idees per mòdul](moduls.md) |
 | Relacionar-ho amb les orientacions del Departament | [Normativa](normativa.md) i [marc educatiu](marc-educatiu.md) |
 
 ## Estat del material
@@ -40,8 +41,8 @@ local, de pagament i gratuïtes. CFGS ASIX, perfil professional en cibersegureta
 | Part | Estat |
 | --- | --- |
 | Comparatives, models, fallades i normativa | Consultades el 24/12/2026, amb les fonts enllaçades. Algunes fonts són de tercers. |
-| Lliçons L0–L12 | Només el programa: encara no estan desenvolupades |
-| Laboratoris 1–5 | Proposta **sense provar** |
+| Lliçons L0–L12 | Desenvolupades. Encara no s'han fet servir a classe |
+| Laboratoris 1–5 | Els guions s'han provat amb models de debò. Les sessions, no: [detall](laboratoris.md#que-sha-provat-i-que-no) |
 
 !!! note "Llicència i autoria"
     Material docent de Diego González (curs 2026-27), redactat amb l'ajuda de Claude (Anthropic), amb llicència

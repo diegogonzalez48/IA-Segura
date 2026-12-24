@@ -5,7 +5,7 @@ name: Prova amb un model de debò
 on:
   push:
     branches: [main]
-    paths: ["exemples/**", ".github/workflows/model-real.yml"]
+    paths: ["exemples/**", "proves/prova-webui.sh", ".github/workflows/model-real.yml"]
   schedule:
     # El dia 2 de cada mes a les 05:41 UTC.
     - cron: "41 5 2 * *"
@@ -90,3 +90,16 @@ jobs:
             cat /tmp/cegues/clau.json
             ollama ps
           } | tee -a "$GITHUB_STEP_SUMMARY"
+
+  webui:
+    name: Open WebUI (lliçó 6)
+    runs-on: ubuntu-26.04
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - run: proves/prova-webui.sh

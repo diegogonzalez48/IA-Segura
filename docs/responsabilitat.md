@@ -7,7 +7,7 @@
 ## Sense garanties
 
 El contingut s'ofereix **tal com és**, sense cap garantia d'exactitud, vigència, seguretat o adequació a un ús concret.
-Els laboratoris i les ordres no s'han provat. L'autor no es fa responsable, en la mesura que ho permet la llei, dels danys,
+Algunes ordres no s'han provat, i les que sí, només en un entorn concret: ho diu a cada pàgina. L'autor no es fa responsable, en la mesura que ho permet la llei, dels danys,
 pèrdues de dades, costos, interrupcions o sancions que se'n puguin derivar.
 
 ## Què decideix cadascú

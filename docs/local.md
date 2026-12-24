@@ -37,10 +37,10 @@ A classe hi sol haver PC desiguals: 8, 16 o 32 GB. La mida de la descàrrega no 
 | Equip | Model de partida | Descàrrega | Com treballar-hi |
 | --- | --- | --- | --- |
 | 8 GB | `granite4.2:3b` | 2,2 GB | Sense cap MV engegada, o amb navegador cap al PC del grup |
-| 16 GB | `qwen3.5:4b`; `qwen3.5:9b` sense MV | 4,0 GB; 7,6 GB | Individual |
+| 16 GB | `qwen3.5:4b`; `qwen3.5:9b` sense MV | 3,3 GB; 7,6 GB | Individual |
 | 32 GB | `qwen3.5:9b` o `gemma4:12b` | 7,6 GB; 8,0 GB | Servidor del grup |
 
-Font de les mides: [guia de models per memòria](https://locul.ai/blog/best-local-llm). El repartiment per equip és una proposta per provar. Reviseu la llicència a la fitxa de cada model.
+Font de les mides: [guia de models per memòria](https://locul.ai/blog/best-local-llm). Les de `granite4.2:3b` i `qwen3.5:4b` s'han comprovat baixant-los. El repartiment per equip és una proposta per provar. Reviseu la llicència a la fitxa de cada model.
 
 **Límits que cal dir a classe**
 

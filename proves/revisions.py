@@ -16,15 +16,15 @@ for fitxer in sorted(docs.rglob("*.md")):
         continue
     trobat = PATRO.search(fitxer.read_text(encoding="utf-8"))
     if not trobat:
-        print(f"- [ ] `{fitxer.name}`: **falta la data de revisió**")
+        print(f"- [ ] `{fitxer.relative_to(docs)}`: **falta la data de revisió**")
         errors += 1
         continue
     data = datetime.date.fromisoformat(trobat[1])
     if data.strftime("%d/%m/%Y") != trobat[3] or data > avui:
-        print(f"- [ ] `{fitxer.name}`: **les dues dates no coincideixen o són futures**")
+        print(f"- [ ] `{fitxer.relative_to(docs)}`: **les dues dates no coincideixen o són futures**")
         errors += 1
         continue
     dies = (avui - data).days
     estat = "**CADUCADA**" if dies > int(trobat[2]) else "dins del termini"
-    print(f"- [ ] `{fitxer.name}`: fa {dies} dies (màxim {trobat[2]}), {estat}")
+    print(f"- [ ] `{fitxer.relative_to(docs)}`: fa {dies} dies (màxim {trobat[2]}), {estat}")
 sys.exit(1 if errors and "--estricte" in sys.argv else 0)

@@ -48,13 +48,38 @@ nav:
       - Eines en local: local.md
       - Models oficials: models.md
       - Fallades greus: fallades.md
-  - "3 · El curs":
+  - "3 · Primeres passes":
       - Temari: temari.md
-      - Laboratoris: laboratoris.md
+      - "L0 · Què és un model": l00-que-es.md
+      - "L1 · Dades i confiança": l01-dades.md
+      - "L2 · Comparar amb mètode": l02-comparar.md
+      - "L3 · Demanar i verificar": l03-demanar.md
+  - "4 · IA en local":
+      - "L4 · IA local segura": l04-ia-local.md
+      - "L5 · Triar i verificar models": l05-models.md
+      - "L6 · Servidor compartit": l06-servidor.md
+  - "5 · IA a la feina":
+      - "L7 · Codi generat": l07-codi.md
+      - "L8 · Registres i incidents": l08-registres.md
+      - "L9 · Preguntar a la documentació": l09-documents.md
+  - "6 · Ciberseguretat":
+      - "L10 · Atacs a la IA": l10-atacs.md
+      - "L11 · Agents i MCP": l11-agents.md
+      - "L12 · IA ofensiva i marc legal": l12-ofensiva.md
+  - "7 · Laboratoris":
+      - Quins hi ha i què s'ha provat: laboratoris.md
+      - "Lab 1 · Comparativa a cegues": labs/lab1-comparativa.md
+      - "Lab 2 · Servidor bastionat": labs/lab2-servidor.md
+      - "Lab 3 · El paquet fantasma": labs/lab3-paquet.md
+      - "Lab 4 · Regles contra IA": labs/lab4-registres.md
+      - "Lab 5 · El document que mana": labs/lab5-document.md
+  - "8 · Per al docent":
       - Idees per mòdul: moduls.md
-  - "4 · Normativa":
+      - Plantilles: plantilles.md
+  - "9 · Normativa":
       - Normativa i avaluació: normativa.md
       - Marc educatiu català: marc-educatiu.md
+  - Bibliografia: bibliografia.md
   - Vigència i manteniment: vigencia.md
   - Historial de canvis: canvis.md
   - Avís de responsabilitat: responsabilitat.md
@@ -77,6 +102,10 @@ markdown_extensions:
       alternate_style: true
   - pymdownx.tasklist:
       custom_checkbox: true
+  # Inclou els fitxers d'exemples/ a les pàgines: el que es llegeix és el que s'ha provat.
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
 # Avís de pàgines antigues, allotjat al mateix web: cap petició a tercers.
 extra_css:
   - assets/revisio.css
