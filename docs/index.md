@@ -34,6 +34,7 @@ local, de pagament i gratuïtes. CFGS ASIX, perfil professional en cibersegureta
 | Saber quines fallades ha tingut cada eina i la versió mínima | [Fallades greus](fallades.md) |
 | Començar el curs | [L0 · Què és un model de llenguatge](l00-que-es.md) |
 | Muntar-lo a classe | [Temari](temari.md), [laboratoris](laboratoris.md), [plantilles](plantilles.md) i [idees per mòdul](moduls.md) |
+| Llibres, vídeos, cursos i certificacions | [Bibliografia](bibliografia.md) i [certificacions](certificacions.md) |
 | Relacionar-ho amb les orientacions del Departament | [Normativa](normativa.md) i [marc educatiu](marc-educatiu.md) |
 
 ## Estat del material

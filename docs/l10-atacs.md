@@ -40,7 +40,8 @@ Treu-ne una i l'atac perd la major part de la força. És la primera pregunta qu
 | LLM09 | Debilitats en vectors i cerques | [L9](l09-documents.md) |
 | LLM10 | Tractament incorrecte de la sortida | La resposta és una entrada no fiable: s'ha de validar |
 
-Font: [Cloud Security Alliance](https://cloudsecurityalliance.org/blog/2026/10/21/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters).
+Font: [OWASP](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), amb el
+[resum de la Cloud Security Alliance](https://cloudsecurityalliance.org/blog/2026/10/21/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters).
 
 ## Les defenses, i el que val cada una
 

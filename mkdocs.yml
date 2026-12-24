@@ -79,7 +79,9 @@ nav:
   - "9 · Normativa":
       - Normativa i avaluació: normativa.md
       - Marc educatiu català: marc-educatiu.md
-  - Bibliografia: bibliografia.md
+  - "10 · Per saber-ne més":
+      - Bibliografia, webs i vídeos: bibliografia.md
+      - Cursos i certificacions: certificacions.md
   - Vigència i manteniment: vigencia.md
   - Historial de canvis: canvis.md
   - Avís de responsabilitat: responsabilitat.md
