@@ -7,13 +7,15 @@
 
 | Programa | Llicència | Port | Per a què | Avís de seguretat |
 | --- | --- | --- | --- | --- |
-| Ollama | MIT | 11434 | Servei de models amb API | L'API local no té autenticació. També ofereix models al núvol: cal desactivar-los. |
-| Jan | Apache 2.0 | 1337 | Xat d'escriptori obert | Clau d'API opcional. |
-| LM Studio | Propietària, gratuïta també a la feina | 1234 | Xat d'escriptori molt fàcil | Codi tancat. Els testimonis d'API venen desactivats. Fallades crítiques el 2026: vegeu [Fallades greus](fallades.md). |
-| Open WebUI | Pròpia, amb clàusula de marca | 8080 | Web compartida amb usuaris | No és codi obert en sentit estricte: amb més de 50 usuaris no se'n pot treure la marca. |
-| AnythingLLM | MIT | No indicat | Preguntes sobre documents propis | Té funcions d'agent: deixeu-les apagades. |
-| llama.cpp | MIT | Configurable | Entendre el motor i mesurar | Cal posar-hi autenticació al davant si s'obre a la xarxa. |
-| GPT4All | MIT | 4891 | — | Descartat: sense versions noves des del febrer de 2025. |
+| [Ollama](https://ollama.com/) (Ollama Inc.) | MIT | 11434 | Servei de models amb API | L'API local no té autenticació. També ofereix models al núvol: cal desactivar-los. |
+| [Jan](https://jan.ai/) (Menlo Research) | Apache 2.0 | 1337 | Xat d'escriptori obert | Clau d'API opcional. |
+| [LM Studio](https://lmstudio.ai/) (Element Labs) | Propietària, gratuïta també a la feina | 1234 | Xat d'escriptori molt fàcil | Codi tancat. Els testimonis d'API venen desactivats. Fallades crítiques el 2026: vegeu [Fallades greus](fallades.md). |
+| [Open WebUI](https://openwebui.com/) (Open WebUI Inc.) | Pròpia, amb clàusula de marca | 8080 | Web compartida amb usuaris | No és codi obert en sentit estricte: amb més de 50 usuaris no se'n pot treure la marca. |
+| [AnythingLLM](https://anythingllm.com/) (Mintplex Labs) | MIT | No indicat | Preguntes sobre documents propis | Té funcions d'agent: deixeu-les apagades. |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) (ggml, de Hugging Face) | MIT | Configurable | Entendre el motor i mesurar | Cal posar-hi autenticació al davant si s'obre a la xarxa. |
+| GPT4All (Nomic) | MIT | 4891 | — | Descartat: sense versions noves des del febrer de 2025. |
+
+Empresa, país i web oficial de cada programa, a [Qui hi ha al darrere](fabricants.md).
 
 Fonts: [aplicacions locals](https://vdf.ai/blog/best-local-llm-apps/) i [documentació d'Ollama](https://docs.ollama.com/faq).
 

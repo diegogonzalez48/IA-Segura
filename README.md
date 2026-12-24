@@ -15,7 +15,7 @@ de seguretat. CFGS ASIX, perfil professional en ciberseguretat.
 | Part | Contingut |
 | --- | --- |
 | Abans de començar | [Semàfor de dades](docs/semafor.md), [problemes](docs/problemes.md) |
-| Comparatives | [Núvol](docs/nuvol.md), [local](docs/local.md), [models oficials](docs/models.md), [fallades greus](docs/fallades.md) |
+| Comparatives | [Empreses i webs oficials](docs/fabricants.md), [Núvol](docs/nuvol.md), [local](docs/local.md), [models oficials](docs/models.md), [fallades greus](docs/fallades.md) |
 | [L0–L12](docs/temari.md) | Què és un model, dades, comparar, verificar, IA local, codi, registres, documents, atacs, agents i marc legal |
 | [Labs 1–5](docs/laboratoris.md) | Comparativa a cegues, servidor bastionat, paquet fantasma, regles contra IA, injecció indirecta |
 | Per saber-ne més | [Bibliografia, webs i vídeos](docs/bibliografia.md), [cursos i certificacions](docs/certificacions.md) |
@@ -54,7 +54,7 @@ Quan reviseu una pàgina, canvieu-ne **les dues dates** (`data-revisio` i el tex
 | Contingut | Termini |
 | --- | --- |
 | Fallades, L4, L6 i lab 2 (versions) | 30 dies, i abans de cada laboratori |
-| Núvol, local, models, certificacions, laboratoris, normativa i la majoria de lliçons | 90 dies |
+| Núvol, local, models, fabricants, certificacions, laboratoris, normativa i la majoria de lliçons | 90 dies |
 | Problemes, L2, L3, L7, L9, lab 3 i bibliografia | 180 dies |
 | Semàfor, temari, L0, plantilles i idees per mòdul | 365 dies |
 

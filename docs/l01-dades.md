@@ -26,6 +26,8 @@ la solució:
 
 ## Les cinc preguntes a qualsevol eina
 
+Abans de res, comprova que ets **al web de debò**: [empreses i dominis oficials](fabricants.md).
+
 | Pregunta | On es mira |
 | --- | --- |
 | Fa servir els xats per **entrenar**? | Ajustos de privadesa del compte |
