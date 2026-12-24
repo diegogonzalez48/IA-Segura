@@ -44,7 +44,7 @@ Aquesta pàgina surt dels documents originals: els dos d'Educació, llegits senc
 | OIA-37 (p. 39) | La IA no avalua ni qualifica. Cap treball creatiu de l'alumnat a la IA; la resta, pseudonimitzada. | El docent corregeix. La IA pot ajudar a fer la rúbrica. |
 | OIA-38 (p. 40) | Desaconsella els detectors d'IA | No se'n fan servir. En cas de dubte, es pregunta a l'alumne. |
 
-El document també recomana la guia [La intel·ligència artificial al vostre ordinador personal](https://www.softcatala.org/ia-local/), de Softcatalà (p. 48), i un [informe de l'IIIA-CSIC sobre la IA a la formació professional](https://www.iiia.csic.es/media/filer_public/51/01/51014b6c-5804-4ec6-9d18-44e536d5b3cb/aea_informeinteligencia-artificial-fp_esp_final_compressed.pdf) (p. 58). No els hem revisat.
+El document també recomana la guia [La intel·ligència artificial al vostre ordinador personal](https://www.softcatala.org/ia-local/), de Softcatalà (p. 48), i un [informe de l'IIIA-CSIC sobre la IA a la formació professional](https://www.iiia.csic.es/media/filer_public/51/01/51014b6c-5804-4ec6-9d18-44e536d5b3cb/aea_informe-inteligencia-artificial-fp_esp_final_compressed.pdf) (p. 58). No els hem revisat.
 
 ## Treball de Recerca, traslladat a 0379
 
