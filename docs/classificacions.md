@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | Quin model **local** és més capaç | Artificial Analysis: [fins a 4B](https://artificialanalysis.ai/models/open-source/tiny) i [de 4B a 40B](https://artificialanalysis.ai/models/open-source/small) | Moltes proves resumides en un índex |
 | Quines respostes **agraden més** | [Arena](https://arena.ai/leaderboard/text) (abans LMArena i Chatbot Arena) | Vots de persones entre dues respostes anònimes. Mesura preferència, **no si és veritat** |
+| El mateix, amb una web **pública europea** | [compar:IA](https://arene.comparia.beta.gouv.fr/ranking) | Vots a cegues, sobretot en francès. Hi posa la mida, l'energia i el tipus de llicència de cada model |
 | Com evoluciona tot plegat | [Epoch AI](https://epoch.ai/benchmarks) | Proves pròpies i externes, amb històric |
 | Com de **ràpid** va la IA al meu equip | [MLPerf Client](https://mlcommons.org/benchmarks/client/) | Velocitat, **no intel·ligència**. És un programa que s'instal·la |
 
@@ -32,10 +33,20 @@ Cap no és un organisme oficial que reparteixi títols. Són entitats identifica
 | --- | --- | --- | --- |
 | Artificial Analysis | [Artificial Analysis, Inc.](https://artificialanalysis.ai/about), empresa privada | Estats Units | Subscripcions i proves privades per a empreses d'IA. Diu que ningú no paga per sortir als rànquings públics |
 | Arena | Arena Intelligence Inc., empresa privada nascuda a la Universitat de Berkeley | Estats Units | Inversors privats. Ven avaluacions als mateixos fabricants que classifica |
+| compar:IA | [Ministeri de Cultura](https://www.data.gouv.fr/datasets/compar-ia), **govern** | **França** | Diners públics. Publica les converses i els vots com a dades obertes |
 | Epoch AI | [Epoch AI](https://epoch.ai/about/transparency), entitat sense ànim de lucre | Estats Units | Donacions. El 2024 va tardar a dir que OpenAI havia pagat una de les seves proves, FrontierMath |
 | MLPerf | [MLCommons](https://mlcommons.org/about-us/), consorci sense ànim de lucre | Estats Units | Empreses i universitats. Hi ha fabricants que també s'hi mesuren, com NVIDIA, Intel i Google |
 | ARC Prize | [ARC Prize Foundation](https://arcprize.org/policy), entitat sense ànim de lucre | Estats Units | Donacions, també de laboratoris d'IA |
 | Kaggle Game Arena | Kaggle, de Google | Estats Units | Google, que també hi competeix |
+
+### I NVIDIA? I altres governs?
+
+- **NVIDIA** té una [pàgina de rendiment](https://www.nvidia.com/en-us/data-center/dgx-cloud-benchmarking/), però mesura la
+  velocitat del **seu** maquinari, no quin model respon millor. Per comparar marques, MLPerf.
+- **Estats Units:** el CAISI, del NIST, publica informes solts, com el de
+  [DeepSeek V4 Pro](https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro). No és un rànquing.
+- **Regne Unit:** l'AI Security Institute publica [Inspect](https://inspect.aisi.org.uk/evals/), un conjunt de proves per
+  executar un mateix. Tampoc no és un rànquing.
 
 ### Quines duraran?
 
@@ -43,7 +54,7 @@ Ningú no ho pot garantir. Un domini que caduca el pot comprar qualsevol i ompli
 
 | Estabilitat | Web | Per què |
 | --- | --- | --- |
-| **Més alta** | MLPerf, Kaggle | Un consorci amb moltes empreses, i Google |
+| **Més alta** | compar:IA, MLPerf, Kaggle | Un domini de govern (`gouv.fr`), un consorci amb moltes empreses, i Google |
 | **Mitjana** | Epoch AI, ARC Prize | Viuen de donacions |
 | **Més baixa** | Artificial Analysis, Arena | Empreses joves. Arena ja ha canviat dues vegades de nom i de domini |
 
@@ -56,6 +67,7 @@ Ningú no ho pot garantir. Un domini que caduca el pot comprar qualsevol i ompli
 
 !!! danger "🔒 Mirar sí, escriure-hi no"
     - Per consultar aquests rànquings **no cal** compte, ni instal·lar res, ni donar dades.
+    - **compar:IA també és un xat**, i les preguntes i respostes es publiquen. Només la classificació.
     - **Arena també és un xat.** Avisa que les converses es passen als proveïdors d'IA i es poden fer públiques
       ([política de privacitat](https://help.arena.ai/articles/3765052346-privacy-policy)). A classe, només la classificació.
     - Hem comprovat qui és el responsable i quin és el domini. **No és una auditoria de seguretat** de cada web.

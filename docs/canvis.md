@@ -2,6 +2,7 @@
 
 | Data | Canvi |
 | --- | --- |
+| 25/12/2026 | Rànquings: compar:IA, del govern francès, i què publiquen NVIDIA, els Estats Units i el Regne Unit. |
 | 25/12/2026 | Pàgina de rànquings i campionats de models, amb qui hi ha al darrere, i vigilància setmanal dels dominis recomanats. |
 | 24/12/2026 | Pàgina d'empreses i dominis oficials, i enllaç oficial a cada eina de les comparatives. |
 | 24/12/2026 | Bibliografia amb vídeos i pràctica en línia, i pàgina de cursos i certificacions. |
