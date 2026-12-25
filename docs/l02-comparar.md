@@ -13,6 +13,8 @@
 - Canvien cada setmana, i el nom del producte es manté encara que canviï el model de sota.
 - De vegades els publica qui ven l'eina.
 
+Quins són fiables i on es consulten: [Rànquings i campionats](classificacions.md).
+
 ## Les cinc regles d'una comparació justa
 
 1. **Les mateixes preguntes**, escrites igual, en un xat nou cada vegada.

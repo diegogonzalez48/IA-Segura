@@ -41,6 +41,7 @@ theme:
 nav:
   - Inici: index.md
   - Empreses i webs oficials: fabricants.md
+  - Rànquings i campionats: classificacions.md
   - "1 · Abans de començar":
       - Semàfor de dades: semafor.md
       - Problemes i com evitar-los: problemes.md

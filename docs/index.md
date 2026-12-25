@@ -4,6 +4,7 @@ Triar, muntar i **qüestionar** eines d'intel·ligència artificial amb criteri 
 local, de pagament i gratuïtes. CFGS ASIX, perfil professional en ciberseguretat. Curs 2026-27.
 
 [Empreses i webs oficials de cada IA](fabricants.md){ .md-button .md-button--primary }
+[Rànquings i campionats de models](classificacions.md){ .md-button }
 
 !!! danger "Ús sota la vostra responsabilitat"
     Material educatiu, ofert **tal com és i sense cap garantia**. Qui instal·la una eina, executa una ordre o hi posa

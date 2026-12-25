@@ -1,0 +1,26 @@
+name: Dominis recomanats
+
+on:
+  push:
+    branches: [main]
+    paths: ["docs/classificacions.md", "docs/fabricants.md", "proves/dominis.py", ".github/workflows/dominis.yml"]
+  schedule:
+    # Cada dilluns a les 05:41 UTC.
+    - cron: "41 5 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  dominis:
+    name: Canvis de propietari i redireccions
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 proves/dominis.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
