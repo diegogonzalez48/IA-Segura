@@ -18,7 +18,7 @@
 | Claude | Anthropic | Estats Units | [claude.ai](https://claude.ai/) · [claude.com](https://claude.com/) · [anthropic.com](https://www.anthropic.com/) |
 | Gemini | Google (Alphabet) | Estats Units | [gemini.google.com](https://gemini.google.com/) |
 | Gemini Notebook (abans NotebookLM) | Google (Alphabet) | Estats Units | [notebook.google.com](https://notebook.google.com/). L'adreça antiga, `notebooklm.google.com`, hi redirigeix |
-| Microsoft Copilot | Microsoft | Estats Units | [copilot.microsoft.com](https://copilot.microsoft.com/) · [m365.cloud.microsoft](https://m365.cloud.microsoft/) (centres i empreses) |
+| Microsoft Copilot | Microsoft | Estats Units | [copilot.microsoft.com](https://copilot.microsoft.com/), que ara porta a [copilot.com](https://copilot.com/) · [m365.cloud.microsoft](https://m365.cloud.microsoft/) (centres i empreses) |
 | GitHub Copilot | GitHub, de Microsoft | Estats Units | [github.com](https://github.com/features/copilot) |
 | Mistral Vibe (abans Le Chat) | Mistral AI | **França** | [chat.mistral.ai](https://chat.mistral.ai/) · [mistral.ai](https://mistral.ai/) |
 | Lumo | Proton | **Suïssa** | [lumo.proton.me](https://lumo.proton.me/) · [proton.me](https://proton.me/) |

@@ -17,8 +17,12 @@
 | Quin model **local** és més capaç | Artificial Analysis: [fins a 4B](https://artificialanalysis.ai/models/open-source/tiny) i [de 4B a 40B](https://artificialanalysis.ai/models/open-source/small) | Moltes proves resumides en un índex |
 | Quines respostes **agraden més** | [Arena](https://arena.ai/leaderboard/text) (abans LMArena i Chatbot Arena) | Vots de persones entre dues respostes anònimes. Mesura preferència, **no si és veritat** |
 | Com evoluciona tot plegat | [Epoch AI](https://epoch.ai/benchmarks) | Proves pròpies i externes, amb històric |
-| Quin model va bé en **català** | [CLUB](https://club.aina.bsc.es) i [La Leaderboard](https://huggingface.co/spaces/la-leaderboard/la-leaderboard) | Tasques en català; la segona, també en castellà, basc i gallec. Mireu si hi surten models recents |
 | Com de **ràpid** va la IA al meu equip | [MLPerf Client](https://mlcommons.org/benchmarks/client/) | Velocitat, **no intel·ligència**. És un programa que s'instal·la |
+
+!!! info "I en català?"
+    No en recomanem cap. El 25/12/2026, CLUB (projecte AINA, del BSC) no acceptava la connexió i La Leaderboard (SomosNLP)
+    sortia amb error a l'última còpia consultada, del novembre. El català es prova a classe, amb el
+    [laboratori 1](labs/lab1-comparativa.md).
 
 ## Qui hi ha al darrere i de quin país
 
@@ -30,8 +34,6 @@ Cap no és un organisme oficial que reparteixi títols. Són entitats identifica
 | Arena | Arena Intelligence Inc., empresa privada nascuda a la Universitat de Berkeley | Estats Units | Inversors privats. Ven avaluacions als mateixos fabricants que classifica |
 | Epoch AI | [Epoch AI](https://epoch.ai/about/transparency), entitat sense ànim de lucre | Estats Units | Donacions. El 2024 va tardar a dir que OpenAI havia pagat una de les seves proves, FrontierMath |
 | MLPerf | [MLCommons](https://mlcommons.org/about-us/), consorci sense ànim de lucre | Estats Units | Empreses i universitats. Hi ha fabricants que també s'hi mesuren, com NVIDIA, Intel i Google |
-| CLUB | Projecte AINA, del Barcelona Supercomputing Center, **centre públic** | **Espanya (Catalunya)** | Diners públics. El BSC també fa models propis |
-| La Leaderboard | Comunitat SomosNLP, amb universitats i el BSC | Internacional | Projecte obert, allotjat a Hugging Face |
 | ARC Prize | [ARC Prize Foundation](https://arcprize.org/policy), entitat sense ànim de lucre | Estats Units | Donacions, també de laboratoris d'IA |
 | Kaggle Game Arena | Kaggle, de Google | Estats Units | Google, que també hi competeix |
 
@@ -41,8 +43,8 @@ Ningú no ho pot garantir. Un domini que caduca el pot comprar qualsevol i ompli
 
 | Estabilitat | Web | Per què |
 | --- | --- | --- |
-| **Més alta** | CLUB, MLPerf, Kaggle | Hi ha un centre públic, un consorci amb moltes empreses i Google |
-| **Mitjana** | Epoch AI, ARC Prize, La Leaderboard | Viuen de donacions o de voluntaris |
+| **Més alta** | MLPerf, Kaggle | Un consorci amb moltes empreses, i Google |
+| **Mitjana** | Epoch AI, ARC Prize | Viuen de donacions |
 | **Més baixa** | Artificial Analysis, Arena | Empreses joves. Arena ja ha canviat dues vegades de nom i de domini |
 
 - **Exemple real:** l'AIMO Prize va tancar el setembre de 2026. Per això aquí l'enllaç va a Kaggle i no al seu domini.
