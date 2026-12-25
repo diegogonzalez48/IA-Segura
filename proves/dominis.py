@@ -9,6 +9,7 @@ import json
 import pathlib
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -44,6 +45,16 @@ def obre(url: str):
     return urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=25)
 
 
+def servidors() -> dict[str, str]:
+    """Llista oficial de la IANA: quin servidor respon per cada terminació."""
+    with obre("https://data.iana.org/rdap/dns.json") as r:
+        return {t: urls[0] for tlds, urls in json.load(r)["services"] for t in tlds}
+
+
+def motiu(e: Exception) -> str:
+    return str(getattr(e, "reason", "") or e or type(e).__name__)[:120]
+
+
 def prova() -> None:
     assert domini("https://club.aina.bsc.es/x") == "bsc.es"
     assert mala_redireccio("https://exemple.org/", "https://casino.test/")
@@ -65,18 +76,24 @@ def main() -> int:
         except urllib.error.HTTPError as e:
             final = e.geturl() or url
         except Exception as e:  # noqa: BLE001 - un web caigut no és un canvi de propietari
-            dubtes.append(f"{url}: no respon ({type(e).__name__})")
+            dubtes.append(f"{url}: no respon ({motiu(e)})")
             continue
         if mala_redireccio(url, final):
             problemes.append(f"{url} acaba a **{domini(final)}**")
     dominis = sorted({domini(u) for u in urls})
     comprovats = 0
+    rdap = servidors()
     for d in dominis:
+        servidor = rdap.get(d.rsplit(".", 1)[-1])
+        if not servidor:
+            dubtes.append(f"{d}: aquest registre no té consulta pública")
+            continue
+        time.sleep(2)  # els registres limiten les consultes seguides
         try:
-            with obre(f"https://rdap.org/domain/{d}") as r:
+            with obre(f"{servidor.rstrip('/')}/domain/{d}") as r:
                 data = data_registre(json.load(r))
         except Exception as e:  # noqa: BLE001
-            dubtes.append(f"{d}: registre no consultable ({type(e).__name__})")
+            dubtes.append(f"{d}: registre no consultable ({motiu(e)})")
             continue
         if data is None:
             dubtes.append(f"{d}: el registre no diu la data")
