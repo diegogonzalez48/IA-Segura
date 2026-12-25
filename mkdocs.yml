@@ -41,6 +41,8 @@ theme:
 nav:
   - Inici: index.md
   - Empreses i webs oficials: fabricants.md
+  - Usos i possibilitats: usos.md
+  - Hugging Face des de zero: hugging-face.md
   - Rànquings i campionats: classificacions.md
   - "1 · Abans de començar":
       - Semàfor de dades: semafor.md

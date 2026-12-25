@@ -7,6 +7,9 @@
     una base de dades de fets ni sap si el que diu és cert. Per això pot donar una ordre que no existeix amb el mateix
     to segur que una de correcta.
 
+Aquí parlem de models de **text**. La IA també treballa amb imatges, àudio, vídeo i taules: vegeu
+[Usos i possibilitats](usos.md).
+
 ## Les quatre paraules que cal saber
 
 | Paraula | Què és | Per què t'importa |

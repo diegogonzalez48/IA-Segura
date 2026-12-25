@@ -2,6 +2,7 @@
 
 | Data | Canvi |
 | --- | --- |
+| 25/12/2026 | Pàgina d'usos i possibilitats de la IA: text, imatge, àudio, documents i taules. Pàgina «Hugging Face des de zero», per a principiants. |
 | 25/12/2026 | Rànquings: compar:IA, del govern francès, i què publiquen Google, Microsoft, NVIDIA, Intel, AMD, els Estats Units i el Regne Unit. |
 | 25/12/2026 | Pàgina de rànquings i campionats de models, amb qui hi ha al darrere, i vigilància setmanal dels dominis recomanats. |
 | 24/12/2026 | Pàgina d'empreses i dominis oficials, i enllaç oficial a cada eina de les comparatives. |
