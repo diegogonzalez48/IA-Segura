@@ -39,14 +39,21 @@ Cap no és un organisme oficial que reparteixi títols. Són entitats identifica
 | ARC Prize | [ARC Prize Foundation](https://arcprize.org/policy), entitat sense ànim de lucre | Estats Units | Donacions, també de laboratoris d'IA |
 | Kaggle Game Arena | Kaggle, de Google | Estats Units | Google, que també hi competeix |
 
-### I NVIDIA? I altres governs?
+### Què publiquen les grans empreses i els governs?
 
-- **NVIDIA** té una [pàgina de rendiment](https://www.nvidia.com/en-us/data-center/dgx-cloud-benchmarking/), però mesura la
-  velocitat del **seu** maquinari, no quin model respon millor. Per comparar marques, MLPerf.
-- **Estats Units:** el CAISI, del NIST, publica informes solts, com el de
-  [DeepSeek V4 Pro](https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro). No és un rànquing.
-- **Regne Unit:** l'AI Security Institute publica [Inspect](https://inspect.aisi.org.uk/evals/), un conjunt de proves per
-  executar un mateix. Tampoc no és un rànquing.
+| Qui | Què hi ha | Compara models? |
+| --- | --- | --- |
+| **Google** (Estats Units) | [Kaggle Benchmarks](https://www.kaggle.com/benchmarks), amb proves pròpies com [FACTS](https://www.kaggle.com/benchmarks/google/facts), que mesura si les respostes són certes | **Sí**, també els de la competència. Google hi participa i sovint hi surt primer |
+| **Microsoft** (Estats Units) | [Classificacions de Foundry](https://learn.microsoft.com/en-us/azure/foundry/concepts/model-benchmarks): qualitat, seguretat, cost i velocitat. En versió preliminar | **Sí**, però els del seu catàleg, que és el que ven |
+| **NVIDIA** (Estats Units) | [Pàgina de rendiment](https://www.nvidia.com/en-us/data-center/dgx-cloud-benchmarking/) | No: velocitat del seu maquinari |
+| **Intel** (Estats Units) | [Models a l'AI PC amb OpenVINO](https://docs.openvino.ai/2025/about-openvino/performance-benchmarks/generative-ai-performance.html), dades de setembre de 2025 | No: velocitat i memòria en equips Intel |
+| **AMD** (Estats Units) | [Resultats amb ROCm](https://www.amd.com/en/developer/resources/rocm-hub/ai-cloud-development/performance-results.html) | No: velocitat de les seves targetes de servidor |
+| **Govern dels Estats Units** (NIST, CAISI) | Informes solts, com el de [DeepSeek V4 Pro](https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro) | Un model cada vegada, sense rànquing |
+| **Govern del Regne Unit** (AI Security Institute) | [Inspect](https://inspect.aisi.org.uk/evals/), proves per executar un mateix | No és un rànquing |
+
+!!! tip "Qui fabrica no és neutral"
+    El domini d'una gran empresa és estable, però la comparativa la fa una part interessada. Per comparar NVIDIA, Intel i AMD
+    entre ells, millor MLPerf: tots segueixen les mateixes regles.
 
 ### Quines duraran?
 
