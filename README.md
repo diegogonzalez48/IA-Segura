@@ -60,7 +60,7 @@ Quan reviseu una pàgina, canvieu-ne **les dues dates** (`data-revisio` i el tex
 
 | Component | Versió fixada | Fi de suport |
 | --- | --- | --- |
-| Zensical | 0.1.6 (beta, MIT) | — |
+| Zensical | 0.1.8 (beta, MIT) | — |
 | Python (CI) | 3.14 | 31/10/2030 |
 | Runner | `ubuntu-26.04` | 29/05/2031 |
 | Actions | fixades per SHA | Node 24: 30/04/2028 |
