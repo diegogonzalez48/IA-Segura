@@ -10,7 +10,7 @@
 | [L0 · Què és un model de llenguatge](l00-que-es.md) | Testimonis, context, temperatura, per què inventa | Explica per què una resposta convincent pot ser falsa |
 | [L1 · Dades i confiança](l01-dades.md) | Semàfor, conservació, entrenament, comptes personals i del centre | Revisa els ajustos d'una eina i en llegeix les condicions |
 | [L2 · Comparar amb mètode](l02-comparar.md) | Mateixes tasques, rúbrica, prova a cegues, cost | Tria eina amb proves i no per la publicitat |
-| [L3 · Demanar bé i verificar](l03-demanar.md) | Context, versions, format de sortida, contrast amb `man` i documentació | Obté una resposta comprovable |
+| [L3 · Demanar bé i verificar](l03-demanar.md) | Context, versions, format de sortida, una conversa per tasca, contrast amb `man` i documentació | Obté una resposta comprovable |
 | [L4 · IA local segura](l04-ia-local.md) | Ollama com a servei, port, actualitzacions, mode sense núvol | L'instal·la i demostra què escolta i què no |
 | [L5 · Triar i verificar models](l05-models.md) | Mida, quantització, llicència, origen, `safetensors` i `pickle` | Justifica un model i en comprova la procedència |
 | [L6 · Servidor compartit](l06-servidor.md) | Open WebUI, servidor intermediari invers, TLS, comptes i registres | Publica el servei només a la xarxa del grup |
@@ -18,9 +18,18 @@
 | [L8 · Registres i incidents](l08-registres.md) | Resumir i classificar alertes, falsos positius, anonimització | Combina regles fixes i IA sense delegar la decisió |
 | [L9 · Preguntar a la documentació](l09-documents.md) | RAG: cerca en documents propis i cites | Detecta respostes sense suport al document |
 | [L10 · Atacs a la IA](l10-atacs.md) | Injecció directa i indirecta, OWASP LLM 2026 | Reconeix l'atac i en limita els danys |
-| [L11 · Agents i MCP](l11-agents.md) | Permisos, aprovació humana, aïllament (demostració del docent) | Explica per què un agent és un compte amb privilegis |
+| [L11 · Agents i MCP](l11-agents.md) | Permisos, aprovació humana, aïllament, quins servidors MCP s'admeten (demostració del docent) | Explica per què un agent és un compte amb privilegis |
 | [L12 · IA ofensiva i marc legal](l12-ofensiva.md) | Pesca, veu clonada, Reglament d'IA, RGPD, ús acadèmic | Aplica una política d'ús i una verificació per un segon canal |
 
 Llista [OWASP per a aplicacions amb LLM, edició 2026](https://cloudsecurityalliance.org/blog/2026/10/21/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters): la injecció de prompts és la primera i l'excés d'autonomia, la tercera.
+
+**Pàgines de suport** (lectura d'uns 15 minuts cada una, a part de les hores del curs):
+
+| Pàgina | Va bé abans de |
+| --- | --- |
+| [Usos i possibilitats](usos.md) | L0: la IA no és només text |
+| [Hugging Face des de zero](hugging-face.md) | L5: saber llegir una fitxa abans de triar model |
+| [Empreses i webs oficials](fabricants.md) | L1: qui rep les dades |
+| [Rànquings i campionats](classificacions.md) | L2: què mesura cada classificació |
 
 **Versió curta de 8 h:** L1, L3, L4, L7, L10 i el laboratori 2 (2 h), més una hora per a la política d'ús.

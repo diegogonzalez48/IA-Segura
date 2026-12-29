@@ -71,6 +71,7 @@ Quan reviseu una pàgina, canvieu-ne **les dues dates** (`data-revisio` i el tex
 - `model-real.yml`: executa els laboratoris amb Ollama i dos models petits. Quan actualitzeu Ollama, canvieu-hi la versió, i
   també a la L4, a la L6 i a `compose.yaml`.
 - `dominis.yml`: cada setmana, si algun domini recomanat ha canviat de propietari o redirigeix a un altre.
+- `mcp.yml`: cada mes, si la demostració de la L11 encara funciona.
 - `auditoria.yml`: `pip-audit`, dates de revisió i enllaços (lychee).
 - Dependabot, cada dilluns. Cal activar les alertes i el *secret scanning* a *Settings → Advanced Security*.
 

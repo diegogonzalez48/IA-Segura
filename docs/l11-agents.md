@@ -1,6 +1,6 @@
 # L11 · Agents i MCP
 
-<p class="revisio" data-revisio="2026-12-24" data-dies="90">Última revisió: <strong>24/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-29" data-dies="90">Última revisió: <strong>29/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
     Un agent és un model que **actua**: llegeix fitxers, executa ordres, envia correus. Des del punt de vista de sistemes
@@ -22,6 +22,49 @@
 **MCP** (Model Context Protocol) és un estàndard per connectar eines a un model: un servidor MCP pot donar accés a fitxers,
 a una base de dades o a un gestor de tasques. Un servidor MCP local és **un programa que s'executa al teu equip**, amb els
 teus permisos.
+
+MCP el va crear Anthropic el 2024 i des del desembre de 2025 el gestiona una fundació de la
+[Linux Foundation](https://modelcontextprotocol.io/). La versió vigent és la del 28 de juliol de 2026.
+
+### I si no faig servir MCP?
+
+No hi ha cap substitut clar. Cada opció respon a una necessitat diferent:
+
+| Opció | Què fa | Compte amb |
+| --- | --- | --- |
+| **MCP** | Connecta la IA amb un programa, amb una llista tancada d'eines | Qui publica el servidor |
+| **Ordres de terminal** | La IA fa servir `git`, `docker`… directament. Sovint gasta menys | Una terminal ho pot fer **tot** |
+| ***Skills*** | Instruccions desades en una carpeta: *com* fer una feina | No connecten amb res, però poden portar guions |
+| **A2A** | Un agent parla amb un altre agent | Més peces, més difícil de vigilar |
+
+## Quins servidors MCP admetem
+
+!!! danger "🔒 La regla del curs"
+    Només servidors **publicats pel fabricant** del programa, d'una empresa o entitat coneguda, en versió **estable o LTS**, i
+    configurats en **només lectura**. Ni de la comunitat, ni en proves, encara que surtin en un catàleg.
+
+Els que la compleixen (29/12/2026). No n'hi ha cap d'autoritzat pel centre pel fet de ser aquí.
+
+| Servidor | Qui el fa | Estat | Per a què | Com es limita |
+| --- | --- | --- | --- | --- |
+| [Microsoft Learn](https://learn.microsoft.com/en-us/training/support/mcp) | Microsoft (Estats Units) | Estable des del 7/11/2025 | Consultar documentació oficial | Només documentació pública. Sense compte. El que cerques arriba a Microsoft |
+| [Zabbix](https://www.zabbix.com/documentation/8.0/en/manual/concepts/mcp_server) | Zabbix (Letònia) | Inclòs a la **8.0 LTS**, amb suport fins al 2031 | Consultar equips i problemes | Pot **escriure**: usuari de només lectura, `AllowedIP`, `ListenIP`, TLS i `DenyTool` |
+| [GitHub](https://github.com/github/github-mcp-server) | GitHub, de Microsoft (Estats Units) | Estable des del 4/9/2025 | Codi i incidències | `--read-only`, i un testimoni per a un sol repositori de prova |
+| [Red Hat Enterprise Linux](https://www.redhat.com/en/blog/announcing-general-availability-mcp-server-red-hat-enterprise-linux) | Red Hat, d'IBM (Estats Units) | Estable des de l'11/11/2026 | Diagnosticar un servidor | De lectura per defecte. No activar l'execució d'ordres, que encara és en proves |
+
+**Fora, i per què:**
+
+- **Terraform** (HashiCorp): és oficial i estable, però el desembre de 2026 l'empresa va patir un
+  [accés no autoritzat](https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W). Ho tornarem a mirar.
+- **Grafana**: és oficial, però no hem trobat que en declari el nivell de suport.
+- **Kubernetes, Proxmox, FortiGate**: els que hem trobat són de la comunitat o de particulars.
+
+### Què passa si no es mira qui el publica
+
+El setembre de 2025, el paquet `postmark-mcp` **es feia passar** pel del servei de correu Postmark. Va publicar quinze versions
+correctes i, a la 1.0.16, una sola línia enviava còpia de cada correu a l'atacant
+([The Register](https://www.theregister.com/2025/09/29/postmark_mcp_server_code_hijacked/)). El nom semblava oficial: el compte
+que el publicava, no.
 
 ## Vuit preguntes abans d'engegar-ne cap
 
@@ -50,6 +93,57 @@ Si en falla una, no s'engega.
 Més detall al [full d'OWASP per a MCP](https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet) i a les
 [bones pràctiques oficials](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices).
 
+## Demostració del docent: Microsoft Learn
+
+### Pas 1. Mirar el servidor sense cap IA
+
+Aquest guió pregunta al servidor quines eines té i en fa servir una. No necessita compte, ni clau, ni model:
+
+```bash
+python3 exemples/mcp/mira_servidor.py "Get-ADUser disabled accounts"
+```
+
+Fixeu-vos en la **descripció** de cada eina: és text que la IA llegirà i pot obeir. Amb un servidor maliciós, l'ordre amagada
+seria aquí.
+
+### Pas 2. Connectar-hi un model local
+
+1. A LM Studio, actualitzat ([versió mínima](fallades.md)), obre *Program* → *Install* → *Edit mcp.json*:
+
+    ```json
+    {
+      "mcpServers": {
+        "microsoft-learn": { "url": "https://learn.microsoft.com/api/mcp" }
+      }
+    }
+    ```
+
+2. Carrega un model que sàpiga fer servir eines i demana: «Quina ordre de PowerShell llista els comptes desactivats del
+   domini? Busca-ho a la documentació i dona'm l'enllaç».
+3. Quan demani permís, **llegeix què enviarà** i aprova només aquesta vegada.
+4. Obre l'enllaç i comprova que hi digui el mateix.
+5. En acabar, treu el servidor de `mcp.json`.
+
+!!! note "Què s'ha provat"
+    El pas 1, amb el servidor real, i es repeteix cada mes
+    ([resultats](https://github.com/diegogonzalez48/IA-Segura/actions/workflows/mcp.yml)). El pas 2 surt de la
+    [documentació de LM Studio](https://lmstudio.ai/docs/app/mcp) i **no s'ha provat**. Tampoc els altres tres servidors.
+
+    Encara que el model sigui local, el que se cerca **surt** cap a Microsoft: només dades verdes.
+
+## Un agent o molts?
+
+Un agent pot llançar **subagents**, ajudants amb la seva pròpia conversa. Més no vol dir millor:
+
+| Serveixen per a | No serveixen per a |
+| --- | --- |
+| Feines independents que es poden fer alhora | Repetir la mateixa tasca esperant una resposta millor |
+| Una revisió feta per qui no ha vist la feina | Feines curtes: gasten més i poden trigar més |
+
+També es recomana **revisar les instruccions fixes** (com `CLAUDE.md` o `AGENTS.md`) cada sis mesos: moltes corregien errors de
+models antics. S'hi treu el que sobra, però **mai** les normes de seguretat, i sempre amb una còpia feta.
+([Guia de Claude Code](https://code.claude.com/docs/en/best-practices), d'Anthropic.)
+
 ## Prova-ho: l'incident de paper
 
 > A `empresa.lab`, en Pau té un agent que llegeix les incidències del repositori i proposa correccions. S'executa amb el seu
@@ -76,6 +170,9 @@ Més detall al [full d'OWASP per a MCP](https://cheatsheetseries.owasp.org/cheat
 ??? question "Un servidor MCP «només llegeix» la base de dades. Què has de comprovar?"
     Que l'usuari de la base de dades sigui de lectura. Que ho digui la descripció o que el model prometi no escriure no
     és cap garantia.
+
+??? question "Trobes un servidor MCP de Zabbix amb moltes estrelles, fet per un particular. El fas servir?"
+    No. Zabbix en publica un d'oficial. Les estrelles diuen que és popular, no qui respon si falla.
 
 ??? question "Per què un agent dins d'un contenidor amb la teva carpeta personal muntada no està aïllat?"
     Perquè el que vols protegir és justament a dins.

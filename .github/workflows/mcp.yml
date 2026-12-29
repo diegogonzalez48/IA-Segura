@@ -1,0 +1,25 @@
+name: Demostració MCP
+
+on:
+  push:
+    branches: [main]
+    paths: ["exemples/mcp/**", ".github/workflows/mcp.yml"]
+  schedule:
+    # El dia 1 de cada mes a les 06:23 UTC.
+    - cron: "23 6 1 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  mcp:
+    name: Servidor oficial de Microsoft Learn
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 exemples/mcp/mira_servidor.py

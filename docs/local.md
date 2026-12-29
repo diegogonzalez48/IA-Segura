@@ -26,11 +26,25 @@ No substitueixen les anteriors ni afegeixen hores: encaixen en lliçons i labora
 | Eina | Llicència | Per a què | On |
 | --- | --- | --- | --- |
 | [Salamandra i ALIA](https://langtech-bsc.gitbook.io/aina-kit/models/models-de-text) (BSC) | Apache 2.0 | Models públics amb català. ALIA té 40.000 milions de paràmetres i no cap als PC; provar Salamandra de 2B o 7B. | L5 i laboratori 1 |
-| [garak](https://trent.ai/blog/best-llm-security-tools/) (NVIDIA) | Apache 2.0 | Escàner de vulnerabilitats de models | L10 i C038 |
-| [promptfoo](https://vdf.ai/blog/ai-red-teaming-tools/) | MIT; propietat d'OpenAI des de març de 2026 | Proves repetibles per comparar i atacar | Laboratoris 1 i 5 |
-| [Presidio](https://ai-tldr.dev/learn/evaluation-safety/alignment-safety/what-is-microsoft-presidio/) | MIT | Detectar i amagar dades personals en local. Falta comprovar-ne el català. | L8 i laboratori 4 |
-| [Unsloth](https://hyscaler.com/insights/unsloth-studio-tutorial/) | Apache 2.0 el nucli; AGPL 3.0 la interfície | Ajustar models amb dades pròpies. Per entrenar cal una gràfica compatible o un Mac. | L5, demostració del docent |
-| [Lumo](https://bearly.ai/guides/lumo-ai-review) (Proton) | Servei al núvol, amb pla gratuït | Alternativa europea que diu que no guarda registres ni entrena amb els xats. El centre n'hauria de signar el contracte i fer l'avaluació d'impacte. | L1 i L2 |
+| [garak](https://garak.ai/) (NVIDIA) | Apache 2.0 | Escàner de vulnerabilitats de models | L10 i C038 |
+| [promptfoo](https://www.promptfoo.dev/) | MIT; propietat d'OpenAI des de març de 2026 | Proves repetibles per comparar i atacar | Laboratoris 1 i 5 |
+| [Presidio](https://microsoft.github.io/presidio/) (Microsoft) | MIT | Detectar i amagar dades personals en local. Falta comprovar-ne el català. | L8 i laboratori 4 |
+| [Unsloth](https://unsloth.ai/) | Apache 2.0 el nucli; AGPL 3.0 la interfície | Ajustar models amb dades pròpies, i també text, imatge, vídeo i àudio: [detall](#tot-en-un-text-imatge-video-i-audio). | L5, demostració del docent |
+| [Lumo](https://lumo.proton.me/) (Proton) | Servei al núvol, amb pla gratuït | Alternativa europea que diu que no guarda registres ni entrena amb els xats. El centre n'hauria de signar el contracte i fer l'avaluació d'impacte. | L1 i L2 |
+
+## Tot en un: text, imatge, vídeo i àudio
+
+Ollama només treballa amb text i llegeix imatges. Si es volen **crear** imatges, vídeo o àudio amb un sol programa
+(consultat el 25/12/2026, sense provar):
+
+| Programa | Qui el fa | Punt fort | Compte amb |
+| --- | --- | --- | --- |
+| [Unsloth Desktop](https://unsloth.ai/docs/desktop) | Unsloth AI, empresa petita (Estats Units) | El més complet, i l'únic dels tres que també **entrena** models | És una beta. Fallades greus el 2026: [versió mínima](fallades.md) |
+| [AI Playground](https://github.com/intel/ai-playground) | Intel (Estats Units) | Un fabricant gran, interfície senzilla | Cal un Intel Core Ultra o Arc; amb NVIDIA RTX, experimental. Per dins fa servir ComfyUI: no afegir-hi nodes de tercers |
+| [Lemonade](https://github.com/lemonade-sdk/lemonade) | Comunitat, amb patrocini d'AMD (Estats Units) | Funciona amb equips molt diversos | El vídeo és del desembre de 2026. Sense gràfica, molt lent |
+
+Per al dia a dia de l'alumnat, **Ollama** continua sent la tria: és més senzill i és el que s'ha provat. Aquests tres són
+per a demostracions del docent. Abans de crear cares, veus o vídeos, llegiu els riscos d'[Usos i possibilitats](usos.md).
 
 ## Quin model cap a cada PC
 

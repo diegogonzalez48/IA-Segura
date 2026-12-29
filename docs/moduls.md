@@ -19,7 +19,11 @@
 | C037 Seguretat en sistemes | Bastionar el servidor d'IA com un servei més | Lynis, escaneig de ports i registre de bastionatge |
 | C038 Hacking ètic | Provar la injecció contra l'assistent propi, dins de l'abast signat | Evidència reproduïble a l'informe |
 | 0379 Projecte | Estudi de viabilitat: IA local o al núvol per a una pime | Cost, riscos i matriu de decisió |
+| 1708 Sostenibilitat | Fer la mateixa pregunta a un model petit i a un de gran, i comparar temps i qualitat | `ollama run --verbose` dona la durada; cal decidir si la millora ho val |
 | 1665 Digitalització | Valorar l'impacte de la IA al sector (el seu RA4 ja ho demana) | Informe amb fonts |
+
+Per situar l'activitat de 1708: segons l'[Agència Internacional de l'Energia](https://www.iea.org/reports/key-questions-on-energy-and-ai),
+tots els centres de dades del món, no només els d'IA, van consumir uns 485 TWh el 2025 i se'n preveuen uns 950 el 2030.
 
 Tres idees més per a classe:
 

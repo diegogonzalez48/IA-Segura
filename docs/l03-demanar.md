@@ -1,6 +1,6 @@
 # L3 · Demanar bé i verificar
 
-<p class="revisio" data-revisio="2026-12-24" data-dies="180">Última revisió: <strong>24/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-29" data-dies="180">Última revisió: <strong>29/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
     Una bona pregunta dona **context, versió i format**, i demana com es pot comprovar la resposta. Però la feina important
@@ -28,6 +28,19 @@
 | **Permís per dubtar** | «Si no n'estàs segur, digues-ho» |
 
 Demanar que dubti ajuda, però **no garanteix** que ho faci.
+
+## Una conversa per a cada tasca
+
+El model torna a llegir **tota la conversa** a cada pregunta. Si és llarga o barreja temes, es distreu, repeteix errors vells i
+va més lent.
+
+| Situació | Què fer |
+| --- | --- |
+| Canvies de tema | **Xat nou** |
+| L'has corregit dues vegades i continua malament | **Xat nou**, amb una pregunta que ja inclogui el que has après |
+| La conversa és llarga però encara la necessites | Demana un resum de decisions i dades, **revisa'l** i enganxa'l en un xat nou |
+
+Començar un xat nou **no esborra** l'anterior ni les dades que ja hi has enviat: vegeu la [L1](l01-dades.md).
 
 ## La verificació en quatre passos
 
@@ -72,6 +85,9 @@ finalitat, què has preguntat, què has canviat i **com ho has verificat**.
 
 ??? question "La IA et dona l'enllaç a la documentació oficial. Ja està verificat?"
     No. L'enllaç pot no existir o no dir això. Cal obrir-lo i trobar-hi la frase.
+
+??? question "Portes vint missatges i la IA insisteix en una opció que ja has vist que no existeix. Què fas?"
+    Un xat nou. A l'actual, l'error hi surt escrit moltes vegades i el model el torna a llegir a cada resposta.
 
 ??? question "Per què preguntar «segur?» no és una verificació?"
     Perquè qui respon és el mateix model. Sovint canvia de resposta només perquè has dubtat, tant si era correcta com si no.
