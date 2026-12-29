@@ -2,6 +2,7 @@
 
 | Data | Canvi |
 | --- | --- |
+| 29/12/2026 | Secció de teoria: sis pàgines per a qui no és d'informàtica. Normativa: prohibicions noves del 2/12/2026 i llei espanyola caducada. |
 | 29/12/2026 | L11: quins servidors MCP s'admeten, alternatives, subagents i demostració amb Microsoft Learn. L3: una conversa per tasca. Eines en local: enllaços oficials i programes tot en un. Temari i 1708. |
 | 25/12/2026 | Pàgina d'usos i possibilitats de la IA: text, imatge, àudio, documents i taules. Pàgina «Hugging Face des de zero», per a principiants. |
 | 25/12/2026 | Rànquings: compar:IA, del govern francès, i què publiquen Google, Microsoft, NVIDIA, Intel, AMD, els Estats Units i el Regne Unit. |

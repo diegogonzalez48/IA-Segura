@@ -3,6 +3,9 @@
 Triar, muntar i **qüestionar** eines d'intel·ligència artificial amb criteri d'administrador de sistemes: al núvol i en
 local, de pagament i gratuïtes. CFGS ASIX, perfil professional en ciberseguretat. Curs 2026-27.
 
+Si no ets d'informàtica, o vols les idees abans que les ordres, comença per la [**Teoria**](teoria/index.md): sis pàgines que
+es llegeixen soles, amb exemples de cada dia. Unes 3 hores.
+
 [Empreses i webs oficials de cada IA](fabricants.md){ .md-button .md-button--primary }
 [Usos: no tot és text](usos.md){ .md-button }
 [Rànquings i campionats de models](classificacions.md){ .md-button }

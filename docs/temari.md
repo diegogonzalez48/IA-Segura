@@ -23,6 +23,9 @@
 
 Llista [OWASP per a aplicacions amb LLM, edició 2026](https://cloudsecurityalliance.org/blog/2026/10/21/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters): la injecció de prompts és la primera i l'excés d'autonomia, la tercera.
 
+**Teoria** (unes 3 hores, a part de les hores del curs): [sis pàgines sense ordres](teoria/index.md), amb preguntes i respostes. També
+serveixen soles, per a grups que no són d'informàtica.
+
 **Pàgines de suport** (lectura d'uns 15 minuts cada una, a part de les hores del curs):
 
 | Pàgina | Va bé abans de |

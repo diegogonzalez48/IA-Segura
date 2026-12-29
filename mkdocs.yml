@@ -44,6 +44,14 @@ nav:
   - Usos i possibilitats: usos.md
   - Hugging Face des de zero: hugging-face.md
   - Rànquings i campionats: classificacions.md
+  - Teoria:
+      - Com llegir-la: teoria/index.md
+      - "T1 · Què és i què no és": teoria/t1-que-es.md
+      - "T2 · Com aprèn": teoria/t2-apren.md
+      - "T3 · Per què s'equivoca": teoria/t3-errors.md
+      - "T4 · On va el que escrius": teoria/t4-dades.md
+      - "T5 · Persones, feina i planeta": teoria/t5-persones.md
+      - "T6 · Qui respon i què diu la llei": teoria/t6-llei.md
   - "1 · Abans de començar":
       - Semàfor de dades: semafor.md
       - Problemes i com evitar-los: problemes.md
