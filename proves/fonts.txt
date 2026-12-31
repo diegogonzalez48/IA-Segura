@@ -67,6 +67,7 @@ ggml.ai
 github.com
 godotengine.org
 govern.cat
+hailuoai.video
 hashicorp.com
 hub.docker.com
 huggingface.co

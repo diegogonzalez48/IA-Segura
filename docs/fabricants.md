@@ -67,7 +67,7 @@ que podria enviar dades és el **programa** que l'executa. Una altra cosa és el
 | FLUX | Black Forest Labs | **Alemanya** | [bfl.ai](https://bfl.ai/) |
 | Runway | Runway AI | Estats Units | [runway.com](https://runway.com/) |
 | Kling | Kling AI, de Kuaishou | **Xina**, amb societat a Singapur | [kling.ai](https://kling.ai/) |
-| Seedance | ByteDance, amb BytePlus | **Xina**, amb societat a Singapur | [byteplus.com](https://www.byteplus.com/) |
+| Seedance i Seedream | ByteDance, amb BytePlus | **Xina**, amb societat a Singapur | [byteplus.com](https://www.byteplus.com/) |
 | Eleven | ElevenLabs | Estats Units | [elevenlabs.io](https://elevenlabs.io/) |
 | Stable Audio | Stability AI | **Regne Unit** | [stability.ai](https://stability.ai/) |
 | Transcribe | Cohere | **Canadà** | [cohere.com](https://cohere.com/) |
