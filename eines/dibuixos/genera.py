@@ -176,9 +176,25 @@ def imatge_peca():
     return d
 
 
+def ia_maquina():
+    d = Dibuix("ia-a-maquina", 322, "La IA proposa, una persona ho posa en marxa",
+        "La IA local envia una proposta a un programa que comprova una llista blanca i uns límits. Una persona l'aprova. Només llavors arriba a la impressora o al robot, que és en una xarxa sense Internet i té una aturada física.")
+    bloc(d, 28, 96, 138, 76, "IA local", ("fa l'esborrany",), LILA, LILA_C, 16)
+    bloc(d, 206, 96, 154, 76, "Programa", ("llista blanca", "i límits"), TEAL, TEAL_C, 16)
+    bloc(d, 400, 96, 138, 76, "Persona", ("ho llegeix", "i ho aprova"), VERD, VERD_C, 16)
+    d.caixa(578, 62, 194, 178, GRIS_C, SUAU, 12, 1.6, "6 4"); d.text(675, 84, "xarxa sense Internet", 13, SUAU, pes=700)
+    bloc(d, 594, 96, 162, 76, "Impressora o robot", ("API local",), BLAU, BLAU_C)
+    for x in (168, 362, 540): d.linia([(x, 134), (x + (35 if x < 500 else 51), 134)], TINTA, 2.5, fletxa=True)
+    bloc(d, 594, 188, 162, 38, "Aturada física", (), VERMELL, VERMELL_C)
+    d.linia([(97, 174), (97, 214), (548, 214)], VERMELL, 2.5, "7 5", fletxa=True); d.text(322, 204, "directament, no", 14, VERMELL, pes=600)
+    d._(f'<circle cx="564" cy="214" r="13" fill="{VERMELL}"/><path d="M559 209l10 10m0-10l-10 10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>')
+    nota(d, 256, "La clau de la màquina la té el programa, no el model. L'aturada funciona encara que falli tota la resta.")
+    return d
+
+
 if __name__ == "__main__":
     out = pathlib.Path(__file__).resolve().parents[2] / "docs/assets/images"
     out.mkdir(parents=True, exist_ok=True)
-    for f in (cami_dades, semafor, servidor, openwebui, rag, tres, origen, lab6, imatge_peca):
+    for f in (cami_dades, semafor, servidor, openwebui, rag, tres, origen, lab6, imatge_peca, ia_maquina):
         d = f()
         (out / f"{d.nom}.svg").write_text(d.svg(), encoding="utf-8")

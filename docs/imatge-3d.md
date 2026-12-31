@@ -55,6 +55,8 @@ En un PC d'aula sense gràfica no en funciona cap de les locals.
 | [PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) | Prusa Research (**Txèquia**) | Laminador: converteix el model en ordres per a la impressora |
 | [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | Comunitat, codi obert | Laminador per a moltes marques |
 
+Quina impressora, amb quina API i fins quan té suport: [Maquinari](maquinari.md).
+
 ## 🔒 Un 3MF no és només una peça
 
 Un **STL** només té triangles. Un **3MF** és un ZIP amb la peça, la configuració del laminador i, de vegades, **ordres**.

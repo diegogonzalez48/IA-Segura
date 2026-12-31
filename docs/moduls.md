@@ -11,6 +11,7 @@
 | 0370 Xarxes | Trobar tres errors en una configuració de commutador preparada pel docent | `show` i proves de connectivitat |
 | 0371 Maquinari | Comparar pressupostos d'un PC per a IA local | Fitxes tècniques del fabricant |
 | 0371 Maquinari (3D) | Dissenyar un suport o una guia de cables en OpenSCAD amb ajuda de la IA local | [`mira_model.py`](imatge-3d.md) i mesura amb peu de rei |
+| 0371 Maquinari (compra) | Comparar dues impressores o robots amb les [set preguntes al proveïdor](maquinari.md) | Només webs oficials; es compten les que queden sense resposta |
 | 0372 i 0377 Bases de dades | Demanar una consulta i un índex sobre la base `empresa` | Resultat conegut i `EXPLAIN` |
 | 0373 Marques | Convertir XML a JSON | Validació amb XSD i JSON Schema |
 | 0374 Administració | Revisar un guió de Bash o PowerShell | ShellCheck, PSScriptAnalyzer i Bats |

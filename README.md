@@ -15,7 +15,7 @@ de seguretat. CFGS ASIX, perfil professional en ciberseguretat.
 | Part | Contingut |
 | --- | --- |
 | Abans de començar | [Semàfor de dades](docs/semafor.md), [problemes](docs/problemes.md) |
-| Comparatives | [Empreses i webs oficials](docs/fabricants.md), [Núvol](docs/nuvol.md), [local](docs/local.md), [models oficials](docs/models.md), [veu, música, vídeo i imatge](docs/multimedia.md), [3D](docs/imatge-3d.md), [fallades greus](docs/fallades.md) |
+| Comparatives | [Empreses i webs oficials](docs/fabricants.md), [Núvol](docs/nuvol.md), [local](docs/local.md), [models oficials](docs/models.md), [veu, música, vídeo i imatge](docs/multimedia.md), [3D](docs/imatge-3d.md), [maquinari](docs/maquinari.md), [fallades greus](docs/fallades.md) |
 | [L0–L12](docs/temari.md) | Què és un model, dades, comparar, verificar, IA local, codi, registres, documents, atacs, agents i marc legal |
 | [Labs 1–6](docs/laboratoris.md) | Comparativa a cegues, servidor bastionat, paquet fantasma, regles contra IA, injecció indirecta, transcripció en català |
 | Per saber-ne més | [Bibliografia, webs i vídeos](docs/bibliografia.md), [cursos i certificacions](docs/certificacions.md) |
