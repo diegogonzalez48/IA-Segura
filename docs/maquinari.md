@@ -7,7 +7,7 @@
     cura, que **publiqui i arregli** les fallades, i una **API local** documentada, que funcioni sense el seu núvol.
 
 !!! warning "Gairebé tot, sense provar"
-    Comparativa feta amb documentació del desembre de 2026. Només hem provat Qwen4 en un PC. Demaneu el període de suport **per escrit** abans de comprar.
+    Comparativa feta amb documentació del desembre de 2026. Només hem provat dos models, Qwen4 i LTX-2.5, en un PC. Demaneu el període de suport **per escrit** abans de comprar.
 
 ## El que triaríem
 
@@ -67,8 +67,8 @@ a Internet.
 | **[Raspberry Pi 5](https://endoflife.date/raspberry-pi)** | Gener de 2036, com a mínim | Piper, Whisper `base` i models de text petits, a poc a poc |
 | **[Jetson Orin Nano](https://physicalfleet.io/jetson/compare/orin-nano-vs-raspberry-pi-5)**, 8 GB (NVIDIA) | Gener de 2032, el **mòdul**. El kit no té data | Visió en temps real, veu i models petits |
 | **PC amb 32 GB de RAM i gràfica de 8 GB** | Depèn del fabricant | El millor punt de partida: text amb [Qwen4](models.md#qwen4-35b-a3b-en-un-pc-de-32-gb-amb-8-gb-de-grafica), imatge i, amb paciència, vídeo i 3D |
-| **PC amb gràfica de 16 a 24 GB** | Depèn del fabricant | El mateix, més de pressa i amb més qualitat |
-| **PC amb gràfica de 32 GB** | Depèn del fabricant | LTX-2.5 i SAM 3D com demana el fabricant |
+| **PC amb gràfica de 16 a 24 GB** | Depèn del fabricant | El mateix, més de pressa, i vídeo amb so de 5 segons amb LTX-2.5 (GGUF d'Unsloth) |
+| **PC amb gràfica de 32 GB** | Depèn del fabricant | LTX-2.5 sense reduir i SAM 3D, com demana el fabricant |
 
 ### Quanta memòria cal, de debò
 
@@ -83,12 +83,12 @@ però més a poc a poc.
 | Qwen-Image-2.1 | No ho hem trobat | [De 7 a 8 GB](https://modelfit.io/image/best-model-8gb-vram/), llegint del disc |
 | Stable Audio 3 | Cap (Small) o uns 6,5 GB (Medium) | — |
 | Wan 2.2 TI2V-5B | 24 GB | [8 GB](https://docs.comfy.org/tutorials/video/wan/wan2_2), segons ComfyUI |
-| LTX-2.5 | [32 GB](https://ltx.io/blog/hardware-for-ai-video-models) | [12 GB, amb 48 de RAM](https://www.genvidkit.com/blog/ltx-video-12gb-vram-workflow): una sola prova publicada |
+| LTX-2.5 | [32 GB](https://ltx.io/blog/hardware-for-ai-video-models) | **16 GB**, amb la [versió GGUF d'Unsloth](https://unsloth.ai/docs/models/ltx-2.5): vídeos de 5 segons. Ens ha funcionat en una RTX de 16 GB. Amb [12 GB](https://www.genvidkit.com/blog/ltx-video-12gb-vram-workflow), una sola prova publicada |
 | TRELLIS.2 | 24 GB | [8 GB](https://trify3d.com/blog/trellis-2-complete-guide), a baixa resolució |
 | Stable Point Aware 3D | [10,5 GB](https://github.com/Stability-AI/stable-point-aware-3d), i menys en mode reduït | — |
 | SAM 3D Objects | 32 GB | No ho hem trobat |
 
-- **Només hem provat Qwen4**, en un Dell del departament. La resta surt de les fonts enllaçades.
+- **Només hem provat dos models:** Qwen4, en un Dell del departament, i LTX-2.5, en una RTX de 16 GB. No n'hem mesurat la velocitat. La resta surt de les fonts enllaçades.
 - La RAM compta tant com la gràfica: per a imatge, vídeo i 3D amb 8 GB, mínim 32 de RAM.
 - Les versions reduïdes sovint les fa la comunitat. Abans de baixar-ne cap, mireu **qui la publica** ([L5](l05-models.md)).
 

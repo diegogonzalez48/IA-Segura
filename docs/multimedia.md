@@ -9,7 +9,7 @@
 
 !!! warning "Que sigui seriosa no vol dir que estigui autoritzada"
     Cap eina d'aquesta pàgina no està autoritzada pel sol fet de sortir-hi: ho decideix el [centre](normativa.md). Només hem
-    provat Piper i Whisper `base`, al [lab 6](labs/lab6-veu.md). Preus, versions i condicions són del desembre de 2026.
+    provat Piper i Whisper `base`, al [lab 6](labs/lab6-veu.md), i LTX-2.5 en una RTX de 16 GB. Preus, versions i condicions són del desembre de 2026.
 
 ## Com les hem triat
 
@@ -26,7 +26,7 @@ Al costat de cada model hi ha la **data de sortida**. Quan l'últim té un probl
 
 | Família | L'últim | Per què pot no servir | Alternativa |
 | --- | --- | --- | --- |
-| **LTX** | LTX-2.5 (agost de 2026) | El fabricant demana 32 GB de memòria gràfica; amb menys funciona, però no ho garanteix | Wan 2.2 5B, des de 8 GB |
+| **LTX** | LTX-2.5 (agost de 2026) | Sí, en una gràfica de **16 GB** amb la [versió GGUF d'Unsloth](https://unsloth.ai/docs/models/ltx-2.5): vídeos de 5 segons. El fabricant en demana 32 | Wan 2.2 5B, des de 8 GB |
 | **Qwen-Image** | 3.5, sortida el **30/12/2026**, només al núvol. Per baixar, la 2.1 (setembre de 2026) | La 2.1 és **només per a recerca i ús no comercial** | Qwen-Image-2512, Apache 2.0 |
 | **FLUX** | 3.1 (desembre de 2026), només al núvol. Per baixar, FLUX 3 Image Klein (octubre de 2026) | Ús comercial només per a qui ingressa menys de 5 milions de dòlars l'any | FLUX.2 klein 4B, Apache 2.0 |
 | **Wan** | HappyWan (desembre de 2026) | **Des de la 2.5, Alibaba ja no deixa baixar els models** | Wan 2.2, l'últim que es pot baixar |
@@ -41,7 +41,7 @@ Un model de fa un any pot ser la tria correcta. El que no s'hi val és triar-lo 
 | Llegir un text en català | Piper o Matxa | Voxtral TTS 3, europeu i amb veu catalana |
 | Fer una imatge | FLUX 3 Image Klein, amb gràfica de 8 GB | Adobe Firefly, si preocupen els drets |
 | Fer música de fons | Stable Audio 3 | Stable Audio o Adobe Firefly |
-| Fer un vídeo curt | Wan 2.2 5B, amb gràfica de 8 GB, o LTX-2.5, amb una de 32 GB | Gemini Omni o Adobe Firefly |
+| Fer un vídeo curt | Wan 2.2 5B, amb gràfica de 8 GB, o LTX-2.5 (GGUF d'Unsloth), amb una de 16 GB | Gemini Omni o Adobe Firefly |
 
 ## Veu
 
@@ -112,7 +112,7 @@ si la imatge és correcta ni legal.
 | [HappyWan](https://startupfortune.com/alibabas-happywan-makes-45-second-ai-videos-in-one-pass-but-keeps-its-weights-closed/) (desembre de 2026) | Alibaba (**Xina**) | Núvol | Des de 0,05 US$ el segon | Fins a 45 s, amb so | L'últim Wan. ⚠ Només per comparar: vegeu [per què](#per-que-no-hi-surten) |
 | [Firefly Video](https://www.adobe.com/products/firefly.html) (2025) | Adobe (Estats Units) | Núvol | Pla gratuït limitat i subscripció | Clips curts | La garantia de drets és només per als models d'Adobe |
 | [Runway Gen-4.5](https://runway.com/pricing) (desembre de 2025) | Runway (Estats Units) | Núvol | 125 crèdits una sola vegada; des de 15 US$ al mes | Clips i eines d'edició | Al mateix web hi ha models d'altres empreses: mireu quin trieu |
-| [LTX-2.5](https://ltx.io/model/open-source) (agost de 2026) | Lightricks (**Israel**) | **Local** i núvol | Gratuït per a entitats amb menys de 10 milions de dòlars d'ingressos l'any | Vídeo **amb so**, fins a 4K | L'opció oberta més nova que es pot fer servir a Europa. El fabricant demana una NVIDIA de **32 GB**. Amb menys, [mireu la taula](maquinari.md#quanta-memoria-cal-de-debo) |
+| [LTX-2.5](https://ltx.io/model/open-source) (agost de 2026) | Lightricks (**Israel**) | **Local** i núvol | Gratuït per a entitats amb menys de 10 milions de dòlars d'ingressos l'any | Vídeo **amb so**, fins a 4K | L'opció oberta més nova que es pot fer servir a Europa. El fabricant demana una NVIDIA de 32 GB, però la [versió GGUF d'Unsloth](https://unsloth.ai/docs/models/ltx-2.5) va amb **16 GB**, en vídeos de fins a 5 segons. Més detall: [mireu la taula](maquinari.md#quanta-memoria-cal-de-debo) |
 | [Wan 2.2 TI2V-5B](https://github.com/Wan-Video/Wan2.2) (2025) | Alibaba (**Xina**) | **Local** | Gratuït, Apache 2.0 | 720p a 24 imatges per segon, sense so | L'últim Wan [que es pot baixar](https://framesurfer.com/blogs/wan-ai-video-generator). El fabricant demana 24 GB, però amb ComfyUI [hi ha prou amb 8](https://docs.comfy.org/tutorials/video/wan/wan2_2) |
 | [LTX-2.3](https://github.com/Lightricks/LTX-2) (2026) | Lightricks (**Israel**) | **Local** | Llicència pròpia: llegiu-la | Vídeo amb so | L'anterior, més lleuger |
 
