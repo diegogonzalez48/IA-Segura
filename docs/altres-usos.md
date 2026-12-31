@@ -33,8 +33,8 @@ Una factura o un DNI escanejats són **vermells** al [semàfor](semafor.md). I u
 | Peça | Qui la fa | Per a què | Compte amb |
 | --- | --- | --- | --- |
 | [Frigate](https://www.promptquorum.com/smart-home/frigate-nvr-home-assistant-setup) | Frigate, Inc., codi obert (MIT) | Gravador que detecta persones i objectes, **tot en local** | Versió **0.18.4** o posterior: abans, una [fallada](https://archestack.com/best-of-ai/projects/frigate/) deixava entrar com a administrador sense contrasenya |
-| [RF-DETR](https://eurokommerz.at/blog/ultralytics-yolo-licence-agpl-enterprise/) | Roboflow (Estats Units) | Detectar objectes en un programa propi | Apache 2.0 en les mides normals |
-| [Ultralytics YOLO](https://eurokommerz.at/blog/ultralytics-yolo-licence-agpl-enterprise/) | Ultralytics | El mateix, i el més conegut | **AGPL**: si en feu un producte tancat, cal pagar llicència |
+| [RF-DETR](https://github.com/roboflow/rf-detr) | Roboflow (Estats Units) | Detectar objectes en un programa propi | Apache 2.0 de Nano a Large; XL i 2XL, no |
+| [Ultralytics YOLO](https://www.ultralytics.com/license) | Ultralytics | El mateix, i el més conegut | **AGPL**: si en feu un producte tancat, cal pagar llicència |
 
 !!! danger "🔒 No a l'aula"
     L'AEPD [no considera adequat](https://www.portalartico.es/proteccion-datos-centros-educativos-guia-aepd/) posar càmeres a classe per vigilar la convivència. Practiqueu amb **objectes** o amb vídeos sense
