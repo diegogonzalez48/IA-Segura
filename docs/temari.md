@@ -33,6 +33,8 @@ serveixen soles, per a grups que no són d'informàtica.
 | [Usos i possibilitats](usos.md) | L0: la IA no és només text |
 | [Hugging Face des de zero](hugging-face.md) | L5: saber llegir una fitxa abans de triar model |
 | [Empreses i webs oficials](fabricants.md) | L1: qui rep les dades |
+| [Veu, música, vídeo i imatge](multimedia.md) | L12 i lab 6: què és seriós, quina llicència té i com es demostra l'origen |
+| [D'imatge a 3D i impressió](imatge-3d.md) | L7: codi OpenSCAD i fitxers que porten ordres |
 | [Rànquings i campionats](classificacions.md) | L2: què mesura cada classificació |
 
 **Versió curta de 8 h:** L1, L3, L4, L7, L10 i el laboratori 2 (2 h), més una hora per a la política d'ús.

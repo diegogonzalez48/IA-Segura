@@ -10,10 +10,12 @@
 | 0369 Sistemes operatius | Explicar un error d'arrencada a partir de `journalctl` | Reproduir i arreglar l'avaria a la MV |
 | 0370 Xarxes | Trobar tres errors en una configuració de commutador preparada pel docent | `show` i proves de connectivitat |
 | 0371 Maquinari | Comparar pressupostos d'un PC per a IA local | Fitxes tècniques del fabricant |
+| 0371 Maquinari (3D) | Dissenyar un suport o una guia de cables en OpenSCAD amb ajuda de la IA local | [`mira_model.py`](imatge-3d.md) i mesura amb peu de rei |
 | 0372 i 0377 Bases de dades | Demanar una consulta i un índex sobre la base `empresa` | Resultat conegut i `EXPLAIN` |
 | 0373 Marques | Convertir XML a JSON | Validació amb XSD i JSON Schema |
 | 0374 Administració | Revisar un guió de Bash o PowerShell | ShellCheck, PSScriptAnalyzer i Bats |
 | 0375 Serveis | Explicar una zona DNS o una configuració de Nginx | `named-checkzone`, `nginx -t` i `dig` |
+| 0375 Serveis (àudio i vídeo) | Subtitular en local un videotutorial propi abans de publicar-lo | [Lab 6](labs/lab6-veu.md): WER i revisió de negacions i números |
 | 0376 Aplicacions web | Buscar una injecció SQL en codi PHP propi | Prova al laboratori i consulta parametritzada |
 | 0378 Seguretat | Redactar una política d'ús d'IA per a `empresa.lab` | Contrast amb el RGPD i el semàfor |
 | C037 Seguretat en sistemes | Bastionar el servidor d'IA com un servei més | Lynis, escaneig de ports i registre de bastionatge |

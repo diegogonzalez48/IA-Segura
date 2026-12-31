@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 286" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">De la foto a la peça</title>
+<desc id="d">Cinc passos: imatge, model fet per la IA, revisió, laminador i impressora. A sota, el risc de cada pas: drets de la imatge, la IA inventa el darrere i la mida, comprovar mides i malla, un 3MF d&#x27;un desconegut pot portar ordres, i no deixar la impressora sola.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker></defs>
+<rect x="1" y="1" width="798" height="284" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">De la foto a la peça</text>
+<rect x="28" y="78" width="132" height="52" rx="9" fill="#f1f5f6" stroke="#17313a" stroke-width="1.6"/>
+<text x="94.0" y="109.0" font-size="16" fill="#17313a" text-anchor="middle" font-weight="700">Imatge</text>
+<circle cx="94" cy="78" r="13" fill="#17313a"/>
+<text x="94" y="83" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<polyline points="162,104 179,104" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="94,132 94,156" fill="none" stroke="#17313a" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="94" y="176" font-size="14" fill="#17313a" text-anchor="middle" font-weight="600">Tens drets?</text>
+<text x="94" y="196" font-size="14" fill="#17313a" text-anchor="middle" font-weight="600">Hi surt algú?</text>
+<rect x="181" y="78" width="132" height="52" rx="9" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="247.0" y="109.0" font-size="16" fill="#6a3d9a" text-anchor="middle" font-weight="700">Model 3D</text>
+<circle cx="247" cy="78" r="13" fill="#6a3d9a"/>
+<text x="247" y="83" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<polyline points="315,104 332,104" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="247,132 247,156" fill="none" stroke="#6a3d9a" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="247" y="176" font-size="14" fill="#6a3d9a" text-anchor="middle" font-weight="600">Inventa el darrere</text>
+<text x="247" y="196" font-size="14" fill="#6a3d9a" text-anchor="middle" font-weight="600">i la mida</text>
+<rect x="334" y="78" width="132" height="52" rx="9" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="400.0" y="109.0" font-size="16" fill="#2e7d32" text-anchor="middle" font-weight="700">Revisió</text>
+<circle cx="400" cy="78" r="13" fill="#2e7d32"/>
+<text x="400" y="83" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<polyline points="468,104 485,104" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="400,132 400,156" fill="none" stroke="#2e7d32" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="400" y="176" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="600">Mides en mm</text>
+<text x="400" y="196" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="600">i malla tancada</text>
+<rect x="487" y="78" width="132" height="52" rx="9" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="553.0" y="109.0" font-size="16" fill="#a34700" text-anchor="middle" font-weight="700">Laminador</text>
+<circle cx="553" cy="78" r="13" fill="#a34700"/>
+<text x="553" y="83" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<polyline points="621,104 638,104" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="553,132 553,156" fill="none" stroke="#a34700" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="553" y="176" font-size="14" fill="#a34700" text-anchor="middle" font-weight="600">Un 3MF pot</text>
+<text x="553" y="196" font-size="14" fill="#a34700" text-anchor="middle" font-weight="600">portar ordres</text>
+<rect x="640" y="78" width="132" height="52" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="706.0" y="109.0" font-size="16" fill="#0b57a4" text-anchor="middle" font-weight="700">Impressora</text>
+<circle cx="706" cy="78" r="13" fill="#0b57a4"/>
+<text x="706" y="83" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<polyline points="706,132 706,156" fill="none" stroke="#0b57a4" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="706" y="176" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="600">No es deixa sola</text>
+<text x="706" y="196" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="600">ni a Internet</text>
+<rect x="28" y="218" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="242" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">La IA només fa el pas 2. Si la peça ha d&#x27;encaixar, canvia&#x27;l per un disseny CAD amb mides reals.</text>
+</svg>

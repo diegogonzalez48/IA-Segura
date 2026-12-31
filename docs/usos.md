@@ -48,9 +48,12 @@ No són els millors, sinó exemples amb autor conegut. **No els hem provat al cu
 | --- | --- | --- |
 | Transcriure | [Whisper large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) | OpenAI (Estats Units) |
 | Transcriure en **català** | [whisper-bsc-large-v3-cat](https://huggingface.co/BSC-LT/whisper-bsc-large-v3-cat) | Barcelona Supercomputing Center, projecte AINA |
-| Llegir en veu alta en **català** | [Matxa](https://huggingface.co/projecte-aina/matxa-tts-cat-multiaccent) | Projecte AINA |
+| Llegir en veu alta en **català** | [Matxa v2](https://huggingface.co/BSC-LT/matxa-tts-v2-ca-multiaccent-graphemes), només ús no comercial | Barcelona Supercomputing Center, projecte AINA |
 | Convertir documents escanejats | [Granite Docling V2](https://huggingface.co/ibm-granite/granite-docling-v2-500m) | IBM (Estats Units) |
 | Detectar dades personals | [Presidio](https://microsoft.github.io/presidio/) (programa, no model) | Microsoft (Estats Units) |
+
+Imatge, música, vídeo i més veus, amb empresa, país, llicència i el que descartem, a la
+[comparativa multimèdia](multimedia.md).
 
 Ollama, el programa dels laboratoris, serveix per a text i per llegir imatges, però **no en crea**. Per a la resta calen
 altres programes.

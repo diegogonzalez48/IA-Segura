@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Primer buscar, després respondre</title>
+<desc id="d">La pregunta es busca als documents. Si no hi ha cap fragment, es respon que els documents no en parlen, sense cridar el model. Si n&#x27;hi ha, el model respon amb fins a tres fragments i cites, i la persona obre la cita.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker><marker id="f2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="298" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Primer buscar, després respondre</text>
+<rect x="28" y="64" width="132" height="62" rx="9" fill="#f1f5f6" stroke="#17313a" stroke-width="1.6"/>
+<text x="94.0" y="100.0" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">Pregunta</text>
+<polyline points="162,95 179,95" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="181" y="64" width="132" height="62" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="247.0" y="90.5" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Cerca</text>
+<text x="247.0" y="110.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">als documents</text>
+<polyline points="315,95 332,95" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="334" y="64" width="132" height="62" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="400.0" y="90.5" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Fragments</text>
+<text x="400.0" y="110.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">3 com a màxim</text>
+<polyline points="468,95 485,95" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="487" y="64" width="132" height="62" rx="9" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="553.0" y="90.5" font-size="15" fill="#6a3d9a" text-anchor="middle" font-weight="700">Model</text>
+<text x="553.0" y="110.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">només amb això</text>
+<polyline points="621,95 638,95" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="640" y="64" width="132" height="62" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="706.0" y="90.5" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="700">Resposta</text>
+<text x="706.0" y="110.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">amb cites</text>
+<polyline points="247,128 247,188" fill="none" stroke="#b3261e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<text x="258" y="162" font-size="13" fill="#b3261e" text-anchor="start" font-weight="600">no troba res</text>
+<rect x="137" y="192" width="220" height="38" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="247.0" y="216.0" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="700">«Els documents no en parlen»</text>
+<polyline points="706,128 706,188" fill="none" stroke="#2e7d32" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f2e7d32)"/>
+<rect x="560" y="192" width="212" height="38" rx="9" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="666.0" y="216.0" font-size="15" fill="#2e7d32" text-anchor="middle" font-weight="700">Tu obres la cita</text>
+<rect x="28" y="246" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="270" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">El camí vermell no passa pel model: si no hi ha fragments, no s&#x27;ha pogut inventar res.</text>
+</svg>

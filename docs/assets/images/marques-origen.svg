@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 392" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Què queda de la marca quan el fitxer circula?</title>
+<desc id="d">C2PA és una fitxa signada: es veu al fitxer original, però es perd amb una captura de pantalla. SynthID és una marca invisible pensada per resistir canvis, però no sempre. L&#x27;etiqueta visible es pot retallar. Si no es troba cap marca, no se sap si és real.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="390" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Què queda de la marca quan el fitxer circula?</text>
+<text x="330" y="76" font-size="14" fill="#48606a" text-anchor="middle" font-weight="700">Fitxer original</text>
+<text x="500" y="76" font-size="14" fill="#48606a" text-anchor="middle" font-weight="700">Captura de pantalla</text>
+<text x="680" y="76" font-size="14" fill="#48606a" text-anchor="middle" font-weight="700">Retallat</text>
+<rect x="28" y="90" width="744" height="52" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="113" font-size="15" fill="#17313a" text-anchor="start" font-weight="700">C2PA</text>
+<text x="44" y="131" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">fitxa signada</text>
+<rect x="272" y="101" width="116" height="30" rx="6" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="330" y="121" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="700">Hi és</text>
+<rect x="442" y="101" width="116" height="30" rx="6" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.4"/>
+<text x="500" y="121" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="700">Es perd</text>
+<rect x="622" y="101" width="116" height="30" rx="6" fill="#fff3cd" stroke="#8a6100" stroke-width="1.4"/>
+<text x="680" y="121" font-size="14" fill="#8a6100" text-anchor="middle" font-weight="700">Potser</text>
+<rect x="28" y="150" width="744" height="52" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="173" font-size="15" fill="#17313a" text-anchor="start" font-weight="700">SynthID</text>
+<text x="44" y="191" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">marca invisible</text>
+<rect x="272" y="161" width="116" height="30" rx="6" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="330" y="181" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="700">Hi és</text>
+<rect x="442" y="161" width="116" height="30" rx="6" fill="#fff3cd" stroke="#8a6100" stroke-width="1.4"/>
+<text x="500" y="181" font-size="14" fill="#8a6100" text-anchor="middle" font-weight="700">Potser</text>
+<rect x="622" y="161" width="116" height="30" rx="6" fill="#fff3cd" stroke="#8a6100" stroke-width="1.4"/>
+<text x="680" y="181" font-size="14" fill="#8a6100" text-anchor="middle" font-weight="700">Potser</text>
+<rect x="28" y="210" width="744" height="52" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="233" font-size="15" fill="#17313a" text-anchor="start" font-weight="700">Etiqueta visible</text>
+<text x="44" y="251" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">«fet amb IA»</text>
+<rect x="272" y="221" width="116" height="30" rx="6" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="330" y="241" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="700">Hi és</text>
+<rect x="442" y="221" width="116" height="30" rx="6" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="500" y="241" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="700">Hi és</text>
+<rect x="622" y="221" width="116" height="30" rx="6" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.4"/>
+<text x="680" y="241" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="700">Es perd</text>
+<rect x="28" y="278" width="364" height="44" rx="9" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="210.0" y="305.0" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="700">La marca diu que hi ha IA  →  n&#x27;hi ha</text>
+<rect x="408" y="278" width="364" height="44" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="590.0" y="305.0" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="700">No hi ha cap marca  →  no se sap</text>
+<rect x="28" y="338" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="362" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Molts generadors no marquen res. Un verificador no pot certificar mai que una imatge és real.</text>
+</svg>

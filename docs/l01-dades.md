@@ -6,6 +6,11 @@
     Quan escrius en un xat al núvol, **envies un fitxer a una altra empresa**. Abans de fer-ho cal saber tres coses:
     què hi envies, amb quin compte i què en pot fer el proveïdor.
 
+<figure markdown="span">
+  [![En local, la pregunta no surt de l'equip; al núvol, arriba a una altra empresa](assets/images/cami-dades.svg){ width="800" loading=lazy }](assets/images/cami-dades.svg)
+  <figcaption>Les tres preguntes de la capsa taronja es responen llegint les condicions del compte.</figcaption>
+</figure>
+
 ## Primer, el semàfor
 
 Verd, groc o vermell: les definicions són al [semàfor de dades](semafor.md). Classifica aquestes dades i compara-ho amb

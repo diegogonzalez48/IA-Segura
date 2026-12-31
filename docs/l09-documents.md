@@ -8,9 +8,10 @@
 
 ## Com funciona
 
-```text
-pregunta ──> cerca als documents ──> 3 fragments ──> model ──> resposta amb cites ──> tu obres la cita
-```
+<figure markdown="span">
+  [![La pregunta es busca als documents; si hi ha fragments, el model respon amb cites, i si no, no es crida](assets/images/rag.svg){ width="800" loading=lazy }](assets/images/rag.svg)
+  <figcaption>Dos camins: amb fragments i sense.</figcaption>
+</figure>
 
 L'exemple del curs fa la cerca amb una fórmula clàssica (BM25), sense cap model, i es pot llegir sencer en cinc minuts:
 [`pregunta.py`](https://github.com/diegogonzalez48/IA-Segura/blob/main/exemples/l09-documents/pregunta.py). Les eines

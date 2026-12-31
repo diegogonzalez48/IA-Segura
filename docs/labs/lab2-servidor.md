@@ -16,6 +16,11 @@
 | Comprovació des del client | 30 min |
 | Informe | 25 min |
 
+<figure markdown="span">
+  [![El client entra per Nginx al port 8443 i només Nginx arriba a Ollama; l'accés directe al port 11434 falla](../assets/images/servidor-bastionat.svg){ width="800" loading=lazy }](../assets/images/servidor-bastionat.svg)
+  <figcaption>El que muntareu, i el que heu de demostrar que no funciona.</figcaption>
+</figure>
+
 ## Què necessiteu
 
 - **Servidor:** MV amb Ubuntu 26.04, 8 GB de RAM i Ollama instal·lat com a la L4. Feu-ne una instantània.
