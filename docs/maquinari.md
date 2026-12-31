@@ -6,8 +6,8 @@
     Una impressora o un robot és un **ordinador que mou coses**. Se'n demanen tres: que el fabricant digui **fins quan** en té
     cura, que **publiqui i arregli** les fallades, i una **API local** documentada, que funcioni sense el seu núvol.
 
-!!! warning "No n'hem provat cap"
-    Comparativa feta amb documentació del desembre de 2026. Demaneu el període de suport **per escrit** abans de comprar.
+!!! warning "Gairebé tot, sense provar"
+    Comparativa feta amb documentació del desembre de 2026. Només hem provat Qwen4 en un PC. Demaneu el període de suport **per escrit** abans de comprar.
 
 ## El que triaríem
 
@@ -34,13 +34,13 @@ hauran de tenir un període de suport, que com a norma general serà de
 
 | Marca | Seu | API | Sense núvol | Seguretat |
 | --- | --- | --- | --- | --- |
-| **[Prusa](https://www.prusa3d.com/p/connect/connect-local/)** (CORE One, MK4S, XL) | **Txèquia** | [PrusaLink](https://www.3dprinteros.com/articles/prusalink-api): REST, amb especificació OpenAPI | Sí: Prusa Connect Local va al teu servidor, sense compte | El novembre de 2026 va publicar [14 fallades](https://lightning-studio.org/blog/prusa-firmware-security-bulletin-networked-printers/), ja corregides. Microprogramari mínim: **8.0.2**; l'última és la 9.2.0 |
+| **[Prusa](https://www.prusa3d.com/p/connect/connect-local/)** (CORE One, MK4S, XL) | **Txèquia** | [PrusaLink](https://www.3dprinteros.com/articles/prusalink-api): REST, amb especificació OpenAPI | Sí: Prusa Connect Local va al teu servidor, sense compte | El novembre de 2026 va publicar [14 fallades](https://lightning-studio.org/blog/prusa-firmware-security-bulletin-networked-printers/), ja corregides. Poseu-hi la **[9.2.0](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases/tag/v9.2.0)** (17/12/2026) o posterior: corregeix més fallades de Wi-Fi i de certificats |
 | **[UltiMaker Secure](https://ultimaker.com/3d-printers/s-series/ultimaker-secure/)** (S6 i S8) | **Països Baixos** | Cap en xarxa: només USB | Sí, no té ni Wi-Fi ni càmera | Pensada per a defensa. L'empresa té [ISO 27001](https://ultimaker.com/learn/ultimaker-achieves-iso-iec-27001-security-certification/) des de 2022 |
 | **[Formlabs](https://formlabs-dashboard-api-resources.s3.amazonaws.com/formlabs-local-api-latest.html)** (resina) | Estats Units | API local, a través del programa PreForm | En part: algunes peticions demanen compte | La resina demana guants, ventilació i residus a part |
 | **Bambu Lab** | **Xina** | MQTT, només en mode desenvolupador | Sí, en mode LAN | Per obrir l'API cal [desactivar la verificació](https://3dprinteray.com/bambu-lan-only-mode): si es fa, ha d'anar en una xarxa aïllada |
 
-Que Prusa publiqui 14 fallades **és bon senyal**: les busca, les explica i les arregla. Qui no en publica cap no vol dir que
-no en tingui.
+Les va trobar [un investigador extern](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases/tag/v7.0.0). Que Prusa les expliqui i les arregli **és bon senyal**: qui no en publica cap no vol dir que
+no en tingui. Però vol dir també que cal actualitzar: hi ha qui sap com aprofitar-les.
 
 **OctoPrint** afegeix una API a impressores antigues. Cal la [1.11.6 o posterior](https://cvefeed.io/vuln/detail/CVE-2026-23892) i mai obert
 a Internet.
@@ -49,8 +49,8 @@ a Internet.
 
 | Robot | Qui el fa | API | Preu orientatiu | Compte amb |
 | --- | --- | --- | --- | --- |
-| **SO-101** (braç) | The Robot Studio i Hugging Face, obert | Python, amb LeRobot | 230 a 500 US$ | S'imprimeix i es munta. **Sense període de suport**: el manteniment és teu |
-| **[Reachy Mini](https://huggingface.co/blog/reachy-mini)** (sobretaula) | Pollen Robotics (**França**), de Hugging Face | Python | 399 a 499 US$ | Té càmera i micròfon: dades **vermelles** al [semàfor](semafor.md) |
+| **[SO-101](https://github.com/TheRobotStudio/SO-ARM100)** (braç) | The Robot Studio i Hugging Face, obert | Python, amb LeRobot | 230 a 500 US$ | S'imprimeix i es munta. **Sense període de suport**: el manteniment és teu |
+| **[Reachy Mini](https://huggingface.co/blog/reachy-mini)** (sobretaula) | Pollen Robotics (**França**), de Hugging Face | Python | 399 a 499 US$ | Té càmera i micròfon: tot en local, i només amb persones que hi estiguin d'acord ([semàfor](semafor.md)) |
 | **Niryo Ned2** (braç) | Niryo (**França**) | Python i ROS | De 2.000 a més de 30.000, segons la font: demaneu pressupost | Pregunteu quina versió de ROS porta: ROS 1 ja no té suport |
 | **[Universal Robots](https://www.universal-robots.com/articles/ur/safety/safety-paper-the-standard-we-set/)** (braç industrial) | Universal Robots (**Dinamarca**), de Teradyne | RTDE i ROS 2 | Industrial | Desenvolupament certificat IEC 62443-4-1. La certificació **del producte** encara és un objectiu per al 2027 |
 
@@ -62,17 +62,37 @@ a Internet.
 
 ## Equips per executar la IA
 
-| Equip | Disponible fins al | Quines IA del curs hi caben | Què no |
-| --- | --- | --- | --- |
-| **[Raspberry Pi 5](https://endoflife.date/raspberry-pi)** | Gener de 2036, com a mínim | Piper, Whisper `base` i models de text petits, a poc a poc | Imatge, vídeo i 3D |
-| **[Jetson Orin Nano](https://physicalfleet.io/jetson/compare/orin-nano-vs-raspberry-pi-5)**, 8 GB (NVIDIA) | Gener de 2032, el **mòdul**. El kit no té data | Visió en temps real, veu i models petits | FLUX.2 klein amb comoditat, i TRELLIS.2 |
-| **PC amb 32 GB de RAM i gràfica de 8 GB** | Depèn del fabricant | [Qwen4 35B-A3B](models.md#qwen4-35b-a3b-en-un-pc-de-32-gb-amb-8-gb-de-grafica), Stable Audio 3, Whisper i FLUX 3 Klein en INT8, molt just | Vídeo i TRELLIS.2 |
-| **PC amb gràfica de 16 GB** | Depèn del fabricant | FLUX 3 Klein en INT8, FLUX.2 klein, Qwen-Image-2.1, LTX-2.3, Stable Audio 3 i Stable Point Aware 3D | TRELLIS.2 i Wan 2.2 (24 GB), LTX-2.5 i SAM 3D (32 GB) |
-| **PC amb gràfica de 24 GB** | Depèn del fabricant | L'anterior, més TRELLIS.2 i Wan 2.2 | LTX-2.5 i SAM 3D Objects |
-| **PC amb gràfica de 32 GB** | Depèn del fabricant | Tot el que hi ha a les comparatives en local | — |
+| Equip | Disponible fins al | Per a què |
+| --- | --- | --- |
+| **[Raspberry Pi 5](https://endoflife.date/raspberry-pi)** | Gener de 2036, com a mínim | Piper, Whisper `base` i models de text petits, a poc a poc |
+| **[Jetson Orin Nano](https://physicalfleet.io/jetson/compare/orin-nano-vs-raspberry-pi-5)**, 8 GB (NVIDIA) | Gener de 2032, el **mòdul**. El kit no té data | Visió en temps real, veu i models petits |
+| **PC amb 32 GB de RAM i gràfica de 8 GB** | Depèn del fabricant | El millor punt de partida: text amb [Qwen4](models.md#qwen4-35b-a3b-en-un-pc-de-32-gb-amb-8-gb-de-grafica), imatge i, amb paciència, vídeo i 3D |
+| **PC amb gràfica de 16 a 24 GB** | Depèn del fabricant | El mateix, més de pressa i amb més qualitat |
+| **PC amb gràfica de 32 GB** | Depèn del fabricant | LTX-2.5 i SAM 3D com demana el fabricant |
 
-El que hi cap surt de la memòria que demana cada model, no d'una prova nostra. Per a un grup, un sol PC amb gràfica compartit com
-a la [L6](l06-servidor.md) surt més a compte que un equip per persona.
+### Quanta memòria cal, de debò
+
+El fabricant diu què cal perquè vagi **bé**. Avui molts programes deixen a la RAM el que no cap a la gràfica: funciona amb menys,
+però més a poc a poc.
+
+| Model | El fabricant demana (gràfica) | Amb menys, segons d'altres |
+| --- | --- | --- |
+| Qwen4 35B-A3B | [De 21 a 25 GB en total](https://unsloth.ai/docs/models/qwen4), sumant RAM i gràfica, en 4 bits | 8 GB, amb 32 de RAM |
+| FLUX 3 Image Klein | 8 GB, en INT8 | — |
+| FLUX.2 klein 4B | Uns 13 GB | [8 GB](https://insiderllm.com/guides/flux-locally-complete-guide/) |
+| Qwen-Image-2.1 | No ho hem trobat | [De 7 a 8 GB](https://modelfit.io/image/best-model-8gb-vram/), llegint del disc |
+| Stable Audio 3 | Cap (Small) o uns 6,5 GB (Medium) | — |
+| Wan 2.2 TI2V-5B | 24 GB | [8 GB](https://docs.comfy.org/tutorials/video/wan/wan2_2), segons ComfyUI |
+| LTX-2.5 | [32 GB](https://ltx.io/blog/hardware-for-ai-video-models) | [12 GB, amb 48 de RAM](https://www.genvidkit.com/blog/ltx-video-12gb-vram-workflow): una sola prova publicada |
+| TRELLIS.2 | 24 GB | [8 GB](https://trify3d.com/blog/trellis-2-complete-guide), a baixa resolució |
+| Stable Point Aware 3D | [10,5 GB](https://github.com/Stability-AI/stable-point-aware-3d), i menys en mode reduït | — |
+| SAM 3D Objects | 32 GB | No ho hem trobat |
+
+- **Només hem provat Qwen4**, en un Dell del departament. La resta surt de les fonts enllaçades.
+- La RAM compta tant com la gràfica: per a imatge, vídeo i 3D amb 8 GB, mínim 32 de RAM.
+- Les versions reduïdes sovint les fa la comunitat. Abans de baixar-ne cap, mireu **qui la publica** ([L5](l05-models.md)).
+
+Per a un grup, un sol PC amb gràfica compartit com a la [L6](l06-servidor.md) surt més a compte que un equip per persona.
 
 ## Què es pot connectar amb què
 
@@ -118,7 +138,7 @@ sense resposta. Quin dels dos posaríeu a la xarxa de l'empresa?
 ## Comprova què has après
 
 ??? question "Un fabricant publica 14 fallades i un altre, cap. Quin és més segur?"
-    No se sap només amb això, però el primer demostra que busca, explica i corregeix. Del segon falta informació.
+    No se sap només amb això, però el primer demostra que escolta, explica i corregeix. Del segon falta informació.
 
 ??? question "«Es fabricarà fins al 2036» vol dir que tindrà pedaços fins al 2036?"
     No. Parla de fabricació. El suport de seguretat s'ha de preguntar a part, també el del sistema operatiu.

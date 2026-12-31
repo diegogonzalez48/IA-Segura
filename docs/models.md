@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- |
 | 1 | Granite 4.2 (IBM) | [`granite4.2:3b`](https://ollama.com/library/granite4.2), 2,2 GB; `granite4.2:8b`, 5,3 GB | [`ibm-granite`](https://huggingface.co/ibm-granite/granite-4.2-3b) | Apache 2.0. [Porta un fitxer de signatura `model.sig`](https://www.university-365.com/post/granite-4-2-3b-ibm-s-small-reasoning-model-that-skips-the-family-s-agentic-training). Cal provar com respon en català. |
 | 2 | Gemma 4 (Google) | [`gemma4:e2b`](https://ollama.com/library/gemma4), des de 4,6 GB; `gemma4:12b`, des de 7,7 GB | `google` | Apache 2.0. Accepta imatges. No té signatura que hàgim trobat. |
-| 3 | Ministral 3 (Mistral AI, **França**) | [`ministral-3:3b`](https://ollama.com/library/ministral-3); també 8B i 14B | `mistralai` | Apache 2.0, del desembre de 2025: continua sent el petit més nou de Mistral. Accepta imatges. No l'hem provat. |
+| 3 | Ministral 3 (Mistral AI, **França**) | [`ministral-3:3b`](https://ollama.com/library/ministral-3), 3 GB; `ministral-3:8b`, 6 GB | `mistralai` | Apache 2.0, del desembre de 2025: continua sent el petit més nou de Mistral. Accepta imatges. No l'hem provat. |
 | 4 | Qwen3.5 (Alibaba) | [`qwen3.5:4b`](https://ollama.com/library/qwen3.5), des de 3,3 GB; `qwen3.5:9b`, des de 6,6 GB | `Qwen` | En local no envia dades al fabricant. No fer servir el seu servei web sense autorització. |
 | 5 | Salamandra 7B (BSC) | No és a la biblioteca oficial, que sàpiguem | [`BSC-LT`](https://huggingface.co/BSC-LT/salamandra-7b-instruct-2606) | Model públic amb català. La fitxa no enllaça cap GGUF oficial d'aquesta versió: la conversió l'ha de fer el docent. |
 
@@ -35,8 +35,9 @@ una taula d'11,5 GB, al disc.
 | --- | --- |
 | **Equip** | [32 GB de RAM o més i 8 GB de gràfica](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training), segons Unsloth, i un disc SSD |
 | **Fitxer** | `UD-Q4_K_XL`, uns 36 GB: 24,7 que van a la RAM i a la gràfica, i 11,5 que es llegeixen del disc |
-| **Velocitat** | [De 21 a 25 testimonis per segon](https://ollama.com/jetelain/Qwen4-35B-A3B) en un portàtil amb 8 GB, segons un usuari. Un docent del curs diu que li va bé |
-| **Si va just** | Una versió de 3 bits, que demana [uns 18 GB](https://unsloth.ai/docs/models/qwen4) entre RAM i gràfica |
+| **Provat** | En un Dell del departament amb 32 GB de RAM i 8 GB de gràfica: va bé. No n'hem mesurat la velocitat |
+| **Velocitat publicada** | Amb 8 GB de gràfica, [uns 53 testimonis per segon](https://unsloth.ai/docs/models/qwen4) segons Unsloth, i [de 21 a 25](https://ollama.com/jetelain/Qwen4-35B-A3B) segons un usuari amb portàtil: depèn molt de l'equip |
+| **Si va just** | Una versió de 3 bits, que demana [de 17 a 19 GB](https://unsloth.ai/docs/models/qwen4) sumant RAM i gràfica. Les d'1 i 2 bits de vegades es repeteixen |
 | **Llicència** | Apache 2.0 |
 | **Amb què** | Unsloth Desktop, que ho reparteix sol, o llama.cpp. Guia: [unsloth.ai](https://unsloth.ai/docs/models/qwen4) |
 

@@ -114,7 +114,7 @@ Escriviu-la en cinc línies com a màxim. Ha de respondre:
 - [ ] La norma.
 
 !!! danger "🔒 Seguretat"
-    - Un àudio de reunió és **vermell** al [semàfor](../semafor.md): veus, noms i sovint secrets. En local i amb permís.
+    - Un àudio de reunió és **vermell** al [semàfor](../semafor.md): veus, noms i sovint secrets. Només amb l'excepció que hi ha allà: en local, amb permís i esborrant-lo.
     - Una transcripció també és **text extern**: si algú dicta una instrucció per a la IA, arribarà al model que la resumeixi
       ([lab 5](lab5-document.md)).
     - En acabar, esborreu l'àudio i el text: `rm -r ~/sortida`.

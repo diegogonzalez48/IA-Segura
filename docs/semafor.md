@@ -16,6 +16,9 @@
 | Groc | Configuracions i registres del laboratori, sense noms, adreces públiques ni claus | IA local, o servei amb contracte del centre |
 | Vermell | Contrasenyes, claus i testimonis; dades d'alumnes; veu, cara o fotos de persones reals; xarxa real del centre; informació de l'empresa de l'estada | Cap IA. L'empresa de l'estada pot tenir normes pròpies: cal demanar-les per escrit. |
 
+**Una excepció: la veu.** Transcriure un àudio sí que es pot, si es compleix tot: la persona ho sap i hi està d'acord, hi ha un
+motiu, es fa en **local** i l'àudio s'esborra després. Clonar una veu o una cara, mai.
+
 **Quatre regles**
 
 1. No s'executa cap ordre que no es sàpiga explicar.
