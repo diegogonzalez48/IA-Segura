@@ -36,6 +36,8 @@ serveixen soles, per a grups que no són d'informàtica.
 | [Veu, música, vídeo i imatge](multimedia.md) | L12 i lab 6: què és seriós, quina llicència té i com es demostra l'origen |
 | [D'imatge a 3D i impressió](imatge-3d.md) | L7: codi OpenSCAD i fitxers que porten ordres |
 | [Impressores, robots i equips](maquinari.md) | L11: una IA que mou una màquina també és un agent |
+| [Realitat augmentada](realitat.md) | L12: què grava una ullera i qui ho ha acceptat |
+| [Traduir, documents, càmeres i NPU](altres-usos.md) | L9 i lab 5: documents escanejats i text amagat |
 | [Rànquings i campionats](classificacions.md) | L2: què mesura cada classificació |
 
 **Versió curta de 8 h:** L1, L3, L4, L7, L10 i el laboratori 2 (2 h), més una hora per a la política d'ús.

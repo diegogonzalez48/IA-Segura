@@ -40,6 +40,8 @@ es llegeixen soles, amb exemples de cada dia. Unes 3 hores.
 | Triar una eina seriosa de veu, música, vídeo o imatge | [Comparativa multimèdia](multimedia.md) |
 | Fer una peça o una figura en 3D a partir d'una imatge | [D'imatge a 3D i impressió](imatge-3d.md) |
 | Comprar una impressora 3D, un robot o un equip per a IA | [Maquinari](maquinari.md) |
+| Fer servir realitat augmentada o unes ulleres amb IA | [Realitat augmentada](realitat.md) |
+| Traduir, llegir documents escanejats, càmeres o un PC amb NPU | [Altres usos](altres-usos.md) |
 | Entendre Hugging Face si no hi has entrat mai | [Hugging Face des de zero](hugging-face.md) |
 | Comparar ChatGPT, Claude, Gemini, Copilot i d'altres | [Eines al núvol](nuvol.md) |
 | Fer servir IA al teu PC, sense pagar | [Eines en local](local.md) |

@@ -17,6 +17,7 @@
 | 0374 Administració | Revisar un guió de Bash o PowerShell | ShellCheck, PSScriptAnalyzer i Bats |
 | 0375 Serveis | Explicar una zona DNS o una configuració de Nginx | `named-checkzone`, `nginx -t` i `dig` |
 | 0375 Serveis (àudio i vídeo) | Subtitular en local un videotutorial propi abans de publicar-lo | [Lab 6](labs/lab6-veu.md): WER i revisió de negacions i números |
+| 0375 Serveis (inventari) | Fitxes d'equip amb QR servides per la intranet | [Realitat augmentada](realitat.md): cap dada sensible a la fitxa i accés comprovat |
 | 0376 Aplicacions web | Buscar una injecció SQL en codi PHP propi | Prova al laboratori i consulta parametritzada |
 | 0378 Seguretat | Redactar una política d'ús d'IA per a `empresa.lab` | Contrast amb el RGPD i el semàfor |
 | C037 Seguretat en sistemes | Bastionar el servidor d'IA com un servei més | Lynis, escaneig de ports i registre de bastionatge |

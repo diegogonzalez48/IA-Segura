@@ -192,9 +192,24 @@ def ia_maquina():
     return d
 
 
+def ulleres():
+    d = Dibuix("ulleres-camera", 316, "Qui ha dit que sí?",
+        "Qui porta les ulleres ha acceptat les condicions. La càmera grava també qui passa pel davant, que no ha acceptat res. Les imatges van al mòbil i, si la IA és al núvol, al fabricant.")
+    bloc(d, 28, 66, 176, 62, "Qui les porta", ("ha acceptat les condicions",), VERD, VERD_C)
+    bloc(d, 28, 162, 176, 62, "Qui passa pel davant", ("no ha acceptat res",), VERMELL, VERMELL_C)
+    bloc(d, 268, 110, 140, 70, "Ulleres", ("càmera", "i micròfon"), TINTA, GRIS_C)
+    bloc(d, 460, 110, 120, 70, "Mòbil", ("còpia de les", "imatges"), BLAU, BLAU_C)
+    bloc(d, 632, 110, 140, 70, "Fabricant", ("si la IA és", "al núvol"), TARONJA, TARONJA_C)
+    d.linia([(206, 97), (236, 97), (236, 134), (265, 134)], VERD, 2.5, fletxa=True)
+    d.linia([(206, 193), (236, 193), (236, 158), (265, 158)], VERMELL, 2.5, "7 5", fletxa=True)
+    d.linia([(410, 145), (457, 145)], TINTA, 2.5, fletxa=True); d.linia([(582, 145), (629, 145)], TINTA, 2.5, fletxa=True)
+    nota(d, 240, "Un llum encès avisa, però no és un permís. A un centre amb menors, ulleres amb càmera, no.")
+    return d
+
+
 if __name__ == "__main__":
     out = pathlib.Path(__file__).resolve().parents[2] / "docs/assets/images"
     out.mkdir(parents=True, exist_ok=True)
-    for f in (cami_dades, semafor, servidor, openwebui, rag, tres, origen, lab6, imatge_peca, ia_maquina):
+    for f in (cami_dades, semafor, servidor, openwebui, rag, tres, origen, lab6, imatge_peca, ia_maquina, ulleres):
         d = f()
         (out / f"{d.nom}.svg").write_text(d.svg(), encoding="utf-8")

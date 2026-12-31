@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 316" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Qui ha dit que sí?</title>
+<desc id="d">Qui porta les ulleres ha acceptat les condicions. La càmera grava també qui passa pel davant, que no ha acceptat res. Les imatges van al mòbil i, si la IA és al núvol, al fabricant.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker><marker id="f2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="314" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Qui ha dit que sí?</text>
+<rect x="28" y="66" width="176" height="62" rx="9" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="116.0" y="92.5" font-size="15" fill="#2e7d32" text-anchor="middle" font-weight="700">Qui les porta</text>
+<text x="116.0" y="112.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">ha acceptat les condicions</text>
+<rect x="28" y="162" width="176" height="62" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="116.0" y="188.5" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700">Qui passa pel davant</text>
+<text x="116.0" y="208.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">no ha acceptat res</text>
+<rect x="268" y="110" width="140" height="70" rx="9" fill="#f1f5f6" stroke="#17313a" stroke-width="1.6"/>
+<text x="338.0" y="131.0" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">Ulleres</text>
+<text x="338.0" y="151.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">càmera</text>
+<text x="338.0" y="169.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">i micròfon</text>
+<rect x="460" y="110" width="120" height="70" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="520.0" y="131.0" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="700">Mòbil</text>
+<text x="520.0" y="151.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">còpia de les</text>
+<text x="520.0" y="169.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">imatges</text>
+<rect x="632" y="110" width="140" height="70" rx="9" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="702.0" y="131.0" font-size="15" fill="#a34700" text-anchor="middle" font-weight="700">Fabricant</text>
+<text x="702.0" y="151.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">si la IA és</text>
+<text x="702.0" y="169.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">al núvol</text>
+<polyline points="206,97 236,97 236,134 265,134" fill="none" stroke="#2e7d32" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f2e7d32)"/>
+<polyline points="206,193 236,193 236,158 265,158" fill="none" stroke="#b3261e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#fb3261e)"/>
+<polyline points="410,145 457,145" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="582,145 629,145" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="28" y="240" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="264" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Un llum encès avisa, però no és un permís. A un centre amb menors, ulleres amb càmera, no.</text>
+</svg>
