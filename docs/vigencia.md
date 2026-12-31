@@ -8,7 +8,7 @@
 | Versions mínimes i fallades | Cada mes i abans de cada laboratori | Avisos de seguretat del fabricant i [NVD](https://nvd.nist.gov/) |
 | Models recomanats | Cada trimestre | Pàgina del fabricant i biblioteca d'Ollama |
 | Preus, plans i ús de les dades | Cada trimestre | Web i condicions del proveïdor |
-| Veu, música, vídeo i imatge | Cada trimestre: és on hi ha més tancaments i plets | Web i condicions del fabricant, i fitxa del model |
+| Veu, música, vídeo i imatge | Cada mes, si es pot: en surten de nous cada setmana. Com a màxim, cada trimestre | Web i condicions del fabricant, i fitxa del model |
 | Eines validades pel Departament | Al gener de 2027 i després cada trimestre | [XTEC](https://projectes.xtec.cat/ia/) |
 | Normativa i orientacions | A l'inici de cada curs, i quan hi hagi canvis | EUR-Lex, DOGC i Departament |
 | Semàfor, verificació i mínim privilegi | Un cop l'any | Criteri de cada departament |

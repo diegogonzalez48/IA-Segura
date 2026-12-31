@@ -1,6 +1,6 @@
 # Models oficials i com verificar-los
 
-<p class="revisio" data-revisio="2026-12-24" data-dies="90">Última revisió: <strong>24/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-31" data-dies="90">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
     El primer model del curs és Granite 4.2 d'IBM: és petit, el fabricant en publica el fitxer GGUF i el repositori original porta signatura criptogràfica. Cap segell certifica que un model sigui segur: només diu **qui l'ha publicat**, com a Docker Hub.
@@ -11,11 +11,19 @@
 | --- | --- | --- | --- | --- |
 | 1 | Granite 4.2 (IBM) | [`granite4.2:3b`](https://ollama.com/library/granite4.2), 2,2 GB; `granite4.2:8b`, 5,3 GB | [`ibm-granite`](https://huggingface.co/ibm-granite/granite-4.2-3b) | Apache 2.0. [Porta un fitxer de signatura `model.sig`](https://www.university-365.com/post/granite-4-2-3b-ibm-s-small-reasoning-model-that-skips-the-family-s-agentic-training). Cal provar com respon en català. |
 | 2 | Gemma 4 (Google) | [`gemma4:e2b`](https://ollama.com/library/gemma4), des de 4,6 GB; `gemma4:12b`, des de 7,7 GB | `google` | Apache 2.0. Accepta imatges. No té signatura que hàgim trobat. |
-| 3 | Phi-4-mini (Microsoft) | [`phi4-mini`](https://ollama.com/library/phi4-mini), 2,5 GB | `microsoft` | Alternativa per a 8 GB. No té signatura que hàgim trobat. |
+| 3 | Ministral 3 (Mistral AI, **França**) | [`ministral-3:3b`](https://ollama.com/library/ministral-3); també 8B i 14B | `mistralai` | Apache 2.0, del desembre de 2025: continua sent el petit més nou de Mistral. Accepta imatges. No l'hem provat. |
 | 4 | Qwen3.5 (Alibaba) | [`qwen3.5:4b`](https://ollama.com/library/qwen3.5), des de 3,3 GB; `qwen3.5:9b`, des de 6,6 GB | `Qwen` | En local no envia dades al fabricant. No fer servir el seu servei web sense autorització. |
 | 5 | Salamandra 7B (BSC) | No és a la biblioteca oficial, que sàpiguem | [`BSC-LT`](https://huggingface.co/BSC-LT/salamandra-7b-instruct-2606) | Model públic amb català. La fitxa no enllaça cap GGUF oficial d'aquesta versió: la conversió l'ha de fer el docent. |
 
 Qui és cada fabricant i el seu web, a [Empreses i webs oficials](fabricants.md).
+
+**Són els últims?** Comprovat el 31/12/2026, entre els que caben en un PC d'aula:
+
+- **Granite 4.2** (agost de 2026), **Gemma 4** (2026) i **Qwen3.5** (2026) són l'última versió petita de cada família.
+- **Qwen4** ja existeix, però l'únic que es pot baixar és el [`35B-A3B`](https://www.promptquorum.com/local-llms/small-local-llm-models) (desembre de 2026), d'uns 37 GB. No n'hi ha cap de
+  petit. Per a una gràfica de 24 GB, [Qwen3.8 27B](https://daily.dev/blog/best-local-llm-models-run/).
+- **Salamandra 7B 2606** (juny de 2026) és [l'última](https://langtech-bsc.gitbook.io/aina-kit/models/models-de-text) de la seva família. La germana gran, ALIA-40b, sí que té GGUF oficial.
+- Hem tret **Phi-4-mini**, de Microsoft: és de principis de 2025 i no n'hem trobat cap successor petit.
 
 L'ordre valora la procedència, no la qualitat de les respostes. Aquesta la mesura el laboratori 1.
 
