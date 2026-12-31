@@ -49,6 +49,8 @@ En un PC d'aula sense gràfica no en funciona cap de les locals.
 
 ## Programes per dissenyar i laminar
 
+Fusion, Blender i Prusa ja es poden controlar des d'una IA: [què permeten i quins riscos tenen](maquinari.md#maquines-que-es-controlen-des-de-la-ia).
+
 | Programa | Qui el fa | Per a què |
 | --- | --- | --- |
 | [Tinkercad](https://www.tinkercad.com/) | Autodesk (Estats Units) | Començar, al navegador. Cal compte: mireu les condicions per a centres |

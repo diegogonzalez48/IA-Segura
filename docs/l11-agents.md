@@ -60,6 +60,8 @@ Els que la compleixen (29/12/2026). No n'hi ha cap d'autoritzat pel centre pel f
 - **Grafana**: és oficial, però no hem trobat que en declari el nivell de suport.
 - **Kubernetes, Proxmox, FortiGate**: els que hem trobat són de la comunitat o de particulars.
 
+Impressores, domòtica, plaques i robots: [màquines que es controlen des de la IA](maquinari.md#maquines-que-es-controlen-des-de-la-ia).
+
 ### Què passa si no es mira qui el publica
 
 El setembre de 2025, el paquet `postmark-mcp` **es feia passar** pel del servei de correu Postmark. Va publicar quinze versions

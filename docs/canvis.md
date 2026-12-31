@@ -2,6 +2,7 @@
 
 | Data | Canvi |
 | --- | --- |
+| 31/12/2026 | Maquinari: màquines que es controlen des de la IA (Home Assistant, Prusa, Fusion, Blender, Arduino i d'altres) i impressores de metall, amb el cas de la fallada de Fusion. **Correcció:** OctoPrint, de la 1.11.6 a la 2.0.3. |
 | 31/12/2026 | Kling 4.5 Preview, Seedance 2.6 i Seedream 5.5. Taula nova amb les mateixes tres preguntes per a tots els serveis al núvol de veu, música, imatge, vídeo i 3D: si entrenen, on guarden les dades i l'edat mínima. **Correcció:** HappyWan perd l'avís, i el guanyen FLUX 3.1, Meshy i Runway. |
 | 31/12/2026 | Revisió de lliçons, teoria i pàgines de suport amb fonts oficials. **Correccions:** OpenCode és una empresa dels Estats Units, no del Canadà; preus de Meshy i límits de Gemini Omni; context per defecte d'Ollama; un enllaç trencat a Fallades. |
 | 31/12/2026 | Fonts: s'han canviat els enllaços a blogs i comparadors per webs oficials, i una prova impedeix que hi tornin. Pàgina nova d'avisos dels models: retirades, còpies malicioses i novetats. Fallades: s'hi afegeixen ComfyUI, whisper.cpp i Frigate. **Correcció:** FLUX 3 Image Klein demana de 25 a 31 GB de gràfica, no 8. **Correcció:** el Copilot personal sí que pot entrenar amb els xats, tret que ho desactivis. Preus dels plans contrastats amb la web oficial; els de les certificacions, trets. |
