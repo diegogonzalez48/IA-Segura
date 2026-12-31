@@ -57,7 +57,7 @@ es llegeixen soles, amb exemples de cada dia. Unes 3 hores.
 
 | Part | Estat |
 | --- | --- |
-| Comparatives, models, fallades i normativa | Consultades el 24/12/2026, amb les fonts enllaçades. Algunes fonts són de tercers. |
+| Comparatives, models, fallades i normativa | Contrastades el 31/12/2026. Només s'enllacen [fonts acceptades](avisos.md#quines-fonts-acceptem) |
 | Lliçons L0–L12 | Desenvolupades. Encara no s'han fet servir a classe |
 | Laboratoris 1–5 | Els guions s'han provat amb models de debò. Les sessions, no: [detall](laboratoris.md#que-sha-provat-i-que-no) |
 | Comparativa multimèdia i laboratori 6 | Del 31/12/2026. De la comparativa no s'ha provat cap eina al núvol; el laboratori, amb Piper i Whisper de debò |

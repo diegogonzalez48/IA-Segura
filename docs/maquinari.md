@@ -28,13 +28,13 @@
 La llei europea hi ajuda. Amb el [Reglament de ciberresiliència](https://commission.europa.eu/news-and-media/news/safer-and-more-secure-digital-products-2026-09-11_en), des
 de l'11/9/2026 els fabricants han de notificar les vulnerabilitats explotades. Des de l'**11/12/2027**, els productes nous
 hauran de tenir un període de suport, que com a norma general serà de
-[cinc anys com a mínim](https://www.pinsentmasons.com/out-law/analysis/cyber-resilience-act-major-shift-eu-cybersecurity-compliance).
+[cinc anys com a mínim](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AL_202402847).
 
 ## Impressores 3D
 
 | Marca | Seu | API | Sense núvol | Seguretat |
 | --- | --- | --- | --- | --- |
-| **[Prusa](https://www.prusa3d.com/p/connect/connect-local/)** (CORE One, MK4S, XL) | **Txèquia** | [PrusaLink](https://github.com/prusa3d/Prusa-Link-Web): REST, amb especificació OpenAPI | Sí: Prusa Connect Local va al teu servidor, sense compte | Publica i arregla les fallades a les [notes de cada versió](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases). Poseu-hi la **[9.2.0](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases/tag/v9.2.0)** (17/12/2026) o posterior: corregeix més fallades de Wi-Fi i de certificats |
+| **[Prusa](https://www.prusa3d.com/p/connect/connect-local/)** (CORE One, MK4S, XL) | **Txèquia** | [PrusaLink](https://github.com/prusa3d/Prusa-Link-Web/blob/master/spec/openapi.yaml): REST, amb especificació OpenAPI | Sí: Prusa Connect Local va al teu servidor, sense compte | Publica i arregla les fallades a les [notes de cada versió](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases). Poseu-hi la **[9.2.0](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases/tag/v9.2.0)** (17/12/2026) o posterior: corregeix més fallades de Wi-Fi i de certificats |
 | **[UltiMaker Secure](https://ultimaker.com/3d-printers/s-series/ultimaker-secure/)** (S6 i S8) | **Països Baixos** | Cap en xarxa: només USB | Sí, no té ni Wi-Fi ni càmera | Pensada per a defensa. L'empresa té [ISO 27001](https://ultimaker.com/learn/ultimaker-achieves-iso-iec-27001-security-certification/) des de 2022 |
 | **[Formlabs](https://formlabs-dashboard-api-resources.s3.amazonaws.com/formlabs-local-api-latest.html)** (resina) | Estats Units | API local, a través del programa PreForm | En part: algunes peticions demanen compte | La resina demana guants, ventilació i residus a part |
 | **Bambu Lab** | **Xina** | MQTT, només en mode desenvolupador | Sí, en mode LAN | Per obrir l'API cal [activar el mode desenvolupador](https://wiki.bambulab.com/en/software/third-party-integration), que treu la verificació: si es fa, ha d'anar en una xarxa aïllada |
@@ -47,11 +47,11 @@ a Internet.
 
 ## Robots
 
-| Robot | Qui el fa | API | Preu orientatiu | Compte amb |
+| Robot | Qui el fa | API | Preu | Compte amb |
 | --- | --- | --- | --- | --- |
-| **[SO-101](https://github.com/TheRobotStudio/SO-ARM100)** (braç) | The Robot Studio i Hugging Face, obert | Python, amb LeRobot | 230 a 500 US$ | S'imprimeix i es munta. **Sense període de suport**: el manteniment és teu |
-| **[Reachy Mini](https://huggingface.co/blog/reachy-mini)** (sobretaula) | Pollen Robotics (**França**), de Hugging Face | Python | 399 a 499 US$ | Té càmera i micròfon: tot en local, i només amb persones que hi estiguin d'acord ([semàfor](semafor.md)) |
-| **Niryo Ned2** (braç) | Niryo (**França**) | Python i ROS | De 2.000 a més de 30.000, segons la font: demaneu pressupost | Pregunteu quina versió de ROS porta: ROS 1 ja no té suport |
+| **[SO-101](https://github.com/TheRobotStudio/SO-ARM100)** (braç) | The Robot Studio i Hugging Face, obert | Python, amb LeRobot | Segons les peces i el venedor | S'imprimeix i es munta. **Sense període de suport**: el manteniment és teu |
+| **[Reachy Mini](https://huggingface.co/blog/reachy-mini)** (sobretaula) | Pollen Robotics (**França**), de Hugging Face | Python | [399 o 499 US$](https://pollen-robotics.com/reachy-mini/), més impostos | Té càmera i micròfon: tot en local, i només amb persones que hi estiguin d'acord ([semàfor](semafor.md)) |
+| **Niryo Ned2** (braç) | Niryo (**França**) | Python i ROS | Demaneu pressupost al fabricant | Pregunteu quina versió de ROS porta: ROS 1 ja no té suport |
 | **[Universal Robots](https://www.universal-robots.com/articles/ur/safety/safety-paper-the-standard-we-set/)** (braç industrial) | Universal Robots (**Dinamarca**), de Teradyne | RTDE i ROS 2 | Industrial | Desenvolupament certificat IEC 62443-4-1. La certificació **del producte** encara és un objectiu per al 2027 |
 
 !!! danger "🔒 Descartat: Unitree (G1, H1, Go2, B2)"
@@ -79,14 +79,14 @@ però més a poc a poc.
 | --- | --- | --- |
 | Qwen4 35B-A3B | [De 21 a 25 GB en total](https://unsloth.ai/docs/models/qwen4), sumant RAM i gràfica, en 4 bits | 8 GB, amb 32 de RAM |
 | FLUX 3 Image Klein | [De 25 a 31 GB](https://huggingface.co/black-forest-labs/flux-3-image-klein), segons la versió | — |
-| FLUX.2 klein 4B | Uns 13 GB | — |
+| FLUX.2 klein 4B | [Uns 13 GB](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) | — |
 | Qwen-Image-2.1 | No ho hem trobat | — |
 | Stable Audio 3 | Cap (Small) o uns 6,5 GB (Medium) | — |
 | Wan 2.2 TI2V-5B | 24 GB | [8 GB](https://docs.comfy.org/tutorials/video/wan/wan2_2), segons ComfyUI |
 | LTX-2.5 | [32 GB](https://ltx.io/blog/hardware-for-ai-video-models) | **16 GB**, amb la [versió GGUF d'Unsloth](https://unsloth.ai/docs/models/ltx-2.5): vídeos de 5 segons. Ens ha funcionat en una RTX de 16 GB. |
-| TRELLIS.2 | 24 GB | — |
+| TRELLIS.2 | [24 GB](https://github.com/microsoft/TRELLIS.2) | — |
 | Stable Point Aware 3D | [10,5 GB](https://github.com/Stability-AI/stable-point-aware-3d), i menys en mode reduït | — |
-| SAM 3D Objects | 32 GB | No ho hem trobat |
+| SAM 3D Objects | [32 GB](https://github.com/facebookresearch/sam-3d-objects/blob/main/doc/setup.md) | No ho hem trobat |
 
 - **Només hem provat dos models:** Qwen4, en un Dell del departament, i LTX-2.5, en una RTX de 16 GB. No n'hem mesurat la velocitat. La resta surt de les fonts enllaçades.
 - Un guió vol dir que **no n'hem trobat cap font de confiança**. A Internet hi ha guies que prometen molt menys: no les enllacem.

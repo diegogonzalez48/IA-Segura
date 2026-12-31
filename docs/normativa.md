@@ -14,7 +14,7 @@
 | [AEPD, ulleres amb càmera](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-informa-sobre-las-gafas-inteligentes-con-camara-resoluciones), 29/12/2026 | El permís de qui les porta no val per a qui hi surt, i un llum encès no és consentiment. Al curs, no se'n fan servir: [realitat augmentada](realitat.md). |
 | RGPD i LOPDGDD | Base legal, contracte d'encarregat del tractament i minimització. |
 
-El [marc educatiu](marc-educatiu.md) relaciona cada orientació del Departament amb el curs, amb codi i pàgina. Les dates del Reglament d'IA surten d'una guia de tercers: cal comprovar-les a EUR-Lex.
+El [marc educatiu](marc-educatiu.md) relaciona cada orientació del Departament amb el curs, amb codi i pàgina. Les dates del Reglament d'IA s'han contrastat el 31/12/2026 amb EUR-Lex i la Comissió Europea.
 
 ## Nivells d'ús a les activitats
 

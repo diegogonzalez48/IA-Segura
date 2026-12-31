@@ -39,7 +39,7 @@ Moltes «ulleres amb IA» **no són realitat augmentada**: porten càmera, micr�
 | --- | --- | --- | --- | --- |
 | **El mòbil o la tauleta que ja tens** | Google o Apple | Depèn del model | Sí | El millor punt de partida |
 | **[Meta Quest 3S i 3](https://www.meta.com/es-es/help/policies/1268845083754899/)** | Meta (Estats Units) | **3S: 15/10/2029. 3: 10/10/2028**, com a mínim | Sí | Demana un compte de Meta. Des del febrer de 2026, Meta [ja no ven la versió per a empreses](https://www.meta.com/blog/an-update-on-meta-for-work/) ni la gestió centralitzada |
-| **[Samsung Galaxy XR](https://news.samsung.com/uk/galaxy-xr-is-available-to-buy-now-in-the-uk)** | Samsung (Corea del Sud), amb Android XR | Samsung promet suport, però no n'hem trobat la data | No ho hem pogut confirmar. Al Regne Unit, des del juliol de 2026 | 1.800 US$. És el que té millor gestió per a empreses |
+| **[Samsung Galaxy XR](https://news.samsung.com/uk/galaxy-xr-is-available-to-buy-now-in-the-uk)** | Samsung (Corea del Sud), amb Android XR | Samsung promet suport, però no n'hem trobat la data | No ho hem pogut confirmar. Al Regne Unit, des del juliol de 2026 | Admet Android Enterprise, la gestió d'aparells per a empreses |
 | **[XREAL Aura](https://blog.google/products-and-platforms/platforms/android/xreal-aura/)** | XREAL (**Xina**), amb Android XR | No ho hem trobat | No: només als Estats Units, el Canadà, el Japó i Corea | Ulleres transparents, amb cable a un mòdul |
 | **HoloLens 2** | Microsoft (Estats Units) | [31/12/2027](https://learn.microsoft.com/en-us/hololens/hololens-release-notes) | Ja no es fabrica | Només si ja en teniu. **No en compreu de segona mà** |
 

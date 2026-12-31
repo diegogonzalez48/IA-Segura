@@ -69,6 +69,8 @@ Una prova automàtica atura la publicació si algú enllaça un domini que no é
 [llista de dominis revisats](https://github.com/diegogonzalez48/IA-Segura/blob/main/proves/fonts.txt). Que un domini hi sigui vol dir que
 l'hem mirat, no que tot el que diu sigui cert.
 
+**La regla:** si una dada només surt en una web no oficial, no hi va. S'escriu «no ho hem trobat» o es treu.
+
 ## Prova-ho (20 minuts)
 
 1. Trieu un model del curs i busqueu-ne la pàgina oficial, **sense fer servir els nostres enllaços**.

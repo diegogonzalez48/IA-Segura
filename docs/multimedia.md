@@ -132,13 +132,13 @@ de les més noves i val la pena saber que existeixen.
 
 | Eina | Motiu |
 | --- | --- |
-| **Sora** (OpenAI) | Tancada: l'aplicació, el 26/4/2026, i l'API, el 24/9/2026. Si un web n'ofereix, desconfia'n |
-| **Veo 3.1** (Google) | Google el substitueix per Gemini Omni i el retira de les seves eines |
-| **Suno** | Universal i Sony la tenen demandada, i un tribunal de Múnic va donar la raó en gran part a GEMA el 31/7/2026 (sentència no ferma) |
-| **Udio** | No deixa baixar el que crees, i Sony la té demandada |
-| **Midjourney** | Diversos estudis de cinema la van demandar per drets d'autor |
+| **Sora** (OpenAI) | [Tancada](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation): l'aplicació, el 26/4/2026, i l'API, el 24/9/2026. Si un web n'ofereix, desconfia'n |
+| **Veo 3.1** (Google) | Google [el va apagar](https://ai.google.dev/gemini-api/docs/video) a l'API de Gemini el 22/10/2026 i recomana Gemini Omni |
+| **Suno** | Un tribunal de Múnic va [donar la raó a GEMA](https://www.gema.de/de/w/suno-entscheidung-2026), l'entitat d'autors alemanya, el 31/7/2026: s'havia entrenat amb cançons sense llicència |
+| **Udio** | No n'hem pogut comprovar les condicions en cap font oficial |
+| **Midjourney** | [Disney, Universal i Warner](https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/) la van demandar per drets d'autor |
 | **HappyWan i Qwen-Image 3.5** (Alibaba), **Kling, Seedance, Seedream i MiniMax**, al núvol | Són dels més nous i d'empreses xineses conegudes, però no hem trobat cap avaluació per a centres. Mateix criteri que amb DeepSeek |
-| **HunyuanVideo 1.5** i **MiniMax H3**, en local | La llicència **exclou la Unió Europea**. Que es pugui baixar no vol dir que es pugui fer servir |
+| **HunyuanVideo 1.5** i **MiniMax H3**, en local | La llicència ([Hunyuan](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE), [MiniMax](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE)) **exclou la Unió Europea**. Que es pugui baixar no vol dir que es pugui fer servir |
 | **Kokoro** i **ACE-Step** | Bons i amb llicència permissiva. No els hem inclòs perquè els fan un autor particular i un equip petit, i no hem trobat qui en garanteix el manteniment |
 | Webs que «ho tenen tot» | Revenen models d'altres. No saps qui rep el que hi puges |
 
@@ -150,7 +150,7 @@ de les més noves i val la pena saber que existeixen.
 | Imatge | Gràfica de 16 GB, amb FLUX.2 klein 4B. FLUX 3 Image Klein en demana de 25 a 31 |
 | Vídeo | Des de 8 GB amb molta RAM i paciència. Còmode, a partir de 24 |
 
-El detall per model, amb el que demana el fabricant i el que diuen que funciona, a
+El detall per model, amb el que demana el fabricant, a
 [Maquinari](maquinari.md#quanta-memoria-cal-de-debo).
 
 Els models es baixen del compte oficial, en `safetensors`, com a la [L5](l05-models.md). Molts tutorials fan instal·lar
@@ -174,8 +174,8 @@ extensions de desconeguts: s'executen amb els teus permisos, com qualsevol progr
     és IA, mai per garantir que no ho és. Per a una petició sospitosa, el [segon canal](l12-ofensiva.md#el-segon-canal).
 
 **La norma.** Des del 2/8/2026, qui publica una falsificació versemblant ha de dir que és artificial, i els proveïdors han de
-marcar el que generen. Els sistemes que ja eren al mercat [tenien fins al 2/12/2026](https://www.faegredrinker.com/en/insights/publications/2026/7/eu-ai-act-commission-confirms-transparency-code-of-practice-as-adequate-and-publishes-final-version-of-its-guidelines-on-transparency-obligations)
-per posar la marca. Hi ha [icones europees](https://www.paulweiss.com/insights/client-memos/eu-finalises-transparency-rules-for-ai-generated-content)
+marcar el que generen. Els sistemes que ja eren al mercat [tenien quatre mesos més](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AL_202601744), fins al 2/12/2026,
+per posar la marca. Hi ha [icones europees](https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content)
 per a l'etiqueta. Més, a [Normativa](normativa.md).
 
 ## Abans de publicar

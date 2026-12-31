@@ -33,7 +33,6 @@ commission.europa.eu
 comptia.org
 confilegal.com
 copilot.com
-copilot.microsoft.com
 creativecommons.org
 cve.org
 data.gouv.fr
@@ -53,12 +52,13 @@ embracethered.com
 epoch.ai
 eur-lex.europa.eu
 f5.com
-faegredrinker.com
 formlabs-dashboard-api-resources.s3.amazonaws.com
 freecad.org
 gandalf.lakera.ai
 garak.ai
 garanteprivacy.it
+gema.de
+gemini.google
 gemini.google.com
 genai.owasp.org
 ggml.ai
@@ -75,13 +75,13 @@ incibe.es
 inspect.aisi.org.uk
 ioc.xtec.cat
 isaca.org
+isc2.org
 island.io
 jan.ai
 kaggle.com
 khronos.org
 lamoncloa.gob.es
 langtech-bsc.gitbook.io
-learn.microsoft.com
 lmstudio.ai
 ltx.io
 m365.cloud.microsoft
@@ -89,6 +89,7 @@ menlo.ai
 meshy.ai
 meta.com
 microsoft.ai
+microsoft.com
 microsoft.github.io
 mistral.ai
 mlcommons.org
@@ -107,9 +108,8 @@ opencode.ai
 openhomefoundation.org
 openscad.org
 openwebui.com
-paulweiss.com
 pillar.security
-pinsentmasons.com
+pollen-robotics.com
 portswigger.net
 projectes.xtec.cat
 promptfoo.dev

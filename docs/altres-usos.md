@@ -44,7 +44,7 @@ Una factura o un DNI escanejats són **vermells** al [semàfor](semafor.md). I u
 
 La **NPU** és un xip per a feines d'IA petites i constants, amb poc consum: subtítols, desenfocar el fons, millorar l'àudio.
 
-- **Per als laboratoris, no.** [Ollama no la fa servir](https://docs.ollama.com/gpu): treballa amb el processador o la gràfica.
+- **Per als laboratoris, no.** A la [llista de maquinari d'Ollama](https://docs.ollama.com/gpu) només hi ha gràfiques, cap NPU.
 - Els «TOPS» de la publicitat **no diuen** si un xat anirà de pressa. Compten més la RAM i la gràfica: [quanta memòria cal](maquinari.md#quanta-memoria-cal-de-debo).
 - Sí que serveix amb programes fets per a ella, com Foundry Local (Microsoft) o Lemonade (AMD), i amb models petits.
 - Si un portàtil en porta, perfecte. Pagar més només per això, no.
@@ -55,4 +55,4 @@ La **NPU** és un xip per a feines d'IA petites i constants, amb poc consum: sub
     Perquè només tradueix: no resumeix ni respon. I en local, el document no surt de l'equip.
 
 ??? question "Un portàtil anuncia 80 TOPS. Anirà bé amb Ollama?"
-    No se sap: Ollama no fa servir la NPU. Mireu quanta RAM i quina gràfica té.
+    No se sap: la NPU no surt al maquinari compatible d'Ollama. Mireu quanta RAM i quina gràfica té.
