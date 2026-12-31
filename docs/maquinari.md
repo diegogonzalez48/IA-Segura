@@ -66,6 +66,7 @@ a Internet.
 | --- | --- | --- | --- |
 | **[Raspberry Pi 5](https://endoflife.date/raspberry-pi)** | Gener de 2036, com a mínim | Piper, Whisper `base` i models de text petits, a poc a poc | Imatge, vídeo i 3D |
 | **[Jetson Orin Nano](https://physicalfleet.io/jetson/compare/orin-nano-vs-raspberry-pi-5)**, 8 GB (NVIDIA) | Gener de 2032, el **mòdul**. El kit no té data | Visió en temps real, veu i models petits | FLUX.2 klein amb comoditat, i TRELLIS.2 |
+| **PC amb 32 GB de RAM i gràfica de 8 GB** | Depèn del fabricant | [Qwen4 35B-A3B](models.md#qwen4-35b-a3b-en-un-pc-de-32-gb-amb-8-gb-de-grafica), Stable Audio 3, Whisper i FLUX 3 Klein en INT8, molt just | Vídeo i TRELLIS.2 |
 | **PC amb gràfica de 16 GB** | Depèn del fabricant | FLUX 3 Klein en INT8, FLUX.2 klein, Qwen-Image-2.1, LTX-2.3, Stable Audio 3 i Stable Point Aware 3D | TRELLIS.2 i Wan 2.2 (24 GB), LTX-2.5 i SAM 3D (32 GB) |
 | **PC amb gràfica de 24 GB** | Depèn del fabricant | L'anterior, més TRELLIS.2 i Wan 2.2 | LTX-2.5 i SAM 3D Objects |
 | **PC amb gràfica de 32 GB** | Depèn del fabricant | Tot el que hi ha a les comparatives en local | — |

@@ -20,12 +20,30 @@ Qui és cada fabricant i el seu web, a [Empreses i webs oficials](fabricants.md)
 **Són els últims?** Comprovat el 31/12/2026, entre els que caben en un PC d'aula:
 
 - **Granite 4.2** (agost de 2026), **Gemma 4** (2026) i **Qwen3.5** (2026) són l'última versió petita de cada família.
-- **Qwen4** ja existeix, però l'únic que es pot baixar és el [`35B-A3B`](https://www.promptquorum.com/local-llms/small-local-llm-models) (desembre de 2026), d'uns 37 GB. No n'hi ha cap de
-  petit. Per a una gràfica de 24 GB, [Qwen3.8 27B](https://daily.dev/blog/best-local-llm-models-run/).
+- **Qwen4** (desembre de 2026) només té una mida per baixar, 35B-A3B, però **hi cap en un PC amb 32 GB de RAM i 8 GB de gràfica**: vegeu a sota.
 - **Salamandra 7B 2606** (juny de 2026) és [l'última](https://langtech-bsc.gitbook.io/aina-kit/models/models-de-text) de la seva família. La germana gran, ALIA-40b, sí que té GGUF oficial.
 - Hem tret **Phi-4-mini**, de Microsoft: és de principis de 2025 i no n'hem trobat cap successor petit.
 
 L'ordre valora la procedència, no la qualitat de les respostes. Aquesta la mesura el laboratori 1.
+
+### Qwen4 35B-A3B en un PC de 32 GB amb 8 GB de gràfica
+
+És un model gran, però per a cada paraula només en treballen uns 3.000 milions de paràmetres. La resta pot esperar a la RAM, i
+una taula d'11,5 GB, al disc.
+
+| | |
+| --- | --- |
+| **Equip** | [32 GB de RAM o més i 8 GB de gràfica](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training), segons Unsloth, i un disc SSD |
+| **Fitxer** | `UD-Q4_K_XL`, uns 36 GB: 24,7 que van a la RAM i a la gràfica, i 11,5 que es llegeixen del disc |
+| **Velocitat** | [De 21 a 25 testimonis per segon](https://ollama.com/jetelain/Qwen4-35B-A3B) en un portàtil amb 8 GB, segons un usuari. Un docent del curs diu que li va bé |
+| **Si va just** | Una versió de 3 bits, que demana [uns 18 GB](https://unsloth.ai/docs/models/qwen4) entre RAM i gràfica |
+| **Llicència** | Apache 2.0 |
+| **Amb què** | Unsloth Desktop, que ho reparteix sol, o llama.cpp. Guia: [unsloth.ai](https://unsloth.ai/docs/models/qwen4) |
+
+- És per a **una persona**: l'equip queda gairebé ple. Per a un servidor de grup o per als laboratoris, Granite 4.2 o Qwen3.5.
+- El GGUF és d'[`unsloth`](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF), empresa coneguda, però **no del fabricant**. Comproveu que l'adreça comenci exactament així.
+- Hi ha còpies *abliterated* que, a més, demanen un llama.cpp «modificat». No: és un programa d'un desconegut.
+- Abans, poseu al dia Unsloth i llama.cpp: tots dos han tingut [fallades greus](fallades.md) en obrir models.
 
 ## On és el «checked» a cada catàleg
 
