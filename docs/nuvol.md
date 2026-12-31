@@ -17,7 +17,7 @@
 
 Empresa, país i dominis de cada eina, i com reconèixer-ne les còpies falses, a [Empreses i webs oficials](fabricants.md).
 
-Preus dels Estats Units, sense impostos, consultats el desembre de 2026. Fonts: [preus](https://aiplancomparison.com/compare/), [ús de les dades](https://aipolicylog.com/), [Google for Education](https://services.google.com/fh/files/misc/quickstart_guide_gemini_notebook_edu_admins.pdf) i [Copilot Student](https://felloai.com/how-to-get-microsoft-and-github-copilot-pro-free/). Les de preus, dades i Copilot són de tercers: confirmeu-les al web del proveïdor abans de decidir res.
+Preus dels Estats Units, sense impostos, consultats el desembre de 2026. Els preus i l'ús de les dades els vam recollir de comparadors de tercers, que no enllacem: **confirmeu-los al web oficial** abans de decidir res: [ChatGPT](https://openai.com/chatgpt/pricing/), [Claude](https://claude.com/pricing), [Mistral](https://mistral.ai/pricing), [GitHub Copilot](https://github.com/features/copilot/plans) i [Google for Education](https://services.google.com/fh/files/misc/quickstart_guide_gemini_notebook_edu_admins.pdf).
 
 L'estat de validació i les avaluacions d'impacte surten de la [pàgina d'eines d'XTEC](https://projectes.xtec.cat/ia/competencia-digital-docent-intelligencia-artificial/d1-comprensio-us-segur-ia/d1-etapa-basica/1-a-3-2-utilitza-eines-dia-segures-validades-per-la-institucio-educativa-de-referencia/), consultada en una còpia del 18/12/2026. Torneu-la a mirar a partir del gener de 2027.
 

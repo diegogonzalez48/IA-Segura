@@ -38,15 +38,15 @@ Moltes «ulleres amb IA» **no són realitat augmentada**: porten càmera, micr�
 | Aparell | Qui el fa | Actualitzacions de seguretat fins al | Es ven a Espanya? | Compte amb |
 | --- | --- | --- | --- | --- |
 | **El mòbil o la tauleta que ja tens** | Google o Apple | Depèn del model | Sí | El millor punt de partida |
-| **[Meta Quest 3S i 3](https://vr.org/best-budget-vr-headset)** | Meta (Estats Units) | **3S: 15/10/2029. 3: 10/10/2028**, com a mínim | Sí | Demana un compte de Meta. Des del febrer de 2026, Meta [ja no ven la versió per a empreses](https://www.meta.com/blog/an-update-on-meta-for-work/) ni la gestió centralitzada |
-| **[Samsung Galaxy XR](https://bestinxr.com/post/samsung-galaxy-xr)** | Samsung (Corea del Sud), amb Android XR | Fins a cinc anys des de l'octubre de 2025 | [No, el 2/12/2026](https://www.owl3d.com/es/guides/galaxy-xr) | 1.800 US$. És el que té millor gestió per a empreses |
-| **[XREAL Aura](https://en.hwlibre.com/xreal-aura-gafas-android-xr-con-procesamiento-externo/)** | XREAL (**Xina**), amb Android XR | No ho hem trobat | No: Europa, durant el 2027 | Ulleres transparents, amb cable a un mòdul |
-| **HoloLens 2** | Microsoft (Estats Units) | [31/12/2027](https://bestinxr.com/post/microsoft-hololens) | Ja no es fabrica | Només si ja en teniu. **No en compreu de segona mà** |
+| **[Meta Quest 3S i 3](https://www.meta.com/es-es/help/policies/1268845083754899/)** | Meta (Estats Units) | **3S: 15/10/2029. 3: 10/10/2028**, com a mínim | Sí | Demana un compte de Meta. Des del febrer de 2026, Meta [ja no ven la versió per a empreses](https://www.meta.com/blog/an-update-on-meta-for-work/) ni la gestió centralitzada |
+| **[Samsung Galaxy XR](https://news.samsung.com/uk/galaxy-xr-is-available-to-buy-now-in-the-uk)** | Samsung (Corea del Sud), amb Android XR | Samsung promet suport, però no n'hem trobat la data | No ho hem pogut confirmar. Al Regne Unit, des del juliol de 2026 | 1.800 US$. És el que té millor gestió per a empreses |
+| **[XREAL Aura](https://blog.google/products-and-platforms/platforms/android/xreal-aura/)** | XREAL (**Xina**), amb Android XR | No ho hem trobat | No: només als Estats Units, el Canadà, el Japó i Corea | Ulleres transparents, amb cable a un mòdul |
+| **HoloLens 2** | Microsoft (Estats Units) | [31/12/2027](https://learn.microsoft.com/en-us/hololens/hololens-release-notes) | Ja no es fabrica | Només si ja en teniu. **No en compreu de segona mà** |
 
 **Si se n'ha de comprar un:** Quest 3S, perquè és el que té una data de suport publicada més llunyana. Per a un grup, abans de res
 aclariu amb quin compte s'entra i qui en respon.
 
-El que ve: Meta VR Glasses, per a la [primavera de 2027](https://vr.org/meta-vr-glasses). No espereu un producte anunciat per fer un projecte.
+No espereu un producte anunciat per fer un projecte.
 
 ## Programes
 
@@ -66,8 +66,8 @@ El que ve: Meta VR Glasses, per a la [primavera de 2027](https://vr.org/meta-vr-
   <figcaption>El consentiment de qui les porta no val per als altres.</figcaption>
 </figure>
 
-L'[AEPD](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-informa-sobre-las-gafas-inteligentes-con-camara-resoluciones) ho va explicar el **29/12/2026**, segons
-[la premsa que ho recull](https://ppc.land/spains-watchdog-cant-ban-metas-glasses-the-wearer-is-another-matter/):
+L'[AEPD](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-informa-sobre-las-gafas-inteligentes-con-camara-resoluciones) ho va explicar el **29/12/2026**. També ho
+recull [Confilegal](https://confilegal.com/20261230-las-gafas-inteligentes-a-examen-legal-de-la-prohibicion-en-zaragoza-a-las-advertencias-de-la-aepd/):
 
 - El teu permís val per a **les teves dades**, no per a les de la gent que graves.
 - Que hi hagi un llum encès **no és** tenir permís. Cal avisar abans.

@@ -28,8 +28,10 @@ Al costat de cada model hi ha la **data de sortida**. Quan l'últim té un probl
 | --- | --- | --- | --- |
 | **LTX** | LTX-2.5 (agost de 2026) | Sí, en una gràfica de **16 GB** amb la [versió GGUF d'Unsloth](https://unsloth.ai/docs/models/ltx-2.5): vídeos de 5 segons. El fabricant en demana 32 | Wan 2.2 5B, des de 8 GB |
 | **Qwen-Image** | 3.5, sortida el **30/12/2026**, només al núvol. Per baixar, la 2.1 (setembre de 2026) | La 2.1 és **només per a recerca i ús no comercial** | Qwen-Image-2512, Apache 2.0 |
-| **FLUX** | 3.1 (desembre de 2026), només al núvol. Per baixar, FLUX 3 Image Klein (octubre de 2026) | Ús comercial només per a qui ingressa menys de 5 milions de dòlars l'any | FLUX.2 klein 4B, Apache 2.0 |
+| **FLUX** | 3.1 (desembre de 2026), només al núvol. Per baixar, FLUX 3 Image Klein (octubre de 2026) | Demana de 25 a 31 GB de gràfica, i l'ús comercial és només per a qui ingressa menys de 5 milions de dòlars l'any | FLUX.2 klein 4B, Apache 2.0 |
 | **Wan** | HappyWan (desembre de 2026) | **Des de la 2.5, Alibaba ja no deixa baixar els models** | Wan 2.2, l'últim que es pot baixar |
+
+Fins quan dura cada model i quins avisos té: [Avisos dels models](avisos.md).
 
 Un model de fa un any pot ser la tria correcta. El que no s'hi val és triar-lo **sense saber** que n'hi ha un de més nou.
 
@@ -39,7 +41,7 @@ Un model de fa un any pot ser la tria correcta. El que no s'hi val és triar-lo 
 | --- | --- | --- |
 | Passar veu a text | Whisper ([lab 6](labs/lab6-veu.md)) | Voxtral Transcribe 3.1, europeu i **amb català** |
 | Llegir un text en català | Piper o Matxa | Voxtral TTS 3, europeu i amb veu catalana |
-| Fer una imatge | FLUX 3 Image Klein, amb gràfica de 8 GB | Adobe Firefly, si preocupen els drets |
+| Fer una imatge | FLUX.2 klein 4B, amb uns 13 GB de gràfica | Adobe Firefly, si preocupen els drets |
 | Fer música de fons | Stable Audio 3 | Stable Audio o Adobe Firefly |
 | Fer un vídeo curt | Wan 2.2 5B, amb gràfica de 8 GB, o LTX-2.5 (GGUF d'Unsloth), amb una de 16 GB | Gemini Omni o Adobe Firefly |
 
@@ -62,8 +64,8 @@ Un model de fa un any pot ser la tria correcta. El que no s'hi val és triar-lo 
 | --- | --- | --- | --- | --- |
 | [Matxa v2](https://huggingface.co/BSC-LT/matxa-tts-v2-ca-multiaccent-graphemes) | BSC (Barcelona, públic) | Local | Només **ús no comercial** i recerca | Veus en **català** amb diversos accents. Per a ús comercial cal llicència dels locutors |
 | [Piper](https://github.com/OHF-Voice/piper1-gpl) | Open Home Foundation (**Suïssa**), sense ànim de lucre | Local, sense gràfica | Programa GPL-3.0; cada veu té la seva llicència | La veu catalana del lab 6 és CC BY-SA 3.0: s'ha de citar |
-| [Magpie Multilingual](https://www.thundercompute.com/blog/best-open-source-text-to-speech-models) (juliol de 2026) | NVIDIA (Estats Units) | Local | Llicència pròpia, permet ús comercial | **No clona veus**: només en porta de fixes. 12 llengües: comproveu el català |
-| [Gemini 3.8 Flash TTS](https://ai.google.dev/gemini-api/docs/speech-generation) (2026) | Google (Estats Units) | Núvol | Per ús | Surt [entre els primers](https://intelligence.ai/leaderboard/audio/tts) als rànquings |
+| [Magpie Multilingual](https://huggingface.co/nvidia/magpie_tts_multilingual_357m) (juliol de 2026) | NVIDIA (Estats Units) | Local | Llicència pròpia, permet ús comercial | **No clona veus**: només en porta de fixes. 12 llengües, **sense català** |
+| [Gemini 3.8 Flash TTS](https://ai.google.dev/gemini-api/docs/speech-generation) (2026) | Google (Estats Units) | Núvol | Per ús | Google retira sovint les versions anteriors: vegeu els [avisos](avisos.md) |
 | [Eleven v4](https://elevenlabs.io/) (2026) | ElevenLabs (Estats Units) | Núvol | Pla gratuït, només no comercial | **Prohibit a menors de 18 anys.** Fa servir el contingut per millorar els models si no ho desactives ([condicions per a Europa](https://elevenlabs.io/es/terms-of-use-eu)) |
 | [Voxtral TTS 3](https://mistral.ai/news/voxtral-3/) (octubre de 2026) | Mistral AI (**França**) | Núvol | Per ús | Porta una **veu en català** ja feta. També clona veus: no ho feu servir. Versió preliminar pública |
 
@@ -80,7 +82,7 @@ Un model de fa un any pot ser la tria correcta. El que no s'hi val és triar-lo 
 | [Eleven Music v2.5](https://elevenlabs.io/blog/music-v2-5-model) (setembre de 2026) | ElevenLabs (Estats Units) | Núvol | Acords amb Merlin, Kobalt i, des del setembre de 2026, Universal | Només majors de 18 anys. Pla gratuït, no comercial |
 | [Lyria 3.5](https://deepmind.google/models/lyria/) (setembre de 2026) | Google (Estats Units) | Núvol | Diu que fa servir material que té dret a utilitzar | Marca d'aigua SynthID a cada pista feta amb Gemini |
 
-Ni Google, ni ElevenLabs ni Stability AI [publiquen la llista](https://themusic.tech/news/ethical-ai-music-2026-what-companies-disclose)
+No hem trobat que Google, ElevenLabs o Stability AI publiquin la llista
 completa de les dades d'entrenament. «Diu que» vol dir això: és la seva paraula.
 
 ## Imatge
@@ -95,12 +97,12 @@ si la imatge és correcta ni legal.
 | [Nano Banana 3](https://gemini.google.com/) (desembre de 2026) | Google (Estats Units) | Núvol | 33,60 | 1214 | Marca d'aigua SynthID |
 | [MAI-Image-2.7](https://microsoft.ai/) (novembre de 2026) | Microsoft (Estats Units) | Núvol | 34,82 | 1206 | Comproveu en quins productes i països hi és |
 | [FLUX 3.1 Image](https://bfl.ai/) (desembre de 2026) | Black Forest Labs (**Alemanya**) | Núvol | 15 a 30 | 1183 a 1185 | Proveïdor europeu |
-| [Qwen-Image-3.5](https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/) (**30/12/2026**) | Alibaba (**Xina**) | Núvol | 12,00 | 1190 | L'últim Qwen. Edita una imatge moltes vegades sense espatllar-la. ⚠ Només per comparar: vegeu [per què](#per-que-no-hi-surten) |
+| [Qwen-Image-3.5](https://qwen.ai/) (**30/12/2026**) | Alibaba (**Xina**) | Núvol | 12,00 | 1190 | L'últim Qwen. Edita una imatge moltes vegades sense espatllar-la. ⚠ Només per comparar: vegeu [per què](#per-que-no-hi-surten) |
 | [Firefly Image 5](https://www.adobe.com/products/firefly.html) (març de 2026) | Adobe (Estats Units) | Núvol | Pla gratuït limitat i subscripció | Fora dels 25 primers | Entrenat amb dades amb llicència; credencials C2PA |
-| [FLUX 3 Image Klein](https://huggingface.co/black-forest-labs/flux-3-image-klein) (octubre de 2026) | Black Forest Labs (**Alemanya**) | **Local** | Gratuït, amb llicència pròpia | Fora dels 25 primers | El fabricant diu que la versió INT8 [va amb 8 GB](https://vdf.ai/blog/flux-3-image-klein-local/). Cal acceptar la llicència amb un compte |
-| [Qwen-Image-2.1](https://efsora.com/insights/qwen-image-2-1-alibaba-gave-back-the-weights-and-kept-the-business-rights) (setembre de 2026) | Alibaba (**Xina**) | **Local** | Gratuït, **només recerca i ús no comercial** | 1040 a l'octubre: llavors, el primer dels oberts | Va bé per escriure text dins de la imatge. No per a feines d'empresa. Memòria: [taula](maquinari.md#quanta-memoria-cal-de-debo) |
+| [FLUX 3 Image Klein](https://huggingface.co/black-forest-labs/flux-3-image-klein) (octubre de 2026) | Black Forest Labs (**Alemanya**) | **Local** | Gratuït, amb llicència pròpia | Fora dels 25 primers | Segons la fitxa, demana **de 25 a 31 GB** de gràfica. Cal acceptar la llicència amb un compte |
+| [Qwen-Image-2.1](https://github.com/QwenLM/Qwen-Image-2.1) (setembre de 2026) | Alibaba (**Xina**) | **Local** | Gratuït, **només recerca i ús no comercial** | 1040 a l'octubre: llavors, el primer dels oberts | Va bé per escriure text dins de la imatge. No per a feines d'empresa. Memòria: [taula](maquinari.md#quanta-memoria-cal-de-debo) |
 | [FLUX.2 klein 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) (gener de 2026) | Black Forest Labs (**Alemanya**) | **Local** | Gratuït, Apache 2.0 | Fora dels 25 primers | Anterior, però amb llicència lliure. Uns 13 GB |
-| [Z-Image Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) (2025) | Alibaba (**Xina**) | **Local** | Gratuït, [Apache 2.0](https://www.thundercompute.com/blog/best-open-source-image-generation-models) | Fora dels 25 primers | Anterior, amb llicència lliure. Uns 16 GB. En local no envia dades al fabricant |
+| [Z-Image Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) (2025) | Alibaba (**Xina**) | **Local** | Gratuït, Apache 2.0 | Fora dels 25 primers | Anterior, amb llicència lliure. Uns 16 GB. En local no envia dades al fabricant |
 
 ## Vídeo
 
@@ -109,15 +111,14 @@ si la imatge és correcta ni legal.
 | Model | Qui el fa | On s'executa | Preu | Què fa | Compte amb |
 | --- | --- | --- | --- | --- | --- |
 | [Gemini Omni 1.2 Flash](https://support.google.com/gemini/answer/16126339) (novembre de 2026) | Google (Estats Units) | Núvol | 0,07 US$ el segon a 720p per API; a l'aplicació, cal pla de pagament | De 3 a 15 s, amb so | **No disponible per a menors de 18 anys.** A Europa no deixa editar vídeos pujats |
-| [HappyWan](https://startupfortune.com/alibabas-happywan-makes-45-second-ai-videos-in-one-pass-but-keeps-its-weights-closed/) (desembre de 2026) | Alibaba (**Xina**) | Núvol | Des de 0,05 US$ el segon | Fins a 45 s, amb so | L'últim Wan. ⚠ Només per comparar: vegeu [per què](#per-que-no-hi-surten) |
+| [HappyWan](https://www.alibabacloud.com/help/en/model-studio/happywan) (desembre de 2026) | Alibaba (**Xina**) | Núvol | Des de 0,05 US$ el segon | Fins a 45 s, amb so | L'últim Wan. ⚠ Només per comparar: vegeu [per què](#per-que-no-hi-surten) |
 | [Firefly Video](https://www.adobe.com/products/firefly.html) (2025) | Adobe (Estats Units) | Núvol | Pla gratuït limitat i subscripció | Clips curts | La garantia de drets és només per als models d'Adobe |
 | [Runway Gen-4.5](https://runway.com/pricing) (desembre de 2025) | Runway (Estats Units) | Núvol | 125 crèdits una sola vegada; des de 15 US$ al mes | Clips i eines d'edició | Al mateix web hi ha models d'altres empreses: mireu quin trieu |
 | [LTX-2.5](https://ltx.io/model/open-source) (agost de 2026) | Lightricks (**Israel**) | **Local** i núvol | Gratuït per a entitats amb menys de 10 milions de dòlars d'ingressos l'any | Vídeo **amb so**, fins a 4K | L'opció oberta més nova que es pot fer servir a Europa. El fabricant demana una NVIDIA de 32 GB, però la [versió GGUF d'Unsloth](https://unsloth.ai/docs/models/ltx-2.5) va amb **16 GB**, en vídeos de fins a 5 segons. Més detall: [mireu la taula](maquinari.md#quanta-memoria-cal-de-debo) |
-| [Wan 2.2 TI2V-5B](https://github.com/Wan-Video/Wan2.2) (2025) | Alibaba (**Xina**) | **Local** | Gratuït, Apache 2.0 | 720p a 24 imatges per segon, sense so | L'últim Wan [que es pot baixar](https://framesurfer.com/blogs/wan-ai-video-generator). El fabricant demana 24 GB, però amb ComfyUI [hi ha prou amb 8](https://docs.comfy.org/tutorials/video/wan/wan2_2) |
+| [Wan 2.2 TI2V-5B](https://github.com/Wan-Video/Wan2.2) (2025) | Alibaba (**Xina**) | **Local** | Gratuït, Apache 2.0 | 720p a 24 imatges per segon, sense so | L'últim Wan que es pot baixar. El fabricant demana 24 GB, però amb ComfyUI [hi ha prou amb 8](https://docs.comfy.org/tutorials/video/wan/wan2_2) |
 | [LTX-2.3](https://github.com/Lightricks/LTX-2) (2026) | Lightricks (**Israel**) | **Local** | Llicència pròpia: llegiu-la | Vídeo amb so | L'anterior, més lleuger |
 
-Preus i requisits dels models de vídeo, recollits per un [web de tercers](https://kextcache.com/best-ai-video-generator/) el
-desembre de 2026: confirmeu-los al fabricant.
+Preus del desembre de 2026. Canvien sovint: confirmeu-los al web del fabricant, enllaçat a cada fila.
 
 ## 3D
 
@@ -146,7 +147,7 @@ de les més noves i val la pena saber que existeixen.
 | Tasca en local | Equip orientatiu |
 | --- | --- |
 | Transcriure i llegir en veu alta; música amb Stable Audio 3 Small | Un PC d'aula, sense gràfica |
-| Imatge | Gràfica de 8 GB, i més còmode amb 12 o 16 |
+| Imatge | Gràfica de 16 GB, amb FLUX.2 klein 4B. FLUX 3 Image Klein en demana de 25 a 31 |
 | Vídeo | Des de 8 GB amb molta RAM i paciència. Còmode, a partir de 24 |
 
 El detall per model, amb el que demana el fabricant i el que diuen que funciona, a

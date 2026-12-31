@@ -16,7 +16,7 @@ import urllib.request
 
 REVISIO = datetime.date(2026, 12, 25)  # canvieu-la només després de revisar els dominis a mà
 PAGINES = ("l11-agents.md", "usos.md", "hugging-face.md", "classificacions.md", "fabricants.md", "multimedia.md", "imatge-3d.md", "maquinari.md", "realitat.md",
-           "altres-usos.md")
+           "altres-usos.md", "avisos.md", "fallades.md", "models.md", "nuvol.md")
 # Redireccions revisades a mà: domini de l'enllaç -> dominis on pot acabar.
 PERMESES = {
     "microsoft.com": {"copilot.com"},  # Microsoft, 25/12/2026
