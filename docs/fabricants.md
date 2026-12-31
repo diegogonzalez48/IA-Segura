@@ -52,7 +52,7 @@ El fabricant del **programa** i el del **model** solen ser diferents: amb Ollama
 | --- | --- | --- | --- | --- |
 | Granite | IBM | Estats Units | [ibm.com/granite](https://www.ibm.com/granite) | [ibm-granite](https://huggingface.co/ibm-granite) |
 | Gemma | Google | Estats Units | [ai.google.dev/gemma](https://ai.google.dev/gemma) | [google](https://huggingface.co/google) |
-| Phi | Microsoft | Estats Units | [microsoft.com](https://www.microsoft.com/) | [microsoft](https://huggingface.co/microsoft) |
+| Ministral | Mistral AI | **França** | [mistral.ai](https://mistral.ai/) | [mistralai](https://huggingface.co/mistralai) |
 | Qwen | Alibaba Cloud | **Xina** | [qwen.ai](https://qwen.ai/) | [Qwen](https://huggingface.co/Qwen) |
 | Salamandra i ALIA | BSC, Barcelona Supercomputing Center (públic) | **Barcelona** | [bsc.es](https://www.bsc.es/) | [BSC-LT](https://huggingface.co/BSC-LT) |
 
@@ -68,6 +68,7 @@ que podria enviar dades és el **programa** que l'executa. Una altra cosa és el
 | Runway | Runway AI | Estats Units | [runway.com](https://runway.com/) |
 | Eleven | ElevenLabs | Estats Units | [elevenlabs.io](https://elevenlabs.io/) |
 | Stable Audio | Stability AI | **Regne Unit** | [stability.ai](https://stability.ai/) |
+| Transcribe | Cohere | **Canadà** | [cohere.com](https://cohere.com/) |
 | LTX | Lightricks | Israel | [ltx.io](https://ltx.io/) |
 | Meshy | Meshy LLC | Estats Units | [meshy.ai](https://www.meshy.ai/) |
 | PrusaSlicer | Prusa Research | **Txèquia** | [prusa3d.com](https://www.prusa3d.com/) |

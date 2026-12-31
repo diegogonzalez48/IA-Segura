@@ -15,7 +15,7 @@ de seguretat. CFGS ASIX, perfil professional en ciberseguretat.
 | Part | Contingut |
 | --- | --- |
 | Abans de començar | [Semàfor de dades](docs/semafor.md), [problemes](docs/problemes.md) |
-| Comparatives | [Empreses i webs oficials](docs/fabricants.md), [Núvol](docs/nuvol.md), [local](docs/local.md), [models oficials](docs/models.md), [veu, música, vídeo i imatge](docs/multimedia.md), [3D](docs/imatge-3d.md), [fallades greus](docs/fallades.md) |
+| Comparatives | [Empreses i webs oficials](docs/fabricants.md), [Núvol](docs/nuvol.md), [local](docs/local.md), [models oficials](docs/models.md), [veu, música, vídeo i imatge](docs/multimedia.md), [3D](docs/imatge-3d.md), [maquinari](docs/maquinari.md), [realitat augmentada](docs/realitat.md), [altres usos](docs/altres-usos.md), [fallades greus](docs/fallades.md) |
 | [L0–L12](docs/temari.md) | Què és un model, dades, comparar, verificar, IA local, codi, registres, documents, atacs, agents i marc legal |
 | [Labs 1–6](docs/laboratoris.md) | Comparativa a cegues, servidor bastionat, paquet fantasma, regles contra IA, injecció indirecta, transcripció en català |
 | Per saber-ne més | [Bibliografia, webs i vídeos](docs/bibliografia.md), [cursos i certificacions](docs/certificacions.md) |
@@ -29,8 +29,7 @@ python3 proves/prova_exemples.py      # els guions, amb un Ollama de mentida
 proves/prova-servidor.sh              # el Nginx del lab 2 (cal tenir Nginx i el port 11434 lliure)
 ```
 
-**Provat el 24/12/2026** a Ubuntu 26.04 amb Ollama 0.40.25, `granite4.2:3b` i `qwen3.5:4b`. **No provat:** el lab 6 amb Piper i
-Whisper de debò, la cadena
+**Provat el 24/12/2026** a Ubuntu 26.04 amb Ollama 0.40.25, `granite4.2:3b` i `qwen3.5:4b`. **No provat:** la cadena
 sencera d'Open WebUI amb Nginx, el lab 2 amb dues màquines i tallafoc, i les sessions amb alumnat. Detall a
 [Laboratoris](docs/laboratoris.md#que-sha-provat-i-que-no).
 

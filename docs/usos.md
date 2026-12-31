@@ -53,7 +53,7 @@ No són els millors, sinó exemples amb autor conegut. **No els hem provat al cu
 | Detectar dades personals | [Presidio](https://microsoft.github.io/presidio/) (programa, no model) | Microsoft (Estats Units) |
 
 Imatge, música, vídeo i més veus, amb empresa, país, llicència i el que descartem, a la
-[comparativa multimèdia](multimedia.md).
+[comparativa multimèdia](multimedia.md). Traducció, documents i càmeres, a [altres usos](altres-usos.md).
 
 Ollama, el programa dels laboratoris, serveix per a text i per llegir imatges, però **no en crea**. Per a la resta calen
 altres programes.

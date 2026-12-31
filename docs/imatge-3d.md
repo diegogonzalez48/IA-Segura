@@ -29,9 +29,12 @@
 
 | Model | Qui el fa | On s'executa | Llicència o preu | Compte amb |
 | --- | --- | --- | --- | --- |
-| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Microsoft (Estats Units) | **Local**, provat pel fabricant només a Linux | Gratuït, MIT. Algunes peces que fa servir tenen llicència pròpia | Demana una NVIDIA de **24 GB**. Cal convertir el resultat a STL |
-| [Stable Point Aware 3D](https://huggingface.co/stabilityai/stable-point-aware-3d) | Stability AI (**Regne Unit**) | **Local** | Gratuït fins a 1 milió de dòlars d'ingressos l'any | Uns 10,5 GB de memòria gràfica, i menys en mode reduït. És de gener de 2025: menys detall |
-| [Meshy](https://www.meshy.ai/pricing) | Meshy LLC (Estats Units) | Núvol | Gratuït: 100 crèdits i 10 baixades al mes. De pagament, des de 10 o 20 US$ al mes | Exporta STL i 3MF. Al pla gratuït **el model és de Meshy** i te'l deixa amb CC BY 4.0: l'has de citar. Mireu l'edat mínima a les condicions |
+| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) (desembre de 2025) | Microsoft (Estats Units) | **Local**, provat pel fabricant només a Linux | Gratuït, MIT. Algunes peces que fa servir tenen llicència pròpia | El fabricant demana una NVIDIA de **24 GB**; [amb 8](maquinari.md#quanta-memoria-cal-de-debo) funciona a baixa resolució. Cal convertir el resultat a STL |
+| [SAM 3D Objects](https://vi3w.in/guides/best-open-source-3d-ai-2027) (novembre de 2025) | Meta (Estats Units) | **Local**, Linux | Llicència pròpia de Meta: llegiu-la | Demana **32 GB**. Reconstrueix un objecte dins d'una foto; la versió per a cossos de persones, no la feu servir |
+| [Stable Point Aware 3D](https://huggingface.co/stabilityai/stable-point-aware-3d) (gener de 2025) | Stability AI (**Regne Unit**) | **Local** | Gratuït fins a 1 milió de dòlars d'ingressos l'any | Uns 10,5 GB de memòria gràfica, i menys en mode reduït. És el més antic i dona menys detall, però és el que menys demana |
+| [Meshy 7.5](https://docs.meshy.ai/en/api/changelog) (novembre de 2026) | Meshy LLC (Estats Units) | Núvol | Gratuït: 100 crèdits i 10 baixades al mes. De pagament, des de 10 o 20 US$ al mes | Exporta STL i 3MF. Al pla gratuït només es baixa el model senzill, Meshy 6 Lite, i **és de Meshy**, que te'l deixa amb CC BY 4.0: l'has de citar. Mireu l'edat mínima a les condicions |
+
+TRELLIS.2 té un any i, segons les comparatives de finals de 2026, continua sent el més nou amb llicència lliure.
 
 En un PC d'aula sense gràfica no en funciona cap de les locals.
 
@@ -54,6 +57,8 @@ En un PC d'aula sense gràfica no en funciona cap de les locals.
 | [Blender](https://www.blender.org/) | Blender Foundation (**Països Baixos**) | Reparar malles i convertir GLB a STL |
 | [PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) | Prusa Research (**Txèquia**) | Laminador: converteix el model en ordres per a la impressora |
 | [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | Comunitat, codi obert | Laminador per a moltes marques |
+
+Quina impressora, amb quina API i fins quan té suport: [Maquinari](maquinari.md).
 
 ## 🔒 Un 3MF no és només una peça
 

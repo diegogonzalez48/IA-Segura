@@ -176,9 +176,40 @@ def imatge_peca():
     return d
 
 
+def ia_maquina():
+    d = Dibuix("ia-a-maquina", 322, "La IA proposa, una persona ho posa en marxa",
+        "La IA local envia una proposta a un programa que comprova una llista blanca i uns límits. Una persona l'aprova. Només llavors arriba a la impressora o al robot, que és en una xarxa sense Internet i té una aturada física.")
+    bloc(d, 28, 96, 138, 76, "IA local", ("fa l'esborrany",), LILA, LILA_C, 16)
+    bloc(d, 206, 96, 154, 76, "Programa", ("llista blanca", "i límits"), TEAL, TEAL_C, 16)
+    bloc(d, 400, 96, 138, 76, "Persona", ("ho llegeix", "i ho aprova"), VERD, VERD_C, 16)
+    d.caixa(578, 62, 194, 178, GRIS_C, SUAU, 12, 1.6, "6 4"); d.text(675, 84, "xarxa sense Internet", 13, SUAU, pes=700)
+    bloc(d, 594, 96, 162, 76, "Impressora o robot", ("API local",), BLAU, BLAU_C)
+    for x in (168, 362, 540): d.linia([(x, 134), (x + (35 if x < 500 else 51), 134)], TINTA, 2.5, fletxa=True)
+    bloc(d, 594, 188, 162, 38, "Aturada física", (), VERMELL, VERMELL_C)
+    d.linia([(97, 174), (97, 214), (548, 214)], VERMELL, 2.5, "7 5", fletxa=True); d.text(322, 204, "directament, no", 14, VERMELL, pes=600)
+    d._(f'<circle cx="564" cy="214" r="13" fill="{VERMELL}"/><path d="M559 209l10 10m0-10l-10 10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>')
+    nota(d, 256, "La clau de la màquina la té el programa, no el model. L'aturada funciona encara que falli tota la resta.")
+    return d
+
+
+def ulleres():
+    d = Dibuix("ulleres-camera", 316, "Qui ha dit que sí?",
+        "Qui porta les ulleres ha acceptat les condicions. La càmera grava també qui passa pel davant, que no ha acceptat res. Les imatges van al mòbil i, si la IA és al núvol, al fabricant.")
+    bloc(d, 28, 66, 176, 62, "Qui les porta", ("ha acceptat les condicions",), VERD, VERD_C)
+    bloc(d, 28, 162, 176, 62, "Qui passa pel davant", ("no ha acceptat res",), VERMELL, VERMELL_C)
+    bloc(d, 268, 110, 140, 70, "Ulleres", ("càmera", "i micròfon"), TINTA, GRIS_C)
+    bloc(d, 460, 110, 120, 70, "Mòbil", ("còpia de les", "imatges"), BLAU, BLAU_C)
+    bloc(d, 632, 110, 140, 70, "Fabricant", ("si la IA és", "al núvol"), TARONJA, TARONJA_C)
+    d.linia([(206, 97), (236, 97), (236, 134), (265, 134)], VERD, 2.5, fletxa=True)
+    d.linia([(206, 193), (236, 193), (236, 158), (265, 158)], VERMELL, 2.5, "7 5", fletxa=True)
+    d.linia([(410, 145), (457, 145)], TINTA, 2.5, fletxa=True); d.linia([(582, 145), (629, 145)], TINTA, 2.5, fletxa=True)
+    nota(d, 240, "Un llum encès avisa, però no és un permís. A un centre amb menors, ulleres amb càmera, no.")
+    return d
+
+
 if __name__ == "__main__":
     out = pathlib.Path(__file__).resolve().parents[2] / "docs/assets/images"
     out.mkdir(parents=True, exist_ok=True)
-    for f in (cami_dades, semafor, servidor, openwebui, rag, tres, origen, lab6, imatge_peca):
+    for f in (cami_dades, semafor, servidor, openwebui, rag, tres, origen, lab6, imatge_peca, ia_maquina, ulleres):
         d = f()
         (out / f"{d.nom}.svg").write_text(d.svg(), encoding="utf-8")

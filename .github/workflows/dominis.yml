@@ -3,7 +3,7 @@ name: Dominis recomanats
 on:
   push:
     branches: [main]
-    paths: ["docs/l11-agents.md", "docs/usos.md", "docs/hugging-face.md", "docs/classificacions.md", "docs/fabricants.md", "docs/multimedia.md", "docs/imatge-3d.md", "proves/dominis.py", ".github/workflows/dominis.yml"]
+    paths: ["docs/l11-agents.md", "docs/usos.md", "docs/hugging-face.md", "docs/classificacions.md", "docs/fabricants.md", "docs/multimedia.md", "docs/imatge-3d.md", "docs/maquinari.md", "docs/realitat.md", "docs/altres-usos.md", "proves/dominis.py", ".github/workflows/dominis.yml"]
   schedule:
     # Cada dilluns a les 05:41 UTC.
     - cron: "41 5 * * 1"

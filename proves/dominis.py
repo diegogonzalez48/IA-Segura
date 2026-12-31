@@ -15,11 +15,12 @@ import urllib.parse
 import urllib.request
 
 REVISIO = datetime.date(2026, 12, 25)  # canvieu-la només després de revisar els dominis a mà
-PAGINES = ("l11-agents.md", "usos.md", "hugging-face.md", "classificacions.md", "fabricants.md", "multimedia.md", "imatge-3d.md")
+PAGINES = ("l11-agents.md", "usos.md", "hugging-face.md", "classificacions.md", "fabricants.md", "multimedia.md", "imatge-3d.md", "maquinari.md", "realitat.md",
+           "altres-usos.md")
 # Redireccions revisades a mà: domini de l'enllaç -> dominis on pot acabar.
 PERMESES = {
     "microsoft.com": {"copilot.com"},  # Microsoft, 25/12/2026
-    "google.dev": {"deepmind.google"},  # .google només el pot registrar Google
+    "google.dev": {"deepmind.google", "google.com"},  # tots de Google, 31/12/2026
 }
 AGENT = {"User-Agent": "Mozilla/5.0 (IA-Segura; revisio de dominis)"}
 

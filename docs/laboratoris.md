@@ -39,5 +39,5 @@ Cada mes, i a cada canvi, el repositori executa els exemples amb Ollama i models
 | Nginx del lab 2 | Provat amb un Ollama de mentida |
 | Tallafoc i dues màquines (lab 2) | **Sense provar** |
 | Open WebUI ([L6](l06-servidor.md)) | Engegat i comprovat que és tancat. La cadena sencera amb Nginx i navegador, **sense provar** |
-| Mesura del lab 6 | Provada el 31/12/2026, amb veu i transcriptor de mentida. Amb Piper i Whisper, **sense provar** |
+| Lab 6 | Provat el 31/12/2026 amb Piper i Whisper `base` de debò |
 | Sessions amb alumnat i temps de cada fase | **Sense provar** |

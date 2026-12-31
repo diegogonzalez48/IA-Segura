@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 322" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">La IA proposa, una persona ho posa en marxa</title>
+<desc id="d">La IA local envia una proposta a un programa que comprova una llista blanca i uns límits. Una persona l&#x27;aprova. Només llavors arriba a la impressora o al robot, que és en una xarxa sense Internet i té una aturada física.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="320" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">La IA proposa, una persona ho posa en marxa</text>
+<rect x="28" y="96" width="138" height="76" rx="9" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="97.0" y="129.5" font-size="16" fill="#6a3d9a" text-anchor="middle" font-weight="700">IA local</text>
+<text x="97.0" y="149.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">fa l&#x27;esborrany</text>
+<rect x="206" y="96" width="154" height="76" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="283.0" y="120.0" font-size="16" fill="#00695c" text-anchor="middle" font-weight="700">Programa</text>
+<text x="283.0" y="140.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">llista blanca</text>
+<text x="283.0" y="158.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">i límits</text>
+<rect x="400" y="96" width="138" height="76" rx="9" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="469.0" y="120.0" font-size="16" fill="#2e7d32" text-anchor="middle" font-weight="700">Persona</text>
+<text x="469.0" y="140.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">ho llegeix</text>
+<text x="469.0" y="158.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">i ho aprova</text>
+<rect x="578" y="62" width="194" height="178" rx="12" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="675" y="84" font-size="13" fill="#48606a" text-anchor="middle" font-weight="700">xarxa sense Internet</text>
+<rect x="594" y="96" width="162" height="76" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="675.0" y="129.5" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="700">Impressora o robot</text>
+<text x="675.0" y="149.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">API local</text>
+<polyline points="168,134 203,134" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="362,134 397,134" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="540,134 591,134" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="594" y="188" width="162" height="38" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="675.0" y="212.0" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700">Aturada física</text>
+<polyline points="97,174 97,214 548,214" fill="none" stroke="#b3261e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#fb3261e)"/>
+<text x="322" y="204" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="600">directament, no</text>
+<circle cx="564" cy="214" r="13" fill="#b3261e"/><path d="M559 209l10 10m0-10l-10 10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<rect x="28" y="256" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="280" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">La clau de la màquina la té el programa, no el model. L&#x27;aturada funciona encara que falli tota la resta.</text>
+</svg>
