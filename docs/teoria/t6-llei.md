@@ -1,6 +1,6 @@
 # T6 · Qui respon, i què diu la llei
 
-<p class="revisio" data-revisio="2026-12-29" data-dies="90">Última revisió: <strong>29/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-31" data-dies="90">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
     Una màquina no pot ser responsable de res. **Respon qui la fa servir i qui la ven**, cadascú de la seva part. La llei europea no regula la IA en general, sinó **per a què** es fa servir: com més mal pot fer, més exigeix, i alguns usos estan prohibits.
@@ -47,7 +47,7 @@ La IA no ha arribat a un lloc sense normes:
 - **Codi penal.** Una estafa amb veu clonada és una estafa.
 
 ??? info "Per anar més enllà: hi ha una llei espanyola d'IA?"
-    El Reglament europeu s'aplica directament, sense necessitat de cap llei espanyola. El Govern va aprovar un **projecte** de llei el 26 de maig de 2026 per concretar-ne la vigilància i les sancions ([La Moncloa](https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/260526-rueda-prensa-ministros.aspx)), però **va caducar** el 6 d'octubre, quan es van dissoldre les Corts. Situació consultada el 29/12/2026.
+    El Reglament europeu s'aplica directament, sense necessitat de cap llei espanyola. El Govern va aprovar un **projecte** de llei el 26 de maig de 2026 per concretar-ne la vigilància i les sancions ([La Moncloa](https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/260526-rueda-prensa-ministros.aspx)), però **va caducar** el 6 d'octubre, quan [es van dissoldre les Corts](https://www.boe.es/boe/dias/2026/10/06/pdfs/BOE-A-2026-20742.pdf). Situació consultada el 29/12/2026.
 
     L'organisme de referència és l'**AESIA**, amb seu a la Corunya. Per a les dades personals, l'autoritat a Catalunya depèn de qui les tracta: l'APDCAT per al sector públic i l'AEPD per al privat.
 

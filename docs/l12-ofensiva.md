@@ -1,6 +1,6 @@
 # L12 · IA ofensiva i marc legal
 
-<p class="revisio" data-revisio="2026-12-24" data-dies="90">Última revisió: <strong>24/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-31" data-dies="90">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
     La IA fa més barats els atacs de sempre: correus sense faltes, veus clonades, imatges falses. La defensa no és

@@ -1,6 +1,6 @@
 # L4 · IA local segura
 
-<p class="revisio" data-revisio="2026-12-24" data-dies="30">Última revisió: <strong>24/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-31" data-dies="30">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
     Ollama és un **servei de xarxa** com qualsevol altre: té un port, un usuari, una versió i fallades. Per defecte no
@@ -94,7 +94,7 @@ xarxa `/26` hi caben 64 equips. Un model petit serveix per aprendre a administra
 | Símptoma | Causa | Què fer |
 | --- | --- | --- |
 | Va molt lent o l'equip s'encalla | El model no cap a la RAM lliure | `ollama ps`, tancar la MV o triar un model més petit |
-| Només respon del final d'un text llarg | El context per defecte és de 4.096 testimonis | Retallar el text, o pujar `num_ctx` si hi ha memòria |
+| Només respon del final d'un text llarg | Amb menys de 24 GB de gràfica, el context per defecte és de [4.096 testimonis](https://docs.ollama.com/context-length) | Retallar el text, o pujar `num_ctx` si hi ha memòria |
 | `address already in use` | Ja hi ha un Ollama engegat (l'aplicació d'escriptori o el servei) | `sudo ss -tlnp 'sport = :11434'` |
 | El segon company espera | Per defecte atén una petició cada vegada per model | És normal: feu torns o un equip per grup |
 

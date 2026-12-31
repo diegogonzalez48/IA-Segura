@@ -1,6 +1,6 @@
 # Rànquings i campionats de models
 
-<p class="revisio" data-revisio="2026-12-25" data-dies="30">Última revisió: <strong>25/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-31" data-dies="30">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
     **No hi ha cap campionat mundial oficial d'IA.** Hi ha webs serioses que mesuren coses diferents, i per això cada una té

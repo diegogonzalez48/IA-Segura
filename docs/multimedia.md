@@ -110,7 +110,7 @@ si la imatge és correcta ni legal.
 
 | Model | Qui el fa | On s'executa | Preu | Què fa | Compte amb |
 | --- | --- | --- | --- | --- | --- |
-| [Gemini Omni 1.2 Flash](https://support.google.com/gemini/answer/16126339) (novembre de 2026) | Google (Estats Units) | Núvol | 0,07 US$ el segon a 720p per API; a l'aplicació, cal pla de pagament | De 3 a 15 s, amb so | **No disponible per a menors de 18 anys.** A Europa no deixa editar vídeos pujats |
+| [Gemini Omni 1.2 Flash](https://support.google.com/gemini/answer/16126339) (novembre de 2026) | Google (Estats Units) | Núvol | [0,07 US$ el segon](https://ai.google.dev/gemini-api/docs/pricing) a 720p, per API | De 3 a 10 s, amb so; fins a 15 amb el pla més car o per API | **No disponible per a menors de 18 anys.** A Europa hi ha [límits amb els vídeos pujats](https://ai.google.dev/gemini-api/docs/omni) |
 | [HappyWan](https://www.alibabacloud.com/help/en/model-studio/happywan) (desembre de 2026) | Alibaba (**Xina**) | Núvol | Des de 0,05 US$ el segon | Fins a 45 s, amb so | L'últim Wan. ⚠ Només per comparar: vegeu [per què](#per-que-no-hi-surten) |
 | [Firefly Video](https://www.adobe.com/products/firefly.html) (2025) | Adobe (Estats Units) | Núvol | Pla gratuït limitat i subscripció | Clips curts | La garantia de drets és només per als models d'Adobe |
 | [Runway Gen-4.5](https://runway.com/pricing) (desembre de 2025) | Runway (Estats Units) | Núvol | 125 crèdits una sola vegada; des de 15 US$ al mes | Clips i eines d'edició | Al mateix web hi ha models d'altres empreses: mireu quin trieu |

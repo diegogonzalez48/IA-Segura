@@ -1,6 +1,6 @@
 # Empreses i webs oficials
 
-<p class="revisio" data-revisio="2026-12-24" data-dies="90">Última revisió: <strong>24/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-31" data-dies="90">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
     Abans d'entrar en una IA o de baixar-ne cap programa, has de saber **qui és l'empresa** i **quin és el seu domini**. El
@@ -37,9 +37,9 @@ Que un programa s'executi al teu equip no vol dir que no tingui empresa: algú d
 | AnythingLLM | Mintplex Labs, Inc. | Estats Units | [anythingllm.com](https://anythingllm.com/) | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) |
 | llama.cpp | Equip de ggml, **de Hugging Face des del febrer de 2026** | Estats Units | [ggml.ai](https://ggml.ai/) | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) |
 | Unsloth | Unsloth AI | Estats Units | [unsloth.ai](https://unsloth.ai/) | [unslothai/unsloth](https://github.com/unslothai/unsloth) |
-| OpenCode | Anomaly | Canadà | [opencode.ai](https://opencode.ai/) | [anomalyco/opencode](https://github.com/anomalyco/opencode) |
+| OpenCode | Anomaly Innovations, Inc. | Estats Units ([societat de Delaware](https://opencode.ai/console/legal/opencode-customer-agreement.pdf)) | [opencode.ai](https://opencode.ai/) | [anomalyco/opencode](https://github.com/anomalyco/opencode) |
 | garak | NVIDIA | Estats Units | [garak.ai](https://garak.ai/) | [NVIDIA/garak](https://github.com/NVIDIA/garak) |
-| promptfoo | OpenAI, des del març de 2026 | Estats Units | [promptfoo.dev](https://www.promptfoo.dev/) | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) |
+| promptfoo | OpenAI, [compra anunciada el març de 2026](https://openai.com/index/openai-to-acquire-promptfoo/) | Estats Units | [promptfoo.dev](https://www.promptfoo.dev/) | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) |
 | Presidio | Microsoft | Estats Units | [microsoft.github.io/presidio](https://microsoft.github.io/presidio/) | [microsoft/presidio](https://github.com/microsoft/presidio) |
 
 GPT4All, de Nomic, no surt a la taula perquè no té manteniment i no s'ha d'instal·lar.

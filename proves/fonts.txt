@@ -20,6 +20,7 @@ bfl.ai
 bleepingcomputer.com
 blender.org
 blog.google
+boe.es
 bsc.es
 canigo.ctti.gencat.cat
 chatgpt.com
@@ -65,6 +66,7 @@ ggml.ai
 github.com
 godotengine.org
 govern.cat
+hashicorp.com
 hub.docker.com
 huggingface.co
 ibm.com
@@ -111,6 +113,7 @@ openwebui.com
 pillar.security
 pollen-robotics.com
 portswigger.net
+postmarkapp.com
 projectes.xtec.cat
 promptfoo.dev
 proton.me
@@ -126,7 +129,6 @@ services.google.com
 skillsbuild.org
 softcatala.org
 stability.ai
-status.hashicorp.com
 support.google.com
 techcrunch.com
 thehackernews.com

@@ -1,6 +1,6 @@
 # T5 · Persones, feina i planeta
 
-<p class="revisio" data-revisio="2026-12-29" data-dies="180">Última revisió: <strong>29/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-31" data-dies="180">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
     La IA canvia **tasques** més que no pas oficis sencers, i no afecta tothom igual. També té costos que no es veuen a la pantalla: energia, feina humana i, si s'hi delega tot, el que deixem de saber fer. Aquí hi ha dades i també preguntes que encara no tenen resposta.
