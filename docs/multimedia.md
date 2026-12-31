@@ -151,7 +151,7 @@ siguin**. Hem mirat les condicions oficials el 31/12/2026.
 | ⚠ **Meshy**: 3D | [Pot fer-ho](https://help.meshy.ai/en/articles/15724182-is-meshy-safe-and-private-data-and-training-faq), amb dades anonimitzades. Per evitar-ho, cal escriure un correu | Estats Units | [14 anys](https://www.meshy.ai/terms-of-use), amb permís dels pares fins als 18 |
 | ⚠ **Qwen**, al xat web | [Sí](https://qwen.ai/privacypolicy), després de treure'n la identitat. No hem trobat com evitar-ho | Singapur | [18 anys](https://chat.qwen.ai/legal-agreement/privacy-policy) |
 | ⚠ **Runway** | [Sí](https://runway.com/terms-of-use) (apartat 4.4), i no hi hem trobat com evitar-ho. El [contracte d'empresa](https://runway.com/enterprise) ho exclou | [Estats Units](https://runway.com/privacy-policy) i altres països | 13 anys, amb permís dels pares fins als 18 |
-| ⚠ **Kling** | [Sí](https://kling.ai/docs/user-policy) (apartat 4.7). Per evitar-ho, cal escriure al seu correu de suport | [Singapur](https://home.kling.ai/docs/privacy-policy) | 13 anys a les condicions, [16](https://kling.ai/docs/privacy-policy) a la política de privacitat |
+| ⚠ **Kling** | [Sí](https://kling.ai/docs/user-policy) (apartat 4.7). Per evitar-ho, cal escriure al seu correu de suport | [Singapur](https://kling.ai/docs/privacy-policy) | 13 anys a les condicions, [16](https://kling.ai/docs/privacy-policy) a la política de privacitat |
 
 El **⚠** vol dir que pot entrenar amb el que hi puges i que no hi hem trobat cap botó per evitar-ho. No depèn del país: n'hi ha
 d'Alemanya, dels Estats Units i de la Xina.
