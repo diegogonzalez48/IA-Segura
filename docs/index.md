@@ -38,6 +38,7 @@ es llegeixen soles, amb exemples de cada dia. Unes 3 hores.
 | Saber quina empresa hi ha darrere de cada eina i el seu web oficial | [Empreses i webs oficials](fabricants.md) |
 | Saber què més fa la IA: imatge, àudio, vídeo, taules | [Usos i possibilitats](usos.md) |
 | Triar una eina seriosa de veu, música, vídeo o imatge | [Comparativa multimèdia](multimedia.md) |
+| Fer una peça o una figura en 3D a partir d'una imatge | [D'imatge a 3D i impressió](imatge-3d.md) |
 | Entendre Hugging Face si no hi has entrat mai | [Hugging Face des de zero](hugging-face.md) |
 | Comparar ChatGPT, Claude, Gemini, Copilot i d'altres | [Eines al núvol](nuvol.md) |
 | Fer servir IA al teu PC, sense pagar | [Eines en local](local.md) |

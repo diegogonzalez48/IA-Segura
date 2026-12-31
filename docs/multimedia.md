@@ -99,6 +99,11 @@ si la imatge és correcta ni legal.
 Preus i requisits dels models de vídeo, recollits per un [web de tercers](https://kextcache.com/best-ai-video-generator/) el
 desembre de 2026: confirmeu-los al fabricant.
 
+## 3D
+
+D'una imatge a un model 3D, programes per dissenyar i imprimir, i el risc dels fitxers 3MF:
+[D'imatge a 3D i impressió](imatge-3d.md).
+
 ## Per què no hi surten
 
 No vol dir que siguin dolentes. Vol dir que avui no les recomanem per a un centre.

@@ -2,7 +2,7 @@
 
 | Data | Canvi |
 | --- | --- |
-| 31/12/2026 | Comparativa de veu, música, vídeo i imatge, amb els motius de les descartades. Laboratori 6, de transcripció en català. Matxa: versió nova i límit d'ús comercial. Semàfor: veu i cara. Vuit dibuixos, a L1, L6, L9, L10, semàfor, multimèdia i labs 2 i 6. |
+| 31/12/2026 | Comparativa de veu, música, vídeo i imatge, amb els motius de les descartades. Laboratori 6, de transcripció en català. Matxa: versió nova i límit d'ús comercial. Semàfor: veu i cara. D'imatge a 3D i impressió, amb revisió de fitxers 3MF. Nou dibuixos, a L1, L6, L9, L10, semàfor, multimèdia, 3D i labs 2 i 6. |
 | 29/12/2026 | Secció de teoria: sis pàgines per a qui no és d'informàtica. Normativa: prohibicions noves del 2/12/2026 i llei espanyola caducada. |
 | 29/12/2026 | L11: quins servidors MCP s'admeten, alternatives, subagents i demostració amb Microsoft Learn. L3: una conversa per tasca. Eines en local: enllaços oficials i programes tot en un. Temari i 1708. |
 | 25/12/2026 | Pàgina d'usos i possibilitats de la IA: text, imatge, àudio, documents i taules. Pàgina «Hugging Face des de zero», per a principiants. |

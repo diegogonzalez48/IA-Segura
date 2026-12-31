@@ -5,11 +5,13 @@ import json
 import os
 import pathlib
 import shutil
+import struct
 import subprocess
 import sys
 import tempfile
 import threading
 import unittest
+import zipfile
 
 ARREL = pathlib.Path(__file__).resolve().parent.parent
 EX = ARREL / "exemples"
@@ -155,6 +157,49 @@ class Lab6(unittest.TestCase):
                     self.D / "transcriu.sh", d / "sortida")
             self.assertEqual(r.stdout.count("WER: 0.0 %"), 2, r.stderr)
             self.assertNotEqual((d / "sortida/net.wav").read_bytes(), (d / "sortida/soroll.wav").read_bytes())
+
+
+class Model3D(unittest.TestCase):
+    P = [(0, 0, 0), (10, 0, 0), (0, 20, 0), (0, 0, 30)]
+    CARES = [(0, 2, 1), (0, 1, 3), (0, 3, 2), (1, 2, 3)]
+
+    def mira(self, nom, dades):
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d, nom)
+            f.write_bytes(dades)
+            return fes(EX / "model-3d/mira_model.py", f)
+
+    def stl(self, cares):
+        return bytes(80) + struct.pack("<I", len(cares)) + b"".join(
+            struct.pack("<12fH", 0, 0, 0, *(x for i in c for x in self.P[i]), 0) for c in cares)
+
+    def test_stl(self):
+        r = self.mira("a.stl", self.stl(self.CARES))
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("4 triangles · 10.0 x 20.0 x 30.0", r.stdout)
+        self.assertIn("3 arestes obertes", self.mira("a.stl", self.stl(self.CARES[:3])).stdout)
+        text = "solid\n" + "".join("facet\n" + "".join("vertex %g %g %g\n" % self.P[i] for i in c) for c in self.CARES)
+        self.assertEqual(self.mira("a.stl", text.encode()).returncode, 0)
+        self.assertIn("No el puc llegir", self.mira("a.stl", b"hola").stderr)
+
+    def mf(self, **fitxers):
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d, "a.3mf")
+            with zipfile.ZipFile(f, "w") as z:
+                for nom, text in fitxers.items():
+                    z.writestr(nom, text)
+            return self.mira("a.3mf", f.read_bytes())
+
+    def test_3mf(self):
+        prusa, orca = "Metadata/Slic3r_PE.config", "Metadata/project_settings.config"
+        net = self.mf(**{prusa: "; post_process = \n; layer_height = 0.2\n", orca: '{"post_process": [],\n"a": 1}'})
+        self.assertEqual(net.returncode, 0, net.stdout)
+        for nom, text, avis in ((prusa, "; post_process = /tmp/x.sh\n", "postprocessament"),
+                                (orca, '{"post_process": [\n "/tmp/x.sh"\n]}', "postprocessament"),
+                                ("../../.bashrc", "", "surt de la carpeta"), ("C:\\x", "", "surt de la carpeta")):
+            r = self.mf(**{nom: text})
+            self.assertEqual(r.returncode, 1, nom)
+            self.assertIn(avis, r.stdout)
 
 
 class Llicons(unittest.TestCase):

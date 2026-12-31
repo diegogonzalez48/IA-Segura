@@ -163,9 +163,22 @@ def lab6():
     return d
 
 
+def imatge_peca():
+    d = Dibuix("imatge-a-peca", 286, "De la foto a la peça",
+        "Cinc passos: imatge, model fet per la IA, revisió, laminador i impressora. A sota, el risc de cada pas: drets de la imatge, la IA inventa el darrere i la mida, comprovar mides i malla, un 3MF d'un desconegut pot portar ordres, i no deixar la impressora sola.")
+    p = (("Imatge", TINTA, GRIS_C, "Tens drets?", "Hi surt algú?"), ("Model 3D", LILA, LILA_C, "Inventa el darrere", "i la mida"), ("Revisió", VERD, VERD_C, "Mides en mm", "i malla tancada"),
+         ("Laminador", TARONJA, TARONJA_C, "Un 3MF pot", "portar ordres"), ("Impressora", BLAU, BLAU_C, "No es deixa sola", "ni a Internet"))
+    for i, (a, c, f, t, u) in enumerate(p):
+        x = 28 + i * 153; bloc(d, x, 78, 132, 52, a, (), c, f, 16); d.numero(x + 66, 78, i + 1, c)
+        if i < 4: d.linia([(x + 134, 104), (x + 151, 104)], TINTA, 2.5, fletxa=True)
+        d.linia([(x + 66, 132), (x + 66, 156)], c, 1.8, "4 4"); d.text(x + 66, 176, t, 14, c, pes=600); d.text(x + 66, 196, u, 14, c, pes=600)
+    nota(d, 218, "La IA només fa el pas 2. Si la peça ha d'encaixar, canvia'l per un disseny CAD amb mides reals.")
+    return d
+
+
 if __name__ == "__main__":
     out = pathlib.Path(__file__).resolve().parents[2] / "docs/assets/images"
     out.mkdir(parents=True, exist_ok=True)
-    for f in (cami_dades, semafor, servidor, openwebui, rag, tres, origen, lab6):
+    for f in (cami_dades, semafor, servidor, openwebui, rag, tres, origen, lab6, imatge_peca):
         d = f()
         (out / f"{d.nom}.svg").write_text(d.svg(), encoding="utf-8")

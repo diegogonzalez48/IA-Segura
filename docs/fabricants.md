@@ -59,7 +59,7 @@ El fabricant del **programa** i el del **model** solen ser diferents: amb Ollama
 **Un model xinès en local, envia dades a la Xina?** El fitxer del model, per si sol, no: són nombres i no es connecta enlloc. El
 que podria enviar dades és el **programa** que l'executa. Una altra cosa és el servei web del mateix fabricant.
 
-### Veu, música, vídeo i imatge
+### Veu, música, vídeo, imatge i 3D
 
 | Eina | Empresa | Seu | Web oficial |
 | --- | --- | --- | --- |
@@ -69,9 +69,12 @@ que podria enviar dades és el **programa** que l'executa. Una altra cosa és el
 | Eleven | ElevenLabs | Estats Units | [elevenlabs.io](https://elevenlabs.io/) |
 | Stable Audio | Stability AI | **Regne Unit** | [stability.ai](https://stability.ai/) |
 | LTX | Lightricks | Israel | [ltx.io](https://ltx.io/) |
+| Meshy | Meshy LLC | Estats Units | [meshy.ai](https://www.meshy.ai/) |
+| PrusaSlicer | Prusa Research | **Txèquia** | [prusa3d.com](https://www.prusa3d.com/) |
+| Blender | Blender Foundation | **Països Baixos** | [blender.org](https://www.blender.org/) |
 | Piper | Open Home Foundation | **Suïssa** | [openhomefoundation.org](https://www.openhomefoundation.org/) |
 
-Què fa cada una i quines hem descartat, a la [comparativa multimèdia](multimedia.md).
+Què fa cada una i quines hem descartat, a la [comparativa multimèdia](multimedia.md) i a la de [3D](imatge-3d.md).
 
 Els catàlegs [ollama.com/library](https://ollama.com/library), [huggingface.co](https://huggingface.co/) i
 [hub.docker.com](https://hub.docker.com/u/ai) allotgen models **de tothom**: que el web sigui bo no vol dir que ho sigui
