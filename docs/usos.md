@@ -1,9 +1,9 @@
 # Usos i possibilitats: no tot és text
 
-<p class="revisio" data-revisio="2026-12-25" data-dies="90">Última revisió: <strong>25/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-31" data-dies="90">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
-    Xatejar és només **una** de les coses que fa la IA. Hugging Face, el gran catàleg de models, n'ordena **52 tasques** i
+    Xatejar és només **una** de les coses que fa la IA. Hugging Face, el gran catàleg de models, n'ordena **prop de 50 tasques** i
     la generació de text n'és una. Per a moltes feines va millor un model **petit i especialitzat** que un xat enorme.
 
 ## El mapa

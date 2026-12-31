@@ -1,6 +1,6 @@
 # L11 · Agents i MCP
 
-<p class="revisio" data-revisio="2026-12-29" data-dies="90">Última revisió: <strong>29/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-31" data-dies="90">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
     Un agent és un model que **actua**: llegeix fitxers, executa ordres, envia correus. Des del punt de vista de sistemes
@@ -24,7 +24,7 @@ a una base de dades o a un gestor de tasques. Un servidor MCP local és **un pro
 teus permisos.
 
 MCP el va crear Anthropic el 2024 i des del desembre de 2025 el gestiona una fundació de la
-[Linux Foundation](https://modelcontextprotocol.io/). La versió vigent és la del 28 de juliol de 2026.
+[Linux Foundation](https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/). La versió vigent és la del 28 de juliol de 2026.
 
 ### I si no faig servir MCP?
 
@@ -55,7 +55,8 @@ Els que la compleixen (29/12/2026). No n'hi ha cap d'autoritzat pel centre pel f
 **Fora, i per què:**
 
 - **Terraform** (HashiCorp): és oficial i estable, però el desembre de 2026 l'empresa va patir un
-  [accés no autoritzat](https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W). Ho tornarem a mirar.
+  [accés no autoritzat](https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W). El 17/12 va dir que no ha trobat proves que hagin entrat a les
+  [dades dels clients per la plataforma](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844). Ho tornarem a mirar.
 - **Grafana**: és oficial, però no hem trobat que en declari el nivell de suport.
 - **Kubernetes, Proxmox, FortiGate**: els que hem trobat són de la comunitat o de particulars.
 
@@ -63,7 +64,7 @@ Els que la compleixen (29/12/2026). No n'hi ha cap d'autoritzat pel centre pel f
 
 El setembre de 2025, el paquet `postmark-mcp` **es feia passar** pel del servei de correu Postmark. Va publicar quinze versions
 correctes i, a la 1.0.16, una sola línia enviava còpia de cada correu a l'atacant
-([The Register](https://www.theregister.com/2025/09/29/postmark_mcp_server_code_hijacked/)). El nom semblava oficial: el compte
+([avís de Postmark](https://postmarkapp.com/blog/information-regarding-malicious-postmark-mcp-package)). El nom semblava oficial: el compte
 que el publicava, no.
 
 ## Vuit preguntes abans d'engegar-ne cap
