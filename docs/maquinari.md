@@ -28,46 +28,46 @@
 La llei europea hi ajuda. Amb el [Reglament de ciberresiliència](https://commission.europa.eu/news-and-media/news/safer-and-more-secure-digital-products-2026-09-11_en), des
 de l'11/9/2026 els fabricants han de notificar les vulnerabilitats explotades. Des de l'**11/12/2027**, els productes nous
 hauran de tenir un període de suport, que com a norma general serà de
-[cinc anys com a mínim](https://www.pinsentmasons.com/out-law/analysis/cyber-resilience-act-major-shift-eu-cybersecurity-compliance).
+[cinc anys com a mínim](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AL_202402847).
 
 ## Impressores 3D
 
 | Marca | Seu | API | Sense núvol | Seguretat |
 | --- | --- | --- | --- | --- |
-| **[Prusa](https://www.prusa3d.com/p/connect/connect-local/)** (CORE One, MK4S, XL) | **Txèquia** | [PrusaLink](https://www.3dprinteros.com/articles/prusalink-api): REST, amb especificació OpenAPI | Sí: Prusa Connect Local va al teu servidor, sense compte | El novembre de 2026 va publicar [14 fallades](https://lightning-studio.org/blog/prusa-firmware-security-bulletin-networked-printers/), ja corregides. Poseu-hi la **[9.2.0](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases/tag/v9.2.0)** (17/12/2026) o posterior: corregeix més fallades de Wi-Fi i de certificats |
+| **[Prusa](https://www.prusa3d.com/p/connect/connect-local/)** (CORE One, MK4S, XL) | **Txèquia** | [PrusaLink](https://github.com/prusa3d/Prusa-Link-Web/blob/master/spec/openapi.yaml): REST, amb especificació OpenAPI | Sí: Prusa Connect Local va al teu servidor, sense compte | Publica i arregla les fallades a les [notes de cada versió](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases). Poseu-hi la **[9.2.0](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases/tag/v9.2.0)** (17/12/2026) o posterior: corregeix més fallades de Wi-Fi i de certificats |
 | **[UltiMaker Secure](https://ultimaker.com/3d-printers/s-series/ultimaker-secure/)** (S6 i S8) | **Països Baixos** | Cap en xarxa: només USB | Sí, no té ni Wi-Fi ni càmera | Pensada per a defensa. L'empresa té [ISO 27001](https://ultimaker.com/learn/ultimaker-achieves-iso-iec-27001-security-certification/) des de 2022 |
 | **[Formlabs](https://formlabs-dashboard-api-resources.s3.amazonaws.com/formlabs-local-api-latest.html)** (resina) | Estats Units | API local, a través del programa PreForm | En part: algunes peticions demanen compte | La resina demana guants, ventilació i residus a part |
-| **Bambu Lab** | **Xina** | MQTT, només en mode desenvolupador | Sí, en mode LAN | Per obrir l'API cal [desactivar la verificació](https://3dprinteray.com/bambu-lan-only-mode): si es fa, ha d'anar en una xarxa aïllada |
+| **Bambu Lab** | **Xina** | MQTT, només en mode desenvolupador | Sí, en mode LAN | Per obrir l'API cal [activar el mode desenvolupador](https://wiki.bambulab.com/en/software/third-party-integration), que treu la verificació: si es fa, ha d'anar en una xarxa aïllada |
 
-Les va trobar [un investigador extern](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases/tag/v7.0.0). Que Prusa les expliqui i les arregli **és bon senyal**: qui no en publica cap no vol dir que
+Diverses les va trobar [un investigador extern](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases/tag/v7.0.0). Que Prusa les expliqui i les arregli **és bon senyal**: qui no en publica cap no vol dir que
 no en tingui. Però vol dir també que cal actualitzar: hi ha qui sap com aprofitar-les.
 
-**OctoPrint** afegeix una API a impressores antigues. Cal la [1.11.6 o posterior](https://cvefeed.io/vuln/detail/CVE-2026-23892) i mai obert
+**OctoPrint** afegeix una API a impressores antigues. Cal la [1.11.6 o posterior](https://www.cve.org/CVERecord?id=CVE-2026-23892) i mai obert
 a Internet.
 
 ## Robots
 
-| Robot | Qui el fa | API | Preu orientatiu | Compte amb |
+| Robot | Qui el fa | API | Preu | Compte amb |
 | --- | --- | --- | --- | --- |
-| **[SO-101](https://github.com/TheRobotStudio/SO-ARM100)** (braç) | The Robot Studio i Hugging Face, obert | Python, amb LeRobot | 230 a 500 US$ | S'imprimeix i es munta. **Sense període de suport**: el manteniment és teu |
-| **[Reachy Mini](https://huggingface.co/blog/reachy-mini)** (sobretaula) | Pollen Robotics (**França**), de Hugging Face | Python | 399 a 499 US$ | Té càmera i micròfon: tot en local, i només amb persones que hi estiguin d'acord ([semàfor](semafor.md)) |
-| **Niryo Ned2** (braç) | Niryo (**França**) | Python i ROS | De 2.000 a més de 30.000, segons la font: demaneu pressupost | Pregunteu quina versió de ROS porta: ROS 1 ja no té suport |
+| **[SO-101](https://github.com/TheRobotStudio/SO-ARM100)** (braç) | The Robot Studio i Hugging Face, obert | Python, amb LeRobot | Segons les peces i el venedor | S'imprimeix i es munta. **Sense període de suport**: el manteniment és teu |
+| **[Reachy Mini](https://huggingface.co/blog/reachy-mini)** (sobretaula) | Pollen Robotics (**França**), de Hugging Face | Python | [399 o 499 US$](https://pollen-robotics.com/reachy-mini/), més impostos | Té càmera i micròfon: tot en local, i només amb persones que hi estiguin d'acord ([semàfor](semafor.md)) |
+| **Niryo Ned2** (braç) | Niryo (**França**) | Python i ROS | Demaneu pressupost al fabricant | Pregunteu quina versió de ROS porta: ROS 1 ja no té suport |
 | **[Universal Robots](https://www.universal-robots.com/articles/ur/safety/safety-paper-the-standard-we-set/)** (braç industrial) | Universal Robots (**Dinamarca**), de Teradyne | RTDE i ROS 2 | Industrial | Desenvolupament certificat IEC 62443-4-1. La certificació **del producte** encara és un objectiu per al 2027 |
 
 !!! danger "🔒 Descartat: Unitree (G1, H1, Go2, B2)"
-    El setembre de 2025 es va publicar una fallada per Bluetooth que dona control total i passa d'un robot a un altre. A l'agost
-    de 2026 [en van sortir dues més](https://www.humanoidthreats.com/unitree-h2-x-guardian-robot-security-risks/) al G1. **No hem trobat cap confirmació pública
-    que estiguin corregides**, i els Estats Units en van
-    [vetar els models nous](https://www.techtimes.com/articles/323272/20260806/japan-certifies-hospital-robot-hardware-fcc-banned-backdoors-days-before-launch.htm) el juliol. Són barats i surten a molts vídeos: un bon cas per a classe, no una bona compra.
+    El setembre de 2025 es va publicar una [fallada per Bluetooth](https://www.cve.org/CVERecord?id=CVE-2025-35027) que dona control total del robot. A l'agost
+    de 2026 en van sortir [dues](https://www.cve.org/CVERecord?id=CVE-2026-76639) [més](https://www.cve.org/CVERecord?id=CVE-2026-76640) al G1 EDU, fins a la versió 1.5.2. **No hem trobat cap confirmació pública
+    que estiguin corregides**. El juliol, els Estats Units van
+    [barrar el pas als models nous](https://docs.fcc.gov/public/attachments/DOC-423682A1.pdf) de tots els robots mòbils fabricats a fora, no només d'aquests. Són barats i surten a molts vídeos: un bon cas per a classe, no una bona compra.
 
 ## Equips per executar la IA
 
 | Equip | Disponible fins al | Per a què |
 | --- | --- | --- |
-| **[Raspberry Pi 5](https://endoflife.date/raspberry-pi)** | Gener de 2036, com a mínim | Piper, Whisper `base` i models de text petits, a poc a poc |
-| **[Jetson Orin Nano](https://physicalfleet.io/jetson/compare/orin-nano-vs-raspberry-pi-5)**, 8 GB (NVIDIA) | Gener de 2032, el **mòdul**. El kit no té data | Visió en temps real, veu i models petits |
-| **PC amb 32 GB de RAM i gràfica de 8 GB** | Depèn del fabricant | El millor punt de partida: text amb [Qwen4](models.md#qwen4-35b-a3b-en-un-pc-de-32-gb-amb-8-gb-de-grafica), imatge i, amb paciència, vídeo i 3D |
-| **PC amb gràfica de 16 a 24 GB** | Depèn del fabricant | El mateix, més de pressa, i vídeo amb so de 5 segons amb LTX-2.5 (GGUF d'Unsloth) |
+| **[Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)** | Gener de 2036, com a mínim | Piper, Whisper `base` i models de text petits, a poc a poc |
+| **[Jetson Orin Nano](https://developer.nvidia.com/embedded/lifecycle)**, 8 GB (NVIDIA) | Gener de 2032, el **mòdul**. El kit no té data | Visió en temps real, veu i models petits |
+| **PC amb 32 GB de RAM i gràfica de 8 GB** | Depèn del fabricant | El millor punt de partida: text amb [Qwen4](models.md#qwen4-35b-a3b-en-un-pc-de-32-gb-amb-8-gb-de-grafica) i, amb paciència, vídeo curt amb Wan 2.2 5B |
+| **PC amb gràfica de 16 a 24 GB** | Depèn del fabricant | El mateix, més de pressa, imatge amb FLUX.2 klein 4B i vídeo amb so de 5 segons amb LTX-2.5 (GGUF d'Unsloth) |
 | **PC amb gràfica de 32 GB** | Depèn del fabricant | LTX-2.5 sense reduir i SAM 3D, com demana el fabricant |
 
 ### Quanta memòria cal, de debò
@@ -75,21 +75,22 @@ a Internet.
 El fabricant diu què cal perquè vagi **bé**. Avui molts programes deixen a la RAM el que no cap a la gràfica: funciona amb menys,
 però més a poc a poc.
 
-| Model | El fabricant demana (gràfica) | Amb menys, segons d'altres |
+| Model | El fabricant demana (gràfica) | Amb menys |
 | --- | --- | --- |
 | Qwen4 35B-A3B | [De 21 a 25 GB en total](https://unsloth.ai/docs/models/qwen4), sumant RAM i gràfica, en 4 bits | 8 GB, amb 32 de RAM |
-| FLUX 3 Image Klein | 8 GB, en INT8 | — |
-| FLUX.2 klein 4B | Uns 13 GB | [8 GB](https://insiderllm.com/guides/flux-locally-complete-guide/) |
-| Qwen-Image-2.1 | No ho hem trobat | [De 7 a 8 GB](https://modelfit.io/image/best-model-8gb-vram/), llegint del disc |
+| FLUX 3 Image Klein | [De 25 a 31 GB](https://huggingface.co/black-forest-labs/flux-3-image-klein), segons la versió | — |
+| FLUX.2 klein 4B | [Uns 13 GB](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) | — |
+| Qwen-Image-2.1 | No ho hem trobat | — |
 | Stable Audio 3 | Cap (Small) o uns 6,5 GB (Medium) | — |
 | Wan 2.2 TI2V-5B | 24 GB | [8 GB](https://docs.comfy.org/tutorials/video/wan/wan2_2), segons ComfyUI |
-| LTX-2.5 | [32 GB](https://ltx.io/blog/hardware-for-ai-video-models) | **16 GB**, amb la [versió GGUF d'Unsloth](https://unsloth.ai/docs/models/ltx-2.5): vídeos de 5 segons. Ens ha funcionat en una RTX de 16 GB. Amb [12 GB](https://www.genvidkit.com/blog/ltx-video-12gb-vram-workflow), una sola prova publicada |
-| TRELLIS.2 | 24 GB | [8 GB](https://trify3d.com/blog/trellis-2-complete-guide), a baixa resolució |
+| LTX-2.5 | [32 GB](https://ltx.io/blog/hardware-for-ai-video-models) | **16 GB**, amb la [versió GGUF d'Unsloth](https://unsloth.ai/docs/models/ltx-2.5): vídeos de 5 segons. Ens ha funcionat en una RTX de 16 GB. |
+| TRELLIS.2 | [24 GB](https://github.com/microsoft/TRELLIS.2) | — |
 | Stable Point Aware 3D | [10,5 GB](https://github.com/Stability-AI/stable-point-aware-3d), i menys en mode reduït | — |
-| SAM 3D Objects | 32 GB | No ho hem trobat |
+| SAM 3D Objects | [32 GB](https://github.com/facebookresearch/sam-3d-objects/blob/main/doc/setup.md) | No ho hem trobat |
 
 - **Només hem provat dos models:** Qwen4, en un Dell del departament, i LTX-2.5, en una RTX de 16 GB. No n'hem mesurat la velocitat. La resta surt de les fonts enllaçades.
-- La RAM compta tant com la gràfica: per a imatge, vídeo i 3D amb 8 GB, mínim 32 de RAM.
+- Un guió vol dir que **no n'hem trobat cap font de confiança**. A Internet hi ha guies que prometen molt menys: no les enllacem.
+- La RAM compta tant com la gràfica: per a vídeo amb 8 GB de gràfica, mínim 32 de RAM.
 - Les versions reduïdes sovint les fa la comunitat. Abans de baixar-ne cap, mireu **qui la publica** ([L5](l05-models.md)).
 
 Per a un grup, un sol PC amb gràfica compartit com a la [L6](l06-servidor.md) surt més a compte que un equip per persona.

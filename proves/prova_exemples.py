@@ -17,6 +17,7 @@ ARREL = pathlib.Path(__file__).resolve().parent.parent
 EX = ARREL / "exemples"
 sys.path.insert(0, str(ARREL / "proves"))
 import fals_ollama  # noqa: E402
+import fonts  # noqa: E402
 
 SERVIDOR = fals_ollama.servidor()
 threading.Thread(target=SERVIDOR.serve_forever, daemon=True).start()
@@ -220,6 +221,15 @@ class Llicons(unittest.TestCase):
         self.assertIn("[1] acces-remot.md · SSH", fes(guio, "Es pot entrar per SSH com a root?").stdout)
         self.assertEqual(fes(guio, "Quin menú hi ha demà?", "--respon").stdout, "Els documents no en parlen.\n")
         self.assertIn("Cites vàlides", fes(guio, "Quants dies es guarden les còpies?", "--respon").stdout)
+
+
+
+class Fonts(unittest.TestCase):
+    def test_dominis(self):
+        bons = fonts.llista("# nota\nollama.com\n\nx.github.io # web\n")
+        self.assertTrue(fonts.acceptat("https://docs.ollama.com/gpu", bons))
+        for dolent in ("https://ollama.com.exemple.net/", "https://malollama.com/", "https://y.github.io/", "https://ollama.com@mal.net/"):
+            self.assertFalse(fonts.acceptat(dolent, bons), dolent)
 
 
 if __name__ == "__main__":

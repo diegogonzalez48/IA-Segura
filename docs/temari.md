@@ -35,6 +35,7 @@ serveixen soles, per a grups que no són d'informàtica.
 | [Empreses i webs oficials](fabricants.md) | L1: qui rep les dades |
 | [Veu, música, vídeo i imatge](multimedia.md) | L12 i lab 6: què és seriós, quina llicència té i com es demostra l'origen |
 | [D'imatge a 3D i impressió](imatge-3d.md) | L7: codi OpenSCAD i fitxers que porten ordres |
+| [Avisos dels models](avisos.md) | L5: fins quan dura un model i on es comprova |
 | [Impressores, robots i equips](maquinari.md) | L11: una IA que mou una màquina també és un agent |
 | [Realitat augmentada](realitat.md) | L12: què grava una ullera i qui ho ha acceptat |
 | [Traduir, documents, càmeres i NPU](altres-usos.md) | L9 i lab 5: documents escanejats i text amagat |

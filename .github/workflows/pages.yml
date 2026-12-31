@@ -36,6 +36,7 @@ jobs:
       - run: pip install --require-hashes --no-deps -r requirements.txt
 
       # Zensical llegeix el mkdocs.yml directament.
+      - run: python3 proves/fonts.py
       - run: zensical build --strict --clean
 
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1

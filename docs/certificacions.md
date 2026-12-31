@@ -1,6 +1,6 @@
 # Cursos i certificacions
 
-<p class="revisio" data-revisio="2026-12-24" data-dies="90">Última revisió: <strong>24/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
+<p class="revisio" data-revisio="2026-12-31" data-dies="90">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
     Acabat ASIX, el que més pes té és una **titulació oficial**: els cursos d'especialització d'FP. Mentre estudies, n'hi ha
@@ -26,7 +26,7 @@ curs: mireu la web oficial.
 | Curs | Qui | Temps | Certificat |
 | --- | --- | --- | --- |
 | [Artificial Intelligence Fundamentals](https://skillsbuild.org/) | IBM SkillsBuild | Unes 10 h | Insígnia digital gratuïta |
-| [Introduction to AI](https://www.elementsofai.com/) | Universitat de Hèlsinki i MinnaLearn | Unes 30 h | Les fonts no coincideixen sobre si continua sent gratuït |
+| [Introduction to AI](https://www.elementsofai.com/) | Universitat de Hèlsinki i MinnaLearn | Unes 30 h | Mireu al web si continua sent gratuït |
 | [Introduction to Modern AI](https://www.netacad.com/) | Cisco Networking Academy | 6 h | Curs gratuït |
 | [Ethical Hacker](https://www.netacad.com/courses/ethical-hacker) | Cisco Networking Academy | Unes 70 h | Curs gratuït. Bona base per a C038 |
 | [AI Agents Course](https://huggingface.co/learn/agents-course) | Hugging Face | Per unitats | Gratuït. Mireu abans la [L11](l11-agents.md) i feu-lo en un entorn aïllat |
@@ -36,31 +36,31 @@ dades vermelles. Si ets menor d'edat, mira'n les condicions amb la família.
 
 ## 3. De pagament: inicials
 
-Preus dels Estats Units, sense impostos, consultats el desembre de 2026 en fonts de tercers. **Confirmeu-los al web
-oficial**: a Europa poden ser diferents.
+No hi posem preus: canvien segons el país i només val el del **web oficial**, enllaçat a cada fila. Compteu-hi també
+l'IVA i el cost de repetir l'examen.
 
-| Certificació | Preu | Caduca | Per a qui |
-| --- | --- | --- | --- |
-| [Azure AI Fundamentals, examen AI-901](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/) | 99 $ | No | Qui treballarà amb Azure. Demana una mica de Python |
-| [AWS Certified AI Practitioner, AIF-C01](https://aws.amazon.com/certification/certified-ai-practitioner/) | 100 $ | 3 anys | Entorns AWS. No cal programar |
-| [Google Cloud Generative AI Leader](https://cloud.google.com/learn/certification/generative-ai-leader) | 99 $ | 3 anys | Perfil de gestió, poc tècnic |
+| Certificació | Caduca | Per a qui |
+| --- | --- | --- |
+| [Azure AI Fundamentals, examen AI-901](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/) | No | Qui treballarà amb Azure. Demana una mica de Python |
+| [AWS Certified AI Practitioner, AIF-C01](https://aws.amazon.com/certification/certified-ai-practitioner/) | 3 anys | Entorns AWS. No cal programar |
+| [Google Cloud Generative AI Leader](https://cloud.google.com/learn/certification/generative-ai-leader) | 3 anys | Perfil de gestió, poc tècnic |
 
 ## 4. De pagament: seguretat de la IA
 
-| Certificació | Preu | Què demana | Encaix amb ASIX |
-| --- | --- | --- | --- |
-| [CompTIA SecAI+, CY0-001](https://www.comptia.org/en-us/certifications/secai/) | 298–404 $, segons la font | Cap requisit obligatori. Recomana 3 o 4 anys en TI i 2 en seguretat | La més propera al curs, però **no** és d'entrada: abans, Security+ i experiència |
-| [Microsoft SC-500](https://learn.microsoft.com/es-es/credentials/certifications/cloud-and-ai-security-engineer-associate/) | 165 $ | Nivell associat, Azure | Per a qui ja administra Azure. Es renova cada any, gratis |
-| [OffSec OSAI, curs AI-300](https://www.offsec.com/courses/ai-300/) | Des d'uns 1.750 $ | Examen pràctic de 24 h. Recomana nivell OSCP | Més endavant, per a atac |
-| [ISACA AAISM](https://www.isaca.org/credentialing/aaism) | 459–599 $ | Tenir ja CISM o CISSP | Direcció de seguretat. No és per a ara |
+| Certificació | Què demana | Encaix amb ASIX |
+| --- | --- | --- |
+| [CompTIA SecAI+, CY0-001](https://www.comptia.org/en-us/certifications/secai/) | Cap requisit obligatori. Recomana 3 o 4 anys en TI i 2 en seguretat | La més propera al curs, però **no** és d'entrada: abans, Security+ i experiència |
+| [Microsoft SC-500](https://learn.microsoft.com/es-es/credentials/certifications/cloud-and-ai-security-engineer-associate/) | Nivell associat, Azure | Per a qui ja administra Azure. Es renova cada any, gratis |
+| [OffSec OSAI, curs AI-300](https://www.offsec.com/courses/ai-300/) | Examen pràctic de 24 h. Recomana nivell OSCP | Més endavant, per a atac |
+| [ISACA AAISM](https://www.isaca.org/credentialing/aaism) | Tenir ja CISM o CISSP | Direcció de seguretat. No és per a ara |
 
-ISC2 ha anunciat que en prepara una de pròpia per al 2027. En un any i mig n'han sortit moltes: espereu a veure quines demanen
+ISC2 [en prepara una de pròpia](https://www.isc2.org/new-ai-certification) per al 2027. En un any i mig n'han sortit moltes: espereu a veure quines demanen
 les empreses.
 
 !!! danger "Retirades o a punt, encara que molts webs en parlin"
-    - **AI-900**: retirada el 30/6/2026. La substitueix l'AI-901, amb temari diferent.
-    - **AZ-500**: retirada el 31/8/2026. La substitueix la SC-500.
-    - **Security+ V7**: encara es pot fer, però l'examen en anglès es retira l'11/6/2027 i els traduïts, el 13/8/2027. Si
+    - **AI-900**: [retirada el juny de 2026](https://techcommunity.microsoft.com/blog/skills-hub-blog/microsoft-credentials-roundup-june-2026/4528350). La substitueix l'AI-901, amb temari diferent.
+    - **AZ-500**: [retirada el 31/8/2026](https://learn.microsoft.com/en-us/partner-center/announcements/2026-august). La substitueix la SC-500.
+    - **Security+ V7**: encara es pot fer, però l'examen en anglès [es retira l'11/6/2027](https://www.comptia.org/en-us/certifications/security/v7/) i els traduïts, el 13/8/2027. Si
       comences ara, mira la [V8](https://www.comptia.org/en-us/certifications/security/).
 
     Abans de comprar un llibre o un curs, comprova el **codi** de l'examen al web oficial.

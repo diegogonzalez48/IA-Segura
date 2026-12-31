@@ -29,12 +29,12 @@
 
 | Model | Qui el fa | On s'executa | Llicència o preu | Compte amb |
 | --- | --- | --- | --- | --- |
-| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) (desembre de 2025) | Microsoft (Estats Units) | **Local**, provat pel fabricant només a Linux | Gratuït, MIT. Algunes peces que fa servir tenen llicència pròpia | El fabricant demana una NVIDIA de **24 GB**; [amb 8](maquinari.md#quanta-memoria-cal-de-debo) funciona a baixa resolució. Cal convertir el resultat a STL |
-| [SAM 3D Objects](https://vi3w.in/guides/best-open-source-3d-ai-2027) (novembre de 2025) | Meta (Estats Units) | **Local**, Linux | Llicència pròpia de Meta: llegiu-la | Demana **32 GB**. Reconstrueix un objecte dins d'una foto; la versió per a cossos de persones, no la feu servir |
+| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) (desembre de 2025) | Microsoft (Estats Units) | **Local**, provat pel fabricant només a Linux | Gratuït, MIT. Algunes peces que fa servir tenen llicència pròpia | El fabricant demana una NVIDIA de **24 GB**. Cal convertir el resultat a STL |
+| [SAM 3D Objects](https://github.com/facebookresearch/sam-3d-objects) (novembre de 2025) | Meta (Estats Units) | **Local**, Linux | Llicència pròpia de Meta: llegiu-la | Demana [**32 GB**](https://github.com/facebookresearch/sam-3d-objects/blob/main/doc/setup.md). Reconstrueix un objecte dins d'una foto; la versió per a cossos de persones, no la feu servir |
 | [Stable Point Aware 3D](https://huggingface.co/stabilityai/stable-point-aware-3d) (gener de 2025) | Stability AI (**Regne Unit**) | **Local** | Gratuït fins a 1 milió de dòlars d'ingressos l'any | Uns 10,5 GB de memòria gràfica, i menys en mode reduït. És el més antic i dona menys detall, però és el que menys demana |
 | [Meshy 7.5](https://docs.meshy.ai/en/api/changelog) (novembre de 2026) | Meshy LLC (Estats Units) | Núvol | Gratuït: 100 crèdits i 10 baixades al mes. De pagament, des de 10 o 20 US$ al mes | Exporta STL i 3MF. Al pla gratuït només es baixa el model senzill, Meshy 6 Lite, i **és de Meshy**, que te'l deixa amb CC BY 4.0: l'has de citar. Mireu l'edat mínima a les condicions |
 
-TRELLIS.2 té un any i, segons les comparatives de finals de 2026, continua sent el més nou amb llicència lliure.
+TRELLIS.2 té un any. No n'hem trobat cap de més nou amb llicència lliure i fabricant conegut.
 
 En un PC d'aula sense gràfica no en funciona cap de les locals.
 
@@ -67,7 +67,7 @@ Un **STL** només té triangles. Un **3MF** és un ZIP amb la peça, la configur
 | Fallada | Què passava | Solució |
 | --- | --- | --- |
 | [CVE-2023-47268](https://github.com/prusa3d/PrusaSlicer/issues/15886), PrusaSlicer fins a la 2.6.1. Publicada el maig de 2026 | Un projecte 3MF podia executar ordres al teu equip en exportar el G-code | Versió nova, i no obrir projectes de desconeguts |
-| [Rutes de fitxers](https://planet3dp.com/prusaslicer-2-9-8/), PrusaSlicer | Diverses fallades amb les rutes que hi ha dins d'un 3MF, una configuració o un G-code | **2.9.8**, del 10/12/2026 |
+| [Rutes de fitxers](https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8), PrusaSlicer | Diverses fallades amb les rutes que hi ha dins d'un 3MF, una configuració o un G-code | **2.9.8**, del 10/12/2026 |
 | [Escriptura fora de la carpeta](https://github.com/OrcaSlicer/OrcaSlicer/pull/12860), OrcaSlicer | Un 3MF podia escriure fitxers a qualsevol lloc del disc | **2.3.2** o posterior |
 
 Mira el fitxer **sense obrir-lo**:
@@ -99,7 +99,7 @@ El guió busca aquests dos senyals i prou: que no digui res **no vol dir que sig
 - [ ] **Malla tancada.** Si té forats, el laminador la pot interpretar malament. `mira_model.py` compta les arestes obertes.
 - [ ] **El darrere.** La IA se l'ha inventat: gira el model i mira'l sencer.
 - [ ] **Parets i suports**, a la vista prèvia capa per capa.
-- [ ] **Llicència** del model i de la imatge original. Alguns catàlegs [obliguen a marcar](https://3dphub.net/learn/best-ai-3d-model-generator) els models fets amb IA.
+- [ ] **Llicència** del model i de la imatge original. Mireu les normes del catàleg: alguns obliguen a marcar els models fets amb IA.
 - [ ] Temps i grams de plàstic. Val la pena, o en fas una prova petita?
 
 ## Prova-ho (30 minuts, sense impressora)

@@ -2,6 +2,7 @@
 
 | Data | Canvi |
 | --- | --- |
+| 31/12/2026 | Fonts: s'han canviat els enllaços a blogs i comparadors per webs oficials, i una prova impedeix que hi tornin. Pàgina nova d'avisos dels models: retirades, còpies malicioses i novetats. Fallades: s'hi afegeixen ComfyUI, whisper.cpp i Frigate. **Correcció:** FLUX 3 Image Klein demana de 25 a 31 GB de gràfica, no 8. **Correcció:** el Copilot personal sí que pot entrenar amb els xats, tret que ho desactivis. Preus dels plans contrastats amb la web oficial; els de les certificacions, trets. |
 | 31/12/2026 | Maquinari: impressores 3D, robots i equips, per suport, seguretat i API local. Resultats reals del lab 6. Models posats al dia i amb data: LTX-2.5, FLUX 3 Image Klein, Qwen-Image-2.1, Qwen-Image-3.5, HappyWan, Cohere Transcribe 2, Nemotron 3.5 Transcribe, Magpie, SAM 3D, Meshy 7.5 i Ministral 3. Surt Phi-4-mini. Qwen4 35B-A3B en un PC de 32 GB amb 8 GB de gràfica, provat. LTX-2.5 en una RTX de 16 GB amb Unsloth, provat. Taula de memòria real per model. Pàgines de realitat augmentada i d'altres usos: traduir, documents, càmeres i NPU. |
 | 31/12/2026 | Comparativa de veu, música, vídeo i imatge, amb els motius de les descartades. Laboratori 6, de transcripció en català. Matxa: versió nova i límit d'ús comercial. Semàfor: veu i cara. D'imatge a 3D i impressió, amb revisió de fitxers 3MF. Nou dibuixos, a L1, L6, L9, L10, semàfor, multimèdia, 3D i labs 2 i 6. |
 | 29/12/2026 | Secció de teoria: sis pàgines per a qui no és d'informàtica. Normativa: prohibicions noves del 2/12/2026 i llei espanyola caducada. |
