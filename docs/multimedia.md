@@ -97,7 +97,7 @@ si la imatge és correcta ni legal.
 | [Nano Banana 3](https://gemini.google.com/) (desembre de 2026) | Google (Estats Units) | Núvol | 33,60 | 1214 | Marca d'aigua SynthID |
 | [MAI-Image-2.7](https://microsoft.ai/) (novembre de 2026) | Microsoft (Estats Units) | Núvol | 34,82 | 1206 | Comproveu en quins productes i països hi és |
 | [FLUX 3.1 Image](https://bfl.ai/) (desembre de 2026) | Black Forest Labs (**Alemanya**) | Núvol | 15 a 30 | 1183 a 1185 | Proveïdor europeu |
-| [Qwen-Image-3.5](https://qwen.ai/) (**30/12/2026**) | Alibaba (**Xina**) | Núvol | 12,00 | 1190 | L'últim Qwen. Edita una imatge moltes vegades sense espatllar-la. ⚠ Només per comparar: vegeu [per què](#per-que-no-hi-surten) |
+| [Qwen-Image-3.5](https://qwen.ai/) (**30/12/2026**) | Alibaba (**Xina**) | Núvol | 12,00 | 1190 | L'últim Qwen. Edita una imatge moltes vegades sense espatllar-la. Encara no n'hem revisat les condicions: [vegeu-ho](#per-que-no-hi-surten) |
 | [Firefly Image 5](https://www.adobe.com/products/firefly.html) (març de 2026) | Adobe (Estats Units) | Núvol | Pla gratuït limitat i subscripció | Fora dels 25 primers | Entrenat amb dades amb llicència; credencials C2PA |
 | [FLUX 3 Image Klein](https://huggingface.co/black-forest-labs/flux-3-image-klein) (octubre de 2026) | Black Forest Labs (**Alemanya**) | **Local** | Gratuït, amb llicència pròpia | Fora dels 25 primers | Segons la fitxa, demana **de 25 a 31 GB** de gràfica. Cal acceptar la llicència amb un compte |
 | [Qwen-Image-2.1](https://github.com/QwenLM/Qwen-Image-2.1) (setembre de 2026) | Alibaba (**Xina**) | **Local** | Gratuït, **només recerca i ús no comercial** | 1040 a l'octubre: llavors, el primer dels oberts | Va bé per escriure text dins de la imatge. No per a feines d'empresa. Memòria: [taula](maquinari.md#quanta-memoria-cal-de-debo) |
@@ -111,12 +111,35 @@ si la imatge és correcta ni legal.
 | Model | Qui el fa | On s'executa | Preu | Què fa | Compte amb |
 | --- | --- | --- | --- | --- | --- |
 | [Gemini Omni 1.2 Flash](https://support.google.com/gemini/answer/16126339) (novembre de 2026) | Google (Estats Units) | Núvol | [0,07 US$ el segon](https://ai.google.dev/gemini-api/docs/pricing) a 720p, per API | De 3 a 10 s, amb so; fins a 15 amb el pla més car o per API | **No disponible per a menors de 18 anys.** A Europa hi ha [límits amb els vídeos pujats](https://ai.google.dev/gemini-api/docs/omni) |
-| [HappyWan](https://www.alibabacloud.com/help/en/model-studio/happywan) (desembre de 2026) | Alibaba (**Xina**) | Núvol | Des de 0,05 US$ el segon | Fins a 45 s, amb so | L'últim Wan. ⚠ Només per comparar: vegeu [per què](#per-que-no-hi-surten) |
+| [HappyWan](https://www.alibabacloud.com/help/en/model-studio/happywan) (desembre de 2026) | Alibaba (**Xina**) | Núvol, per API | Des de 0,04 US$ el segon a Frankfurt o 0,05 a Singapur, a 480p | Fins a 45 s, amb so | L'últim Wan. Cal un compte tècnic d'Alibaba Cloud: no és una aplicació per a l'alumnat |
+| [Kling 4.5 Preview](https://kling.ai/release-note/release-notes/Kling_4_5_Preview) (14/12/2026) | Kling AI, de Kuaishou (**Xina**) | Núvol | [API per unitats](https://kling.ai/dev/pricing): no n'hem confirmat el preu en dòlars | Fins a 45 s, amb so | Versió prèvia: la completa encara no té data. ⚠ Pot entrenar amb el que hi puges |
+| [Seedance 2.6](https://docs.byteplus.com/en/docs/ModelArk/model-release-announcement) (desembre de 2026) | ByteDance (**Xina**) | Núvol, per API | No l'hem comprovat | Vídeo a partir de text i imatges | Cal un compte tècnic de BytePlus |
 | [Firefly Video](https://www.adobe.com/products/firefly.html) (2025) | Adobe (Estats Units) | Núvol | Pla gratuït limitat i subscripció | Clips curts | La garantia de drets és només per als models d'Adobe |
-| [Runway Gen-4.5](https://runway.com/pricing) (desembre de 2025) | Runway (Estats Units) | Núvol | 125 crèdits una sola vegada; des de 15 US$ al mes | Clips i eines d'edició | Al mateix web hi ha models d'altres empreses: mireu quin trieu |
+| [Runway Gen-4.5](https://runway.com/pricing) (desembre de 2025) | Runway (Estats Units) | Núvol | 125 crèdits una sola vegada; des de 15 US$ al mes | Clips i eines d'edició | Al mateix web hi ha models d'altres empreses: mireu quin trieu. ⚠ Pot entrenar amb el que hi puges |
 | [LTX-2.5](https://ltx.io/model/open-source) (agost de 2026) | Lightricks (**Israel**) | **Local** i núvol | Gratuït per a entitats amb menys de 10 milions de dòlars d'ingressos l'any | Vídeo **amb so**, fins a 4K | L'opció oberta més nova que es pot fer servir a Europa. El fabricant demana una NVIDIA de 32 GB, però la [versió GGUF d'Unsloth](https://unsloth.ai/docs/models/ltx-2.5) va amb **16 GB**, en vídeos de fins a 5 segons. Més detall: [mireu la taula](maquinari.md#quanta-memoria-cal-de-debo) |
 | [Wan 2.2 TI2V-5B](https://github.com/Wan-Video/Wan2.2) (2025) | Alibaba (**Xina**) | **Local** | Gratuït, Apache 2.0 | 720p a 24 imatges per segon, sense so | L'últim Wan que es pot baixar. El fabricant demana 24 GB, però amb ComfyUI [hi ha prou amb 8](https://docs.comfy.org/tutorials/video/wan/wan2_2) |
 | [LTX-2.3](https://github.com/Lightricks/LTX-2) (2026) | Lightricks (**Israel**) | **Local** | Llicència pròpia: llegiu-la | Vídeo amb so | L'anterior, més lleuger |
+
+### Què fan amb el que hi puges?
+
+Les mateixes tres preguntes per a tothom, **sigui del país que sigui**. Hem mirat les condicions oficials el 31/12/2026.
+
+| Servei al núvol | Entrena amb el que hi puges? | On són les dades? | Edat mínima |
+| --- | --- | --- | --- |
+| **Firefly** (Adobe) | [No](https://www.adobe.com/ai/overview/firefly/gen-ai-approach.html) | [Estats Units](https://www.adobe.com/cc-shared/assets/pdf/trust-center/ungated/whitepapers/creative-cloud/adobe-partner-models-security-fact-sheet.pdf), siguis on siguis | [13 anys](https://www.adobe.com/legal/terms.html) per al compte; [18](https://www.adobe.com/go/adobe-gen-ai-addl-terms) per als models d'altres empreses |
+| **HappyWan** (Alibaba Cloud) | [No, sense permís teu](https://www.alibabacloud.com/help/en/model-studio/data-retention-policy). Ho guarda fins a 30 dies | [Tries la regió](https://www.alibabacloud.com/help/en/model-studio/regions). N'hi ha una a Frankfurt, però el càlcul es pot fer fora de la Unió Europea | No ho hem trobat |
+| **Seedance** (BytePlus) | [No, sense permís teu](https://docs.byteplus.com/en/docs/legal/docs-service-specific-terms), per API. A les proves del web, [sí, si no ho desactives](https://docs.byteplus.com/en/docs/legal/AI_Models_FAQ) | [Malàisia, Indonèsia o Unió Europea](https://docs.byteplus.com/en/docs/ModelArk/BytePlus_ModelArk_Data_Processing) | No ho hem trobat |
+| **Gemini Omni** (Google) | Compte personal: [sí, si l'historial és actiu](https://support.google.com/gemini/answer/13594961). Es pot desactivar. Compte de centre: [no, sense permís](https://support.google.com/a/answer/15706919) | No ho hem trobat | 18 anys |
+| ⚠ **Runway** | [Sí](https://runway.com/terms-of-use) (apartat 4.4), i no hi hem trobat com evitar-ho. El [contracte d'empresa](https://runway.com/enterprise) ho exclou | [Estats Units](https://runway.com/privacy-policy) i altres països | 13 anys, amb permís dels pares fins als 18 |
+| ⚠ **Kling** | [Sí](https://kling.ai/docs/user-policy) (apartat 4.7). Per evitar-ho, cal escriure al seu correu de suport | [Singapur](https://home.kling.ai/docs/privacy-policy) | 13 anys a les condicions, [16](https://kling.ai/docs/privacy-policy) a la política de privacitat |
+
+El **⚠** vol dir que pot entrenar amb el que hi puges i que no hi hem trobat cap botó per evitar-ho. No depèn del país.
+
+LTX-2.5 i Wan 2.2, **en local**, no surten a la taula: el que hi poses no surt del teu ordinador.
+
+!!! warning "Que no entreni no vol dir que serveixi per a l'aula"
+    Fora de la Unió Europea, les dades personals necessiten garanties: ho decideix el [centre](normativa.md). En cap d'aquests
+    serveis no hi pugis cares, veus ni dades de l'alumnat.
 
 Preus del desembre de 2026. Canvien sovint: confirmeu-los al web del fabricant, enllaçat a cada fila.
 
@@ -127,7 +150,7 @@ D'una imatge a un model 3D, programes per dissenyar i imprimir, i el risc dels f
 
 ## Per què no hi surten
 
-No vol dir que siguin dolentes. Vol dir que avui no les recomanem per a un centre. Dues surten a les taules amb un ⚠, perquè són
+No vol dir que siguin dolentes. Vol dir que avui no les recomanem per a un centre. Algunes surten a les taules igualment, perquè són
 de les més noves i val la pena saber que existeixen.
 
 | Eina | Motiu |
@@ -137,7 +160,8 @@ de les més noves i val la pena saber que existeixen.
 | **Suno** | Un tribunal de Múnic va [donar la raó a GEMA](https://www.gema.de/de/w/suno-entscheidung-2026), l'entitat d'autors alemanya, el 31/7/2026: s'havia entrenat amb cançons sense llicència |
 | **Udio** | No n'hem pogut comprovar les condicions en cap font oficial |
 | **Midjourney** | [Disney, Universal i Warner](https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/) la van demandar per drets d'autor |
-| **HappyWan i Qwen-Image 3.5** (Alibaba), **Kling, Seedance, Seedream i MiniMax**, al núvol | Són dels més nous i d'empreses xineses conegudes, però no hem trobat cap avaluació per a centres. Mateix criteri que amb DeepSeek |
+| **Kling i Runway**, amb compte normal | Poden entrenar amb el que hi puges: vegeu [la taula](#que-fan-amb-el-que-hi-puges) |
+| **Qwen-Image 3.5** (Alibaba), **Seedream** (ByteDance) i **MiniMax**, al núvol | Són dels més nous, però encara no n'hem revisat les condicions amb les mateixes preguntes |
 | **HunyuanVideo 1.5** i **MiniMax H3**, en local | La llicència ([Hunyuan](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE), [MiniMax](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE)) **exclou la Unió Europea**. Que es pugui baixar no vol dir que es pugui fer servir |
 | **Kokoro** i **ACE-Step** | Bons i amb llicència permissiva. No els hem inclòs perquè els fan un autor particular i un equip petit, i no hem trobat qui en garanteix el manteniment |
 | Webs que «ho tenen tot» | Revenen models d'altres. No saps qui rep el que hi puges |
