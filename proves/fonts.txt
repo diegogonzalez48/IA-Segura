@@ -10,11 +10,13 @@ amd.com
 anthropic.com
 anythingllm.com
 arcprize.org
+arduino.cc
 arena.ai
 arene.comparia.beta.gouv.fr
 artificialanalysis.ai
 arxiv.org
 atlas.mitre.org
+autodesk.com
 aws.amazon.com
 bfl.ai
 bleepingcomputer.com
@@ -24,6 +26,7 @@ boe.es
 bsc.es
 byteplus.com
 canigo.ctti.gencat.cat
+cdc.gov
 chatgpt.com
 cheatsheetseries.owasp.org
 claude.ai
@@ -48,9 +51,11 @@ docs.fcc.gov
 docs.openvino.ai
 documents.espai.educacio.gencat.cat
 edpb.europa.eu
+eiger.io
 elementsofai.com
 elevenlabs.io
 embracethered.com
+eos.info
 epoch.ai
 eur-lex.europa.eu
 f5.com
@@ -69,6 +74,7 @@ godotengine.org
 govern.cat
 hailuoai.video
 hashicorp.com
+home-assistant.io
 hub.docker.com
 huggingface.co
 ibm.com
@@ -106,12 +112,14 @@ noma.security
 notebook.google.com
 nvidia.com
 oasis.security
+octoprint.org
 offsec.com
 ollama.com
 openai.com
 opencode.ai
 openhomefoundation.org
 openscad.org
+opentrons.com
 openwebui.com
 pillar.security
 pollen-robotics.com

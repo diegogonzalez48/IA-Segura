@@ -42,8 +42,8 @@ hauran de tenir un període de suport, que com a norma general serà de
 Diverses les va trobar [un investigador extern](https://github.com/prusa3d/Prusa-Firmware-Buddy/releases/tag/v7.0.0). Que Prusa les expliqui i les arregli **és bon senyal**: qui no en publica cap no vol dir que
 no en tingui. Però vol dir també que cal actualitzar: hi ha qui sap com aprofitar-les.
 
-**OctoPrint** afegeix una API a impressores antigues. Cal la [1.11.6 o posterior](https://www.cve.org/CVERecord?id=CVE-2026-23892) i mai obert
-a Internet.
+**OctoPrint** afegeix una API a impressores antigues. Cal la [2.0.3 o posterior](https://octoprint.org/blog/2026/12/08/new-release-2.0.3/) (8/12/2026): abans,
+qui podia pujar fitxers podia colar ordres a la impressora amb el **nom** del fitxer. Mai obert a Internet.
 
 ## Robots
 
@@ -59,6 +59,49 @@ a Internet.
     de 2026 en van sortir [dues](https://www.cve.org/CVERecord?id=CVE-2026-76639) [més](https://www.cve.org/CVERecord?id=CVE-2026-76640) al G1 EDU, fins a la versió 1.5.2. **No hem trobat cap confirmació pública
     que estiguin corregides**. El juliol, els Estats Units van
     [barrar el pas als models nous](https://docs.fcc.gov/public/attachments/DOC-423682A1.pdf) de tots els robots mòbils fabricats a fora, no només d'aquests. Són barats i surten a molts vídeos: un bon cas per a classe, no una bona compra.
+
+## Màquines que es controlen des de la IA
+
+Una màquina es pot connectar a una IA de dues maneres: amb una **API**, que demana un programa teu al mig, o amb un **servidor
+[MCP](l11-agents.md)**, que la IA fa servir directament. Aquí només hi ha el que publica el fabricant. **No n'hem provat cap.**
+
+| Què | MCP del fabricant | Què hi pot fer la IA | Compte amb |
+| --- | --- | --- | --- |
+| **[Home Assistant](https://www.home-assistant.io/integrations/mcp_server/)** (domòtica) | Sí, inclòs | Llegir i controlar els aparells i, per defecte, **també canviar la configuració** | Té **només lectura**, però ve **apagat**: activeu-lo i trieu només les eines que calguin. L'adreça `/api/mcp/assist` se salta aquest ajust. Les aplicacions de Claude i ChatGPT hi entren des d'Internet. Cal la [2026.12.2 o posterior](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), que tapa fallades crítiques |
+| **[Prusa](https://www.prusa3d.com/p/prusa-mcp/)** (impressores 3D) | Sí, **beta** | Buscar models, laminar, imprimir, aturar i cancel·lar | Passa pel seu núvol, Prusa Connect. Que demani confirmació depèn del **teu assistent**, no de la impressora |
+| **[Fusion](https://help.autodesk.com/cloudhelp/ENU/Fusion-MCP/files/FMCP-OVERVIEW.htm)** d'Autodesk (disseny) | Sí | Crear i canviar peces al Fusion obert | Va al teu ordinador i **no demana contrasenya**. Ha tingut una fallada crítica: vegeu el cas de sota |
+| **[Blender](https://www.blender.org/lab/mcp-server/)** (3D) | Sí, del seu laboratori: **experimental** | Mirar escenes i executar Python | Ells mateixos avisen que executa el codi de la IA **sense cap protecció**. Recomanen fer-ho en una màquina virtual |
+| **[Arduino Cloud](https://docs.arduino.cc/arduino-cloud/developer-tools/mcp-overview/)** (plaques) | Sí, **experimental** | Llegir sensors i [enviar valors](https://docs.arduino.cc/arduino-cloud/developer-tools/mcp-tools-reference/) a la placa | Passa pel seu núvol. Un valor enviat pot engegar un motor |
+| **[Opentrons](https://docs.opentrons.com/v2/tutorial.html)** (robot de laboratori) | No n'hem trobat | Escriure un protocol en Python i **simular-lo** | El simulador va **sense tenir el robot**: res no es mou |
+| **[Universal Robots](https://www.universal-robots.com/blog/testing-agentic-physical-ai-univeral-robots-cobots/)** (braços) | No n'hem trobat | Han provat quatre braços moguts per una IA | És una prova de concepte, amb un estàndard en fase de recerca i accés per sol·licitud |
+
+Per a talladores làser i fresadores CNC només hem trobat projectes d'aficionats. Per a Bambu Lab i Formlabs n'hi ha de particulars, no del
+fabricant. Segons la [regla del curs](l11-agents.md#quins-servidors-mcp-admetem), queden fora.
+
+De tota la taula, **només Home Assistant** pot complir la regla: ve amb el producte estable i té només lectura. La resta és beta, experimental o
+no té, que hàgim trobat, un mode de només lectura.
+
+!!! example "Cas per a classe: una pàgina web entra al teu Fusion"
+    Amb l'MCP de Fusion activat, n'hi havia prou de **visitar una pàgina web** maliciosa perquè executés codi al teu ordinador
+    ([CVE-2026-10789](https://www.cve.org/CVERecord?id=CVE-2026-10789), gravetat 9,6 de 10). Autodesk ho va
+    [corregir a la 2703.1.20](https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0008), el juny de 2026. Al desembre va arreglar
+    [una altra fallada](https://www.cve.org/CVERecord?id=CVE-2026-144308) que també es feia servir des d'una pàgina web: cal la **2707.1.23** o posterior.
+
+    La lliçó: «només escolta al meu ordinador» **no és una protecció**. El navegador també és al teu ordinador.
+
+### Impressores de metall
+
+En tenen, d'API, però són màquines industrials. No n'hem trobat cap amb MCP del fabricant.
+
+| Marca | Connexió | Què permet |
+| --- | --- | --- |
+| **[Markforged](https://www.eiger.io/developer/spec)** (Metal X) | API web, al núvol | Mirar l'estat i la cua, i **començar una impressió**. La documentació avisa que fer-ho a distància pot ser perillós |
+| **[EOS](https://www.eos.info/enablement/software/eos-system-suite)** (làser i pols) | OPC UA, API web i MQTT | Llegir l'estat i els sensors, i connectar-la amb el programari de la fàbrica |
+
+!!! danger "🔒 No és una màquina per a l'aula"
+    La pols metàl·lica es pot respirar, es pot encendre i pot **explotar**
+    ([NIOSH](https://www.cdc.gov/niosh/docs/2020-114/pdfs/2020-114.pdf)). Demana una instal·lació preparada i personal format.
+    Aquí hi és com a referència, no com a compra.
 
 ## Equips per executar la IA
 
@@ -99,6 +142,7 @@ Per a un grup, un sol PC amb gràfica compartit com a la [L6](l06-servidor.md) s
 
 | Projecte | IA local | Maquinari |
 | --- | --- | --- |
+| Preguntar per la temperatura o els llums de l'aula | Un model petit amb MCP, **només lectura** | Home Assistant, en un equip de la xarxa local |
 | De la idea a la peça | Un model de text escriu OpenSCAD ([3D](imatge-3d.md)) | Prusa, amb PrusaLink |
 | Assistent que escolta i respon | Whisper, un model petit i Piper ([lab 6](labs/lab6-veu.md)) | Raspberry Pi 5 o Reachy Mini |
 | Braç que aprèn per imitació | LeRobot | SO-101 i un PC amb gràfica per entrenar |
@@ -143,6 +187,10 @@ sense resposta. Quin dels dos posaríeu a la xarxa de l'empresa?
 
 ??? question "«Es fabricarà fins al 2036» vol dir que tindrà pedaços fins al 2036?"
     No. Parla de fabricació. El suport de seguretat s'ha de preguntar a part, també el del sistema operatiu.
+
+??? question "Un servidor MCP que només escolta a 127.0.0.1 és segur?"
+    No n'hi ha prou. Una pàgina web oberta al mateix ordinador pot arribar-hi, com va passar amb Fusion. Cal tenir-lo al dia i
+    apagar-lo quan no es fa servir.
 
 ??? question "Per què posar els límits al programa i no al prompt?"
     Perquè un prompt es pot ignorar o manipular, com al [lab 5](labs/lab5-document.md). Una comprovació al codi, no.
