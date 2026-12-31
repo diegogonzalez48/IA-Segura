@@ -59,17 +59,19 @@ Escolteu `~/sortida/soroll.wav` i proveu amb més soroll: `SOROLL=0.4`. A partir
 ??? success "El que ens va sortir (Whisper base, 31/12/2026)"
     | Àudio | WER | Idees clau perdudes |
     | --- | --- | --- |
-    | Net | 23 % | 4 de 7 |
+    | Net, dues vegades | 23 % i 21 % | 4 i 5 de 7 |
     | Soroll 0.15 | 24 % | 4 de 7 |
     | Soroll 0.4 | 23 % | 6 de 7 |
 
     Amb l'àudio **net**, el model va escriure «ging» per «Nginx», «blanda» per «VLAN» i «pagar» per «apagar»: «truqueu a la
     Marta abans de pagar res». També va posar paraules en castellà, com «contraseña».
 
-    1. El model `base` és massa petit per a una transcripció tècnica en català. Els més grans, o
+    1. Piper no llegeix mai exactament igual: per això l'àudio net dona dos resultats. Repetiu-ho abans de concloure res.
+    2. Amb molt soroll el WER **gairebé no canvia**, però es perden 6 idees de 7. El percentatge sol no serveix.
+    3. El model `base` és massa petit per a una transcripció tècnica en català. Els més grans, o
        l'adaptat al català, haurien d'anar millor: comproveu-ho amb la mateixa mesura.
-    2. Alguns errors no ho són: `8.080` és correcte, i `sóc` és l'ortografia antiga.
-    3. És un sol text, una veu i un dia. El vostre resultat pot ser diferent.
+    4. Alguns errors no ho són: `8.080` és correcte, i `sóc` és l'ortografia antiga.
+    5. És un sol text, una veu i un dia. El vostre resultat pot ser diferent.
 
 ## 3. El percentatge enganya (10 min)
 
