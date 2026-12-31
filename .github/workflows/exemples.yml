@@ -26,7 +26,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - run: sudo apt-get update -q && sudo apt-get install -y -q nginx shellcheck
+      - run: sudo apt-get update -q && sudo apt-get install -y -q nginx shellcheck ffmpeg
       # generat.sh és insegur a propòsit (lab 3): no s'analitza ni s'executa.
       - run: find exemples proves -name '*.sh' ! -name generat.sh -exec shellcheck -S warning {} +
       - run: python3 proves/prova_exemples.py

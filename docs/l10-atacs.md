@@ -23,6 +23,11 @@ Un assistent és realment perillós quan té les tres coses alhora:
 2. lectura de **contingut de tercers**, i
 3. una manera d'**enviar** informació a fora (correu, web, imatges).
 
+<figure markdown="span">
+  [![Dades privades, text de tercers i una sortida: juntes permeten que un document faci sortir dades](assets/images/tres-condicions.svg){ width="800" loading=lazy }](assets/images/tres-condicions.svg)
+  <figcaption>L'atac necessita les tres condicions alhora.</figcaption>
+</figure>
+
 Treu-ne una i l'atac perd la major part de la força. És la primera pregunta que s'ha de fer d'un assistent.
 
 ## La llista d'OWASP per a aplicacions amb LLM (2026)

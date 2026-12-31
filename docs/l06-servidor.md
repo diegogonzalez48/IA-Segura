@@ -8,10 +8,10 @@
 
 ## L'esquema
 
-```text
-navegador ──TLS 8444──> Nginx ──127.0.0.1:3000──> Open WebUI ──xarxa interna──> Ollama
-                        (xarxa del grup)          (comptes, registre)           (cap port, cap sortida)
-```
+<figure markdown="span">
+  [![Navegador, Nginx, Open WebUI i Ollama en cadena, amb el port de cada connexió](assets/images/cadena-openwebui.svg){ width="800" loading=lazy }](assets/images/cadena-openwebui.svg)
+  <figcaption>Cada fletxa és l'única entrada a la peça següent.</figcaption>
+</figure>
 
 Cada peça fa una sola cosa, i Ollama no és accessible des de cap altra banda.
 

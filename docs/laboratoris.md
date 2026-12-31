@@ -3,7 +3,7 @@
 <p class="revisio" data-revisio="2026-12-24" data-dies="90">Última revisió: <strong>24/12/2026</strong>. Aquest contingut caduca: comproveu-lo a la font oficial. <a href="https://github.com/diegogonzalez48/IA-Segura/issues">Comunica un error</a>.</p>
 
 !!! abstract "En 1 minut"
-    Cinc laboratoris, 8 h en total, amb dades inventades i dins de la xarxa aïllada. Cada un acaba amb una evidència que es
+    Sis laboratoris, 9 h en total, amb dades inventades i dins de la xarxa aïllada. Cada un acaba amb una evidència que es
     pot comprovar.
 
 | Laboratori | Hores | Què es fa | Evidència |
@@ -13,6 +13,7 @@
 | [3 · El paquet fantasma](labs/lab3-paquet.md) | 1 | Revisar un guió generat amb set problemes | Guió corregit i motiu de cada canvi |
 | [4 · Regles contra IA](labs/lab4-registres.md) | 2 | El mateix registre SSH, amb regles i amb un model, i un atacant que parla a la IA | Encerts, falses alarmes i prova de control |
 | [5 · El document que mana](labs/lab5-document.md) | 1 | Mesurar quantes vegades un model obeeix un document | Prova abans i després de cada defensa |
+| [6 · La transcripció que canvia l'ordre](labs/lab6-veu.md) | 1 | Transcriure un missatge en català, sense núvol, i mesurar els errors | Resultats amb i sense soroll, i norma per a l'empresa |
 
 ## Abans de començar
 
@@ -38,4 +39,5 @@ Cada mes, i a cada canvi, el repositori executa els exemples amb Ollama i models
 | Nginx del lab 2 | Provat amb un Ollama de mentida |
 | Tallafoc i dues màquines (lab 2) | **Sense provar** |
 | Open WebUI ([L6](l06-servidor.md)) | Engegat i comprovat que és tancat. La cadena sencera amb Nginx i navegador, **sense provar** |
+| Mesura del lab 6 | Provada el 31/12/2026, amb veu i transcriptor de mentida. Amb Piper i Whisper, **sense provar** |
 | Sessions amb alumnat i temps de cada fase | **Sense provar** |

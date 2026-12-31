@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 322" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Abans d&#x27;escriure: quin color té?</title>
+<desc id="d">Verd: documentació pública i dades inventades, a qualsevol eina autoritzada. Groc: configuracions del laboratori sense noms ni claus, a la IA local o amb contracte del centre. Vermell: contrasenyes, dades d&#x27;alumnes, veu i cara de persones reals, a cap IA.</desc>
+<defs><marker id="f2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker><marker id="f8a6100" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a6100"/></marker><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="320" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Abans d&#x27;escriure: quin color té?</text>
+<rect x="28" y="60" width="744" height="60" rx="9" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.5"/>
+<circle cx="62" cy="90" r="17" fill="#2e7d32"/>
+<text x="92" y="95" font-size="15" fill="#2e7d32" text-anchor="start" font-weight="700">VERD</text>
+<text x="190" y="86" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Documentació pública · dades inventades</text>
+<text x="190" y="106" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">codi propi sense secrets</text>
+<polyline points="516,90 552,90" fill="none" stroke="#2e7d32" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f2e7d32)"/>
+<text x="660" y="86" font-size="15" fill="#2e7d32" text-anchor="middle" font-weight="700">Qualsevol eina</text>
+<text x="660" y="106" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">autoritzada</text>
+<rect x="28" y="128" width="744" height="60" rx="9" fill="#fff3cd" stroke="#8a6100" stroke-width="1.5"/>
+<circle cx="62" cy="158" r="17" fill="#8a6100"/>
+<text x="92" y="163" font-size="15" fill="#8a6100" text-anchor="start" font-weight="700">GROC</text>
+<text x="190" y="154" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Configuracions i registres del laboratori</text>
+<text x="190" y="174" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">sense noms, IP públiques ni claus</text>
+<polyline points="516,158 552,158" fill="none" stroke="#8a6100" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f8a6100)"/>
+<text x="660" y="154" font-size="15" fill="#8a6100" text-anchor="middle" font-weight="700">IA local</text>
+<text x="660" y="174" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">o contracte del centre</text>
+<rect x="28" y="196" width="744" height="60" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.5"/>
+<circle cx="62" cy="226" r="17" fill="#b3261e"/>
+<text x="92" y="231" font-size="15" fill="#b3261e" text-anchor="start" font-weight="700">VERMELL</text>
+<text x="190" y="222" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Contrasenyes · dades d&#x27;alumnes · xarxa real</text>
+<text x="190" y="242" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">veu i cara de persones · empresa de l&#x27;estada</text>
+<polyline points="516,226 552,226" fill="none" stroke="#b3261e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<text x="660" y="231" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700">Cap IA</text>
+<rect x="28" y="270" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="294" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">En cas de dubte, puja un color: el que és groc es tracta com a vermell.</text>
+</svg>

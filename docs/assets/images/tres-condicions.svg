@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 336" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Un assistent és perillós quan té les tres coses</title>
+<desc id="d">Dades privades, contingut de tercers i una manera d&#x27;enviar informació a fora. Amb totes tres, un document amb ordres pot fer sortir dades. Si se&#x27;n treu una, l&#x27;atac perd la major part de la força.</desc>
+<defs><marker id="f48606a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#48606a"/></marker></defs>
+<rect x="1" y="1" width="798" height="334" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Un assistent és perillós quan té les tres coses</text>
+<rect x="28" y="64" width="232" height="66" rx="9" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="144.0" y="92.5" font-size="16" fill="#a34700" text-anchor="middle" font-weight="700">Dades privades</text>
+<text x="144.0" y="112.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">correu, fitxers, clients</text>
+<circle cx="46" cy="64" r="13" fill="#a34700"/>
+<text x="46" y="69" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<polyline points="144,132 144,156 400,156 400,176" fill="none" stroke="#48606a" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="284" y="64" width="232" height="66" rx="9" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="400.0" y="92.5" font-size="16" fill="#6a3d9a" text-anchor="middle" font-weight="700">Text de tercers</text>
+<text x="400.0" y="112.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">PDF, webs, correus rebuts</text>
+<circle cx="302" cy="64" r="13" fill="#6a3d9a"/>
+<text x="302" y="69" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<polyline points="400,132 400,176" fill="none" stroke="#48606a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#f48606a)"/>
+<rect x="540" y="64" width="232" height="66" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="656.0" y="92.5" font-size="16" fill="#0b57a4" text-anchor="middle" font-weight="700">Una sortida</text>
+<text x="656.0" y="112.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">enviar, publicar, obrir enllaços</text>
+<circle cx="558" cy="64" r="13" fill="#0b57a4"/>
+<text x="558" y="69" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<polyline points="656,132 656,156 400,156 400,176" fill="none" stroke="#48606a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="272" y="102" font-size="24" fill="#48606a" text-anchor="middle" font-weight="700">+</text>
+<text x="528" y="102" font-size="24" fill="#48606a" text-anchor="middle" font-weight="700">+</text>
+<rect x="200" y="180" width="400" height="58" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="400.0" y="204.5" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700">Un document amb ordres pot fer sortir dades</text>
+<text x="400.0" y="224.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">i la víctima no veu l&#x27;atac</text>
+<rect x="28" y="254" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="278" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Treu-ne una. Exemples: que no llegeixi correus de fora, que no vegi les dades dels clients,</text>
+<text x="44" y="300" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">o que cada enviament l&#x27;aprovi una persona que llegeix què s&#x27;envia.</text>
+</svg>

@@ -37,6 +37,7 @@ es llegeixen soles, amb exemples de cada dia. Unes 3 hores.
 | Saber què pots escriure en una IA i què no | [Semàfor de dades](semafor.md) |
 | Saber quina empresa hi ha darrere de cada eina i el seu web oficial | [Empreses i webs oficials](fabricants.md) |
 | Saber què més fa la IA: imatge, àudio, vídeo, taules | [Usos i possibilitats](usos.md) |
+| Triar una eina seriosa de veu, música, vídeo o imatge | [Comparativa multimèdia](multimedia.md) |
 | Entendre Hugging Face si no hi has entrat mai | [Hugging Face des de zero](hugging-face.md) |
 | Comparar ChatGPT, Claude, Gemini, Copilot i d'altres | [Eines al núvol](nuvol.md) |
 | Fer servir IA al teu PC, sense pagar | [Eines en local](local.md) |
@@ -54,6 +55,7 @@ es llegeixen soles, amb exemples de cada dia. Unes 3 hores.
 | Comparatives, models, fallades i normativa | Consultades el 24/12/2026, amb les fonts enllaçades. Algunes fonts són de tercers. |
 | Lliçons L0–L12 | Desenvolupades. Encara no s'han fet servir a classe |
 | Laboratoris 1–5 | Els guions s'han provat amb models de debò. Les sessions, no: [detall](laboratoris.md#que-sha-provat-i-que-no) |
+| Comparativa multimèdia i laboratori 6 | Del 31/12/2026. Cap eina provada; del laboratori, només la mesura |
 
 !!! note "Llicència i autoria"
     Material docent de Diego González (curs 2026-27), redactat amb l'ajuda de Claude (Anthropic), amb llicència

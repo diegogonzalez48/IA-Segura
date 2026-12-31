@@ -59,6 +59,20 @@ El fabricant del **programa** i el del **model** solen ser diferents: amb Ollama
 **Un model xinès en local, envia dades a la Xina?** El fitxer del model, per si sol, no: són nombres i no es connecta enlloc. El
 que podria enviar dades és el **programa** que l'executa. Una altra cosa és el servei web del mateix fabricant.
 
+### Veu, música, vídeo i imatge
+
+| Eina | Empresa | Seu | Web oficial |
+| --- | --- | --- | --- |
+| Firefly | Adobe | Estats Units | [firefly.adobe.com](https://firefly.adobe.com/) |
+| FLUX | Black Forest Labs | **Alemanya** | [bfl.ai](https://bfl.ai/) |
+| Runway | Runway AI | Estats Units | [runway.com](https://runway.com/) |
+| Eleven | ElevenLabs | Estats Units | [elevenlabs.io](https://elevenlabs.io/) |
+| Stable Audio | Stability AI | **Regne Unit** | [stability.ai](https://stability.ai/) |
+| LTX | Lightricks | Israel | [ltx.io](https://ltx.io/) |
+| Piper | Open Home Foundation | **Suïssa** | [openhomefoundation.org](https://www.openhomefoundation.org/) |
+
+Què fa cada una i quines hem descartat, a la [comparativa multimèdia](multimedia.md).
+
 Els catàlegs [ollama.com/library](https://ollama.com/library), [huggingface.co](https://huggingface.co/) i
 [hub.docker.com](https://hub.docker.com/u/ai) allotgen models **de tothom**: que el web sigui bo no vol dir que ho sigui
 cada model. Com es comprova, a [Models oficials](models.md).

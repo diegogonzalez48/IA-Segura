@@ -1,0 +1,8 @@
+# Una idea que no es pot perdre per línia. La barra vertical separa formes igual de bones.
+tallafoc
+vuit mil vuitanta | 8080 | 8.080
+Nginx
+No heu de reiniciar la base de dades
+no té accés al servidor de còpies
+VLAN
+abans d'apagar

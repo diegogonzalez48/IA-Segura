@@ -15,6 +15,8 @@
 | Vídeo o imatge falsos | Feina d'especialista | A l'abast de tothom |
 | Codi maliciós | Calia saber-ne | Més fàcil d'adaptar, però els sistemes al dia i el mínim privilegi continuen funcionant |
 
+Quines eines generen veu, vídeo i imatge, i què demostren les marques d'origen, a la [comparativa multimèdia](multimedia.md).
+
 ## El segon canal
 
 Si una petició demana **diners, claus, dades o pressa**, no es respon pel mateix canal:

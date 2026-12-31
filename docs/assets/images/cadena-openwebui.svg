@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 246" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Quatre peces, i cada una fa una sola cosa</title>
+<desc id="d">El navegador entra a Nginx per TLS al port 8444. Nginx parla amb Open WebUI a 127.0.0.1, port 3000. Open WebUI parla amb Ollama per una xarxa interna sense ports ni sortida a Internet.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker></defs>
+<rect x="1" y="1" width="798" height="244" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Quatre peces, i cada una fa una sola cosa</text>
+<rect x="28" y="96" width="132" height="78" rx="9" fill="#f1f5f6" stroke="#17313a" stroke-width="1.6"/>
+<text x="94.0" y="130.5" font-size="16" fill="#17313a" text-anchor="middle" font-weight="700">Navegador</text>
+<text x="94.0" y="150.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">de l&#x27;alumne</text>
+<polyline points="162,135 229,135" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="232" y="96" width="132" height="78" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="298.0" y="121.0" font-size="16" fill="#00695c" text-anchor="middle" font-weight="700">Nginx</text>
+<text x="298.0" y="141.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">xarxa del grup</text>
+<text x="298.0" y="159.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">TLS</text>
+<polyline points="366,135 433,135" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="436" y="96" width="132" height="78" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="502.0" y="121.0" font-size="16" fill="#0b57a4" text-anchor="middle" font-weight="700">Open WebUI</text>
+<text x="502.0" y="141.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">comptes</text>
+<text x="502.0" y="159.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">i registre</text>
+<polyline points="570,135 637,135" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="640" y="96" width="132" height="78" rx="9" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="706.0" y="121.0" font-size="16" fill="#6a3d9a" text-anchor="middle" font-weight="700">Ollama</text>
+<text x="706.0" y="141.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">cap port</text>
+<text x="706.0" y="159.0" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">cap sortida</text>
+<text x="196" y="70" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">TLS</text>
+<text x="196" y="87" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">8444</text>
+<text x="400" y="70" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">127.0.0.1</text>
+<text x="400" y="87" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">3000</text>
+<text x="604" y="70" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">xarxa</text>
+<text x="604" y="87" font-size="13" fill="#48606a" text-anchor="middle" font-weight="600">interna</text>
+<rect x="28" y="190" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="214" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Si algú arriba a Open WebUI o a Ollama sense passar per Nginx, el muntatge no està bé.</text>
+</svg>

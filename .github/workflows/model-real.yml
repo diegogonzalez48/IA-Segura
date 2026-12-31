@@ -103,3 +103,33 @@ jobs:
           persist-credentials: false
 
       - run: proves/prova-webui.sh
+
+  veu:
+    name: Transcripció en català (laboratori 6)
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Les mateixes ordres del laboratori.
+      - run: |
+          sudo apt-get update -q
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q ffmpeg whisper.cpp python3-venv
+          python3 -m venv /tmp/veus
+          /tmp/veus/bin/pip install -q piper-tts==1.9.3
+          /tmp/veus/bin/python -m piper.download_voices --download-dir /tmp/veus ca_ES-upc_ona-medium
+          echo "d210b23fe4752d116136c34c47fe4777ddb78d79dd5076a50a483034d5df0e1d  /tmp/veus/ca_ES-upc_ona-medium.onnx" | sha256sum -c
+          curl -sSL -o /tmp/ggml-base.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin
+          echo "465707469ff3a37a2b9b8d8f89f2f99de7299dac  /tmp/ggml-base.bin" | sha1sum -c
+
+      - run: |
+          for s in 0.15 0.4; do
+            printf '\n### Soroll %s\n\n```text\n' "$s"
+            SOROLL=$s VEUS=/tmp/veus MODEL=/tmp/ggml-base.bin exemples/lab6-veu/transcriu.sh "/tmp/s$s"
+            printf '```\n'
+          done | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash

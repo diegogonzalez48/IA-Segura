@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 372" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Ollama no surt mai a la xarxa</title>
+<desc id="d">Els clients del grup entren per Nginx al port 8443 amb TLS i contrasenya. Nginx només deixa passar tres rutes cap a Ollama, que escolta a 127.0.0.1, port 11434. Un accés directe al port 11434 des de la xarxa falla.</desc>
+<defs><marker id="f00695c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00695c"/></marker><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="370" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Ollama no surt mai a la xarxa</text>
+<rect x="62" y="113" width="40" height="27" rx="3" fill="#17313a"/><rect x="66" y="117" width="32" height="19" fill="#fff"/><path d="M78 140h8v5h7v4h-22v-4h7z" fill="#17313a"/>
+<text x="82" y="172" font-size="14" fill="#17313a" text-anchor="middle" font-weight="600">client</text>
+<text x="82" y="190" font-size="12" fill="#17313a" text-anchor="middle" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">192.168.150.0/24</text>
+<rect x="250" y="60" width="522" height="238" rx="12" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="511" y="82" font-size="14" fill="#48606a" text-anchor="middle" font-weight="700">Servidor · Ubuntu 26.04</text>
+<polyline points="116,130 272,130" fill="none" stroke="#00695c" stroke-width="3" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<text x="182" y="120" font-size="14" fill="#00695c" text-anchor="middle" font-weight="700">TLS 8443</text>
+<rect x="276" y="94" width="216" height="192" rx="10" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<text x="384" y="118" font-size="17" fill="#00695c" text-anchor="middle" font-weight="700">Nginx</text>
+<text x="384" y="142" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">només la xarxa del grup</text>
+<text x="384" y="162" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">contrasenya</text>
+<text x="384" y="182" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">30 peticions per minut</text>
+<text x="384" y="202" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">llista blanca:</text>
+<text x="384" y="222" font-size="13" fill="#00695c" text-anchor="middle" font-weight="600" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">/api/chat</text>
+<text x="384" y="241" font-size="13" fill="#00695c" text-anchor="middle" font-weight="600" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">/api/tags</text>
+<text x="384" y="260" font-size="13" fill="#00695c" text-anchor="middle" font-weight="600" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">/api/version</text>
+<polyline points="494,170 566,170" fill="none" stroke="#00695c" stroke-width="3" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<rect x="570" y="120" width="184" height="100" rx="10" fill="#ffffff" stroke="#17313a" stroke-width="1.8"/>
+<text x="662" y="154" font-size="17" fill="#17313a" text-anchor="middle" font-weight="700">Ollama</text>
+<text x="662" y="178" font-size="14" fill="#17313a" text-anchor="middle" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">127.0.0.1:11434</text>
+<text x="662" y="200" font-size="13" fill="#b3261e" text-anchor="middle" font-weight="600">no té contrasenya</text>
+<polyline points="82,200 82,264 226,264" fill="none" stroke="#b3261e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#fb3261e)"/>
+<text x="154" y="254" font-size="13" fill="#b3261e" text-anchor="middle" font-weight="600">directe a 11434</text>
+<circle cx="244" cy="264" r="13" fill="#b3261e"/><path d="M239 259l10 10m0-10l-10 10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<rect x="28" y="312" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="336" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">L&#x27;evidència del laboratori és la línia vermella: comprovar des del client que allò que ha de fallar, falla.</text>
+</svg>

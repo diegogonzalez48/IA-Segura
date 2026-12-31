@@ -5,11 +5,16 @@
 !!! abstract "En 1 minut"
     Abans d'escriure res en una IA, l'alumne classifica la dada. És la primera pràctica del curs i val per a tots els mòduls.
 
+<figure markdown="span">
+  [![Semàfor de dades: verd, a qualsevol eina autoritzada; groc, a la IA local; vermell, a cap IA](assets/images/semafor-dades.svg){ width="800" loading=lazy }](assets/images/semafor-dades.svg)
+  <figcaption>Resum per projectar o penjar a l'aula. El detall, a la taula.</figcaption>
+</figure>
+
 | Color | Exemples | On es pot fer servir |
 | --- | --- | --- |
 | Verd | Documentació pública, dades inventades d'`empresa.lab`, codi propi sense secrets | Qualsevol eina autoritzada pel centre |
 | Groc | Configuracions i registres del laboratori, sense noms, adreces públiques ni claus | IA local, o servei amb contracte del centre |
-| Vermell | Contrasenyes, claus i testimonis; dades d'alumnes; xarxa real del centre; informació de l'empresa de l'estada | Cap IA. L'empresa de l'estada pot tenir normes pròpies: cal demanar-les per escrit. |
+| Vermell | Contrasenyes, claus i testimonis; dades d'alumnes; veu, cara o fotos de persones reals; xarxa real del centre; informació de l'empresa de l'estada | Cap IA. L'empresa de l'estada pot tenir normes pròpies: cal demanar-les per escrit. |
 
 **Quatre regles**
 

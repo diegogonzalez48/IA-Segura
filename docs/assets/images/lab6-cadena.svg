@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 318" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Tot passa dins del teu equip</title>
+<desc id="d">El text es converteix en veu amb Piper. De la veu en surten dues versions, neta i amb soroll. Whisper transcriu totes dues i el guió de mesura compara cada transcripció amb el text original.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker><marker id="f2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker></defs>
+<rect x="1" y="1" width="798" height="316" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Tot passa dins del teu equip</text>
+<rect x="28" y="108" width="112" height="62" rx="9" fill="#f1f5f6" stroke="#17313a" stroke-width="1.6"/>
+<text x="84.0" y="134.5" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">Text</text>
+<text x="84.0" y="154.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">original</text>
+<rect x="172" y="108" width="112" height="62" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="228.0" y="134.5" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Piper</text>
+<text x="228.0" y="154.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">fa la veu</text>
+<rect x="326" y="66" width="130" height="56" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="391.0" y="99.0" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="700">Àudio net</text>
+<rect x="326" y="156" width="130" height="56" rx="9" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="391.0" y="189.0" font-size="15" fill="#a34700" text-anchor="middle" font-weight="700">Amb soroll</text>
+<rect x="498" y="108" width="112" height="62" rx="9" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="554.0" y="134.5" font-size="15" fill="#6a3d9a" text-anchor="middle" font-weight="700">Whisper</text>
+<text x="554.0" y="154.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">transcriu</text>
+<rect x="652" y="108" width="120" height="62" rx="9" fill="#e3f3e4" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="712.0" y="134.5" font-size="15" fill="#2e7d32" text-anchor="middle" font-weight="700">Mesura</text>
+<text x="712.0" y="154.5" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">errors i idees</text>
+<polyline points="142,139 169,139" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="286,139 304,139 304,94 323,94" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="458,94 476,94 476,139 495,139" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="286,139 304,139 304,184 323,184" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="458,184 476,184 476,139 495,139" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="612,139 649,139" fill="none" stroke="#17313a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="84,172 84,236 712,236 712,174" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#f2e7d32)"/>
+<text x="400" y="254" font-size="13" fill="#2e7d32" text-anchor="middle" font-weight="600">es compara amb l&#x27;original</text>
+<rect x="28" y="266" width="744" height="40" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="290" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Un 99 % d&#x27;encert pot amagar un «no» perdut. Per això es miren també les idees clau.</text>
+</svg>
