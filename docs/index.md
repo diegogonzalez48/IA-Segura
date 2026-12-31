@@ -56,7 +56,7 @@ es llegeixen soles, amb exemples de cada dia. Unes 3 hores.
 | Comparatives, models, fallades i normativa | Consultades el 24/12/2026, amb les fonts enllaçades. Algunes fonts són de tercers. |
 | Lliçons L0–L12 | Desenvolupades. Encara no s'han fet servir a classe |
 | Laboratoris 1–5 | Els guions s'han provat amb models de debò. Les sessions, no: [detall](laboratoris.md#que-sha-provat-i-que-no) |
-| Comparativa multimèdia i laboratori 6 | Del 31/12/2026. Cap eina provada; del laboratori, només la mesura |
+| Comparativa multimèdia i laboratori 6 | Del 31/12/2026. De la comparativa no s'ha provat cap eina al núvol; el laboratori, amb Piper i Whisper de debò |
 
 !!! note "Llicència i autoria"
     Material docent de Diego González (curs 2026-27), redactat amb l'ajuda de Claude (Anthropic), amb llicència

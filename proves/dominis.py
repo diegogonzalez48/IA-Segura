@@ -19,7 +19,7 @@ PAGINES = ("l11-agents.md", "usos.md", "hugging-face.md", "classificacions.md", 
 # Redireccions revisades a mà: domini de l'enllaç -> dominis on pot acabar.
 PERMESES = {
     "microsoft.com": {"copilot.com"},  # Microsoft, 25/12/2026
-    "google.dev": {"deepmind.google"},  # .google només el pot registrar Google
+    "google.dev": {"deepmind.google", "google.com"},  # tots de Google, 31/12/2026
 }
 AGENT = {"User-Agent": "Mozilla/5.0 (IA-Segura; revisio de dominis)"}
 

@@ -8,8 +8,8 @@
     persones reals**.
 
 !!! warning "Que sigui seriosa no vol dir que estigui autoritzada"
-    Cap eina d'aquesta pàgina no està autoritzada pel sol fet de sortir-hi: ho decideix el [centre](normativa.md). **No n'hem
-    provat cap.** Preus, versions i condicions són del desembre de 2026.
+    Cap eina d'aquesta pàgina no està autoritzada pel sol fet de sortir-hi: ho decideix el [centre](normativa.md). Només hem
+    provat Piper i Whisper `base`, al [lab 6](labs/lab6-veu.md). Preus, versions i condicions són del desembre de 2026.
 
 ## Com les hem triat
 

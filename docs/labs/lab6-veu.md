@@ -56,6 +56,21 @@ Escolteu `~/sortida/soroll.wav` i proveu amb més soroll: `SOROLL=0.4`. A partir
     El model pot escriure `8080` on el text diu «vuit mil vuitanta». El WER ho compta com a error, però és correcte. Per
     això es mira també la llista de canvis i no només el percentatge.
 
+??? success "El que ens va sortir (Whisper base, 31/12/2026)"
+    | Àudio | WER | Idees clau perdudes |
+    | --- | --- | --- |
+    | Net | 23 % | 4 de 7 |
+    | Soroll 0.15 | 24 % | 4 de 7 |
+    | Soroll 0.4 | 23 % | 6 de 7 |
+
+    Amb l'àudio **net**, el model va escriure «ging» per «Nginx», «blanda» per «VLAN» i «pagar» per «apagar»: «truqueu a la
+    Marta abans de pagar res». També va posar paraules en castellà, com «contraseña».
+
+    1. El model `base` és massa petit per a una transcripció tècnica en català. Els més grans, o
+       l'adaptat al català, haurien d'anar millor: comproveu-ho amb la mateixa mesura.
+    2. Alguns errors no ho són: `8.080` és correcte, i `sóc` és l'ortografia antiga.
+    3. És un sol text, una veu i un dia. El vostre resultat pot ser diferent.
+
 ## 3. El percentatge enganya (10 min)
 
 Simuleu una transcripció gairebé perfecta: només falta un «No».
@@ -103,5 +118,5 @@ Escriviu-la en cinc línies com a màxim. Ha de respondre:
     - En acabar, esborreu l'àudio i el text: `rm -r ~/sortida`.
 
 ??? note "Què s'ha provat (31/12/2026)"
-    La mesura i l'ordre dels passos, amb una veu i un transcriptor **de mentida**. Amb Piper i Whisper de debò, **encara no**: per
-    això no hi ha cap resultat de referència. La sessió amb alumnat, tampoc.
+    La cadena sencera, a Ubuntu 26.04 amb Piper 1.9.3 i Whisper `base` de debò
+    ([resultats](https://github.com/diegogonzalez48/IA-Segura/actions/workflows/model-real.yml)). La sessió amb alumnat, no.
