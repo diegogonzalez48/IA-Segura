@@ -22,6 +22,7 @@ blender.org
 blog.google
 boe.es
 bsc.es
+byteplus.com
 canigo.ctti.gencat.cat
 chatgpt.com
 cheatsheetseries.owasp.org
@@ -66,6 +67,7 @@ ggml.ai
 github.com
 godotengine.org
 govern.cat
+hailuoai.video
 hashicorp.com
 hub.docker.com
 huggingface.co
@@ -82,6 +84,7 @@ island.io
 jan.ai
 kaggle.com
 khronos.org
+kling.ai
 lamoncloa.gob.es
 langtech-bsc.gitbook.io
 lmstudio.ai
