@@ -93,11 +93,13 @@ jan.ai
 kaggle.com
 khronos.org
 kling.ai
+krea.ai
 lamoncloa.gob.es
 langtech-bsc.gitbook.io
 lmstudio.ai
 ltx.io
 m365.cloud.microsoft
+magnific.com
 menlo.ai
 meshy.ai
 meta.com
@@ -120,10 +122,12 @@ ollama.com
 openai.com
 opencode.ai
 openhomefoundation.org
+openrouter.ai
 openscad.org
 opentrons.com
 openwebui.com
 pillar.security
+poe.com
 pollen-robotics.com
 portswigger.net
 postmarkapp.com

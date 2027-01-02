@@ -2,6 +2,7 @@
 
 | Data | Canvi |
 | --- | --- |
+| 02/01/2027 | Multimèdia: apartat nou, «Compte amb els intermediaris», amb Higgsfield, Krea, Magnific, OpenRouter i Poe. |
 | 02/01/2027 | Multimèdia: Higgsfield, a «Per què no hi surten», amb les condicions oficials i el que en va publicar Forbes. |
 | 31/12/2026 | Maquinari: màquines que es controlen des de la IA (Home Assistant, Prusa, Fusion, Blender, Arduino i d'altres) i impressores de metall, amb el cas de la fallada de Fusion. **Correcció:** OctoPrint, de la 1.11.6 a la 2.0.3. |
 | 31/12/2026 | Kling 4.5 Preview, Seedance 2.6 i Seedream 5.5. Taula nova amb les mateixes tres preguntes per a tots els serveis al núvol de veu, música, imatge, vídeo i 3D: si entrenen, on guarden les dades i l'edat mínima. **Correcció:** HappyWan perd l'avís, i el guanyen FLUX 3.1, Meshy i Runway. |

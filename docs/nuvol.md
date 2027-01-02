@@ -15,6 +15,8 @@
 | [GitHub Copilot](https://github.com/features/copilot) (Microsoft) | Sí; pla Student gratuït | [Pro 10](https://github.com/features/copilot/plans) | Free i Pro: [sí, es pot desactivar](https://github.com/features/copilot/plans). | Student: [200 crèdits al mes](https://github.com/orgs/community/discussions/189268) i [model automàtic](https://docs.github.com/en/copilot/get-started/plans). Confirmeu a GitHub si l'entrenament afecta el pla Student. |
 | DeepSeek (servei web) | Sí | Sense dades | L'autoritat italiana [en va limitar l'ús](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10097450) perquè no va explicar prou què en fa. | Descartat per a classe: XTEC veu molt improbable que superi una avaluació d'impacte. |
 
+Poe, OpenRouter i altres webs que revenen models de moltes empreses no són a la taula: [Compte amb els intermediaris](multimedia.md#compte-amb-els-intermediaris).
+
 Empresa, país i dominis de cada eina, i com reconèixer-ne les còpies falses, a [Empreses i webs oficials](fabricants.md).
 
 Preus dels Estats Units, sense impostos. Els preus i l'ús de les dades dels comptes personals s'han **contrastat el 31/12/2026 amb la pàgina oficial** enllaçada a cada cel·la. Per a centres: [Google for Education](https://services.google.com/fh/files/misc/quickstart_guide_gemini_notebook_edu_admins.pdf).

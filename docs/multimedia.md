@@ -18,7 +18,8 @@
 3. **Origen:** diu amb què s'ha entrenat, o bé marca el que genera.
 4. **Continuïtat:** el producte és en servei i no n'han anunciat el tancament.
 
-Al núvol, mira abans [què fan amb el que hi puges](#que-fan-amb-el-que-hi-puges).
+Al núvol, mira abans [què fan amb el que hi puges](#que-fan-amb-el-que-hi-puges). Els webs que revenen models d'altres són a part:
+[Compte amb els intermediaris](#compte-amb-els-intermediaris).
 
 Ser gran no vol dir no tenir plets. Les que no passen el filtre són a [Per què no hi surten](#per-que-no-hi-surten).
 
@@ -162,6 +163,38 @@ El que fas **en local** no surt del teu ordinador: Whisper, Piper, Matxa, Stable
     Fora de la Unió Europea, les dades personals necessiten garanties: ho decideix el [centre](normativa.md). En cap d'aquests
     serveis no hi pugis cares, veus ni dades de l'alumnat.
 
+## Compte amb els intermediaris
+
+Un intermediari és un web que ven, en una sola subscripció, models de moltes empreses. Surt còmode, però no és qui fa el model.
+
+!!! danger "🔒 El que hi puges passa per dues empreses"
+    El rep l'intermediari i, sovint, també qui executa el model que tries. Has de llegir **dues condicions**, i poden canviar
+    només perquè has triat un altre model de la llista. Cap no surt a les nostres recomanacions.
+
+No són tots iguals. Aquests són alguns dels coneguts, amb les mateixes preguntes de sempre:
+
+| Intermediari | Hi entrena? | On van les dades? | Edat mínima |
+| --- | --- | --- | --- |
+| ⚠ **Higgsfield**: imatge i vídeo | [Sí](https://higgsfield.ai/terms-of-use-agreement) (apartat 4.4), llevat dels contractes d'empresa. Només s'atura si esborres el contingut o el compte, i el que ja ha fet servir no es pot treure | [Estats Units](https://higgsfield.ai/privacy-policy) i altres països, i a l'empresa del model | 18 anys |
+| **Krea**: imatge i vídeo | Les [condicions generals](https://www.krea.ai/terms), del 2024, no ho diuen. Al [pla d'empresa](https://www.krea.ai/business-terms), no | [Estats Units](https://www.krea.ai/privacy) | [18 anys](https://www.krea.ai/privacy) |
+| **Magnific**, abans Freepik (Màlaga): imatge, vídeo i àudio | [No](https://www.magnific.com/legal/privacy) amb imatges i veus. Els textos els pot fer servir per millorar el servei | A l'empresa del model, que les pot guardar [fins a 30 dies](https://www.magnific.com/legal/privacy). Algunes són fora de la Unió Europea | Majors d'edat |
+| **OpenRouter**: text, imatge, veu i vídeo | Ell, [no](https://openrouter.ai/privacy). Alguns proveïdors, sí: es poden [bloquejar](https://openrouter.ai/docs/guides/privacy/provider-logging) a la configuració | Estats Units i altres països. Només a la Unió Europea, amb [pla d'empresa](https://openrouter.ai/docs/guides/privacy/provider-logging) | [18 anys](https://openrouter.ai/terms) |
+| **Poe** (Quora): xats i imatge | Els robots fets per tercers [poden fer-ho](https://poe.com/pages/privacy-center) | A l'empresa del model i, de vegades, a qui ha fet el robot | [13 anys](https://poe.com/pages/tos) |
+
+El ⚠ vol dir el mateix que a la taula de dalt. De **Higgsfield**, a més,
+[Forbes](https://www.forbes.com/sites/rashishrivastava/2026/02/11/racist-videos-and-payment-problems-the-dark-side-of-this-ai-startups-super-fast-growth/)
+va explicar el febrer de 2026 que havia enviat a creadors vídeos racistes i falsificacions de famosos sense permís. L'empresa va dir
+que era un error.
+
+Abans de fer-ne servir un:
+
+1. Mira si el model és al **web del fabricant**. Si hi és, ves-hi directament.
+2. Si no, llegeix què diu l'intermediari i què diu l'empresa del model.
+3. Res de cares, veus ni dades de l'alumnat.
+
+Una eina pròpia també pot fer d'intermediària: Adobe Firefly ofereix [models d'altres empreses](https://www.adobe.com/go/adobe-gen-ai-addl-terms),
+amb condicions a part, i Hugging Face, [proveïdors que els executen](hugging-face.md#inference-providers-sexecuta-al-nuvol).
+
 ## Per què no hi surten
 
 No vol dir que siguin dolentes. Vol dir que avui no les recomanem per a un centre. Algunes surten a les taules igualment, perquè són
@@ -178,8 +211,6 @@ de les més noves i val la pena saber que existeixen.
 | **MiniMax** (Hailuo), al núvol | Ni les [condicions](https://hailuoai.video/doc/terms-of-service.html) ni la [política de privacitat](https://hailuoai.video/doc/privacy-policy.html) no aclareixen si entrena amb el que hi puges. Edat mínima, 16 anys |
 | **HunyuanVideo 1.5** i **MiniMax H3**, en local | La llicència ([Hunyuan](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE), [MiniMax](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE)) **exclou la Unió Europea**. Que es pugui baixar no vol dir que es pugui fer servir |
 | **Kokoro** i **ACE-Step** | Bons i amb llicència permissiva. No els hem inclòs perquè els fan un autor particular i un equip petit, i no hem trobat qui en garanteix el manteniment |
-| **Higgsfield** | És un intermediari: un sol web de pagament amb models propis i d'altres empreses. [Entrena amb el que hi puges](https://higgsfield.ai/terms-of-use-agreement) (apartat 4.4), llevat dels contractes d'empresa. Per aturar-ho, has d'esborrar el contingut o el compte, i el que ja ha fet servir no es pot treure. També [pot passar el que hi puges](https://higgsfield.ai/privacy-policy) a l'empresa del model que triïs. Edat mínima, 18 anys. El febrer de 2026, [Forbes](https://www.forbes.com/sites/rashishrivastava/2026/02/11/racist-videos-and-payment-problems-the-dark-side-of-this-ai-startups-super-fast-growth/) va explicar que havia enviat a creadors vídeos racistes i falsificacions de famosos sense permís. L'empresa va dir que era un error |
-| Altres webs que «ho tenen tot» | Revenen models d'altres. Has de revisar dues condicions: les del web i les del model |
 
 ## Quant ordinador cal?
 
