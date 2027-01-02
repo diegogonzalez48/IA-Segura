@@ -59,6 +59,7 @@ eos.info
 epoch.ai
 eur-lex.europa.eu
 f5.com
+forbes.com
 formlabs-dashboard-api-resources.s3.amazonaws.com
 freecad.org
 gandalf.lakera.ai
@@ -74,6 +75,7 @@ godotengine.org
 govern.cat
 hailuoai.video
 hashicorp.com
+higgsfield.ai
 home-assistant.io
 hub.docker.com
 huggingface.co

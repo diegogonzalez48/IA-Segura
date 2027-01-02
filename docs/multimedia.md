@@ -178,7 +178,8 @@ de les més noves i val la pena saber que existeixen.
 | **MiniMax** (Hailuo), al núvol | Ni les [condicions](https://hailuoai.video/doc/terms-of-service.html) ni la [política de privacitat](https://hailuoai.video/doc/privacy-policy.html) no aclareixen si entrena amb el que hi puges. Edat mínima, 16 anys |
 | **HunyuanVideo 1.5** i **MiniMax H3**, en local | La llicència ([Hunyuan](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE), [MiniMax](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE)) **exclou la Unió Europea**. Que es pugui baixar no vol dir que es pugui fer servir |
 | **Kokoro** i **ACE-Step** | Bons i amb llicència permissiva. No els hem inclòs perquè els fan un autor particular i un equip petit, i no hem trobat qui en garanteix el manteniment |
-| Webs que «ho tenen tot» | Revenen models d'altres. No saps qui rep el que hi puges |
+| **Higgsfield** | És un intermediari: un sol web de pagament amb models propis i d'altres empreses. [Entrena amb el que hi puges](https://higgsfield.ai/terms-of-use-agreement) (apartat 4.4), llevat dels contractes d'empresa. Per aturar-ho, has d'esborrar el contingut o el compte, i el que ja ha fet servir no es pot treure. També [pot passar el que hi puges](https://higgsfield.ai/privacy-policy) a l'empresa del model que triïs. Edat mínima, 18 anys. El febrer de 2026, [Forbes](https://www.forbes.com/sites/rashishrivastava/2026/02/11/racist-videos-and-payment-problems-the-dark-side-of-this-ai-startups-super-fast-growth/) va explicar que havia enviat a creadors vídeos racistes i falsificacions de famosos sense permís. L'empresa va dir que era un error |
+| Altres webs que «ho tenen tot» | Revenen models d'altres. Has de revisar dues condicions: les del web i les del model |
 
 ## Quant ordinador cal?
 
